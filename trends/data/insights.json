@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-28",
+ "built_at": "2026-11-29",
  "page": "https://data.pivoxquant.com/",
  "topics": [
   {
@@ -313,11 +313,11 @@
     {
      "id": "dom-all",
      "k": "IT 영역 · 한눈에",
-     "big": "112건",
+     "big": "111건",
      "bl": "최근 30일 회사·정부 공식 AX 발표 · 한 발표가 여러 영역에 들 수 있어요",
      "title": "발표가 가장 많은 IT 영역은 AI 에이전트",
      "easy": "",
-     "body": "AI 에이전트 52건 · 클라우드·인프라 31건 · 업무 도구 22건 · 보안·규제 19건 · CRM·고객 12건 · 데이터·분석 10건 · ERP·백오피스 6건",
+     "body": "AI 에이전트 51건 · 클라우드·인프라 31건 · 업무 도구 22건 · 보안·규제 19건 · CRM·고객 12건 · 데이터·분석 10건 · ERP·백오피스 6건",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -325,8 +325,8 @@
        "items": [
         {
          "name": "AI 에이전트",
-         "value": 52,
-         "label": "52건"
+         "value": 51,
+         "label": "51건"
         },
         {
          "name": "클라우드·인프라",
@@ -355,7 +355,7 @@
     {
      "id": "dom-agents",
      "k": "IT 영역 · AI 에이전트",
-     "big": "52건",
+     "big": "51건",
      "bl": "최근 30일 공식 발표 · 스스로 일하는 AI·업무 자동화 이야기",
      "title": "AI 에이전트, Snowflake 발표가 가장 많아요",
      "easy": "",
@@ -382,8 +382,8 @@
         },
         {
          "name": "McKinsey",
-         "value": 5,
-         "label": "5건"
+         "value": 4,
+         "label": "4건"
         },
         {
          "name": "Salesforce",
@@ -1820,26 +1820,6 @@
      }
     ]
    }
-  },
-  {
-   "key": "hftop:Qwen/Qwen3-14B:2026-11-28",
-   "subject": "hf:Qwen/Qwen3-14B",
-   "kind": "새로 진입",
-   "tier": "small",
-   "score": 18,
-   "topic": "ai",
-   "headline": "다운로드 상위 20에 새로: Qwen/​Qwen3‑14B",
-   "card": {
-    "id": "ch-hftop",
-    "k": "오픈 모델",
-    "big": "1개",
-    "bl": "다운로드 상위 20에 새로 든 모델",
-    "title": "다운로드 상위 20에 새로: Qwen/​Qwen3‑14B",
-    "easy": "많이 내려받는 오픈 AI 모델 상위 20위 안에 새 얼굴이 들어왔어요.",
-    "body": "Qwen/​Qwen3‑14B(1,326만).",
-    "src": "Hugging Face 다운로드 상위 · 2026-11-28",
-    "viz": []
-   }
   }
  ],
  "facts": [
@@ -1921,7 +1901,7 @@
   {
    "group": "domain",
    "id": "dom-agents",
-   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 52건 · 발표가 많은 곳: Snowflake 9건, NVIDIA 9건, Databricks 7건"
+   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 51건 · 발표가 많은 곳: Snowflake 9건, NVIDIA 9건, Databricks 7건"
   },
   {
    "group": "domain",
