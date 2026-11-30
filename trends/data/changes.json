@@ -8438,6 +8438,528 @@
     "src": "Hugging Face 다운로드 상위 · 2026-11-28",
     "viz": []
    }
+  },
+  {
+   "date": "2026-11-30",
+   "key": "surge:PyPI:fastmcp:2026-11-23",
+   "subject": "pkg:fastmcp",
+   "kind": "급증",
+   "tier": "big",
+   "score": 81.4,
+   "topic": "ai",
+   "headline": "지난주 FastMCP 다운로드가 평소의 1.8배",
+   "card": {
+    "id": "ev-surge-fastmcp",
+    "k": "PyPI 다운로드",
+    "big": "1.8배",
+    "bl": "지난주 다운로드 · 평소와 비교",
+    "title": "지난주 FastMCP 다운로드가 평소의 1.8배",
+    "easy": "평소 한 주보다 1.8배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
+    "body": "평일 하루 404만회, 직전 12주 평소는 221만회. 같은 주 대조군은 평소의 1.11배, AI 패키지 전반은 1.12배였습니다.",
+    "src": "PyPI 평일 다운로드 · 8월 24일 주–11월 23일 주",
+    "viz": [
+     {
+      "kind": "series",
+      "values": [
+       1577192,
+       1838757,
+       1957934,
+       1999130,
+       1912593,
+       2189290,
+       2193118,
+       2225541,
+       2306476,
+       2236825,
+       2345686,
+       2576616,
+       2941017,
+       4035588
+      ],
+      "formats": [
+       "columns",
+       "area",
+       "line"
+      ]
+     },
+     {
+      "kind": "versus",
+      "from": 2209329.5,
+      "to": 4035588,
+      "fromText": "221만",
+      "toText": "404만",
+      "fromLabel": "직전 12주 평소",
+      "toLabel": "지난주"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "key": "surge:PyPI:faster-whisper:2026-11-23",
+   "subject": "pkg:faster-whisper",
+   "kind": "급증",
+   "tier": "big",
+   "score": 74.5,
+   "topic": "ai",
+   "headline": "지난주 faster‑whisper 다운로드가 평소의 1.7배",
+   "card": {
+    "id": "ev-surge-faster-whisper",
+    "k": "PyPI 다운로드",
+    "big": "1.7배",
+    "bl": "지난주 다운로드 · 평소와 비교",
+    "title": "지난주 faster‑whisper 다운로드가 평소의 1.7배",
+    "easy": "평소 한 주보다 1.7배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
+    "body": "평일 하루 87만회, 직전 12주 평소는 53만회. 같은 주 대조군은 평소의 1.11배였습니다.",
+    "src": "PyPI 평일 다운로드 · 8월 24일 주–11월 23일 주",
+    "viz": [
+     {
+      "kind": "series",
+      "values": [
+       237656,
+       285645,
+       294361,
+       304896,
+       356143,
+       419208,
+       491489,
+       567273,
+       609978,
+       677380,
+       713288,
+       769306,
+       857445,
+       873838
+      ],
+      "formats": [
+       "columns",
+       "area",
+       "line"
+      ]
+     },
+     {
+      "kind": "versus",
+      "from": 529381,
+      "to": 873838,
+      "fromText": "53만",
+      "toText": "87만",
+      "fromLabel": "직전 12주 평소",
+      "toLabel": "지난주"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "key": "surge:npm:@qwen-code/qwen-code:2026-11-23",
+   "subject": "pkg:@qwen-code/qwen-code",
+   "kind": "증가",
+   "tier": "small",
+   "score": 67.8,
+   "topic": "ai",
+   "headline": "지난주 Qwen Code 다운로드가 평소의 1.6배",
+   "card": {
+    "id": "ev-surge-@qwen-code/qwen-code",
+    "k": "npm 다운로드",
+    "big": "1.6배",
+    "bl": "지난주 다운로드 · 평소와 비교",
+    "title": "지난주 Qwen Code 다운로드가 평소의 1.6배",
+    "easy": "평소 한 주보다 1.6배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
+    "body": "평일 하루 2.2만회, 직전 12주 평소는 1.4만회. 같은 주 대조군은 평소의 1.15배였습니다.",
+    "src": "npm 평일 다운로드 · 6월 1일 주–11월 23일 주",
+    "viz": [
+     {
+      "kind": "series",
+      "values": [
+       18098,
+       24191,
+       14995,
+       11401,
+       33208,
+       9086,
+       13636,
+       16277,
+       8175,
+       10852,
+       10376.5,
+       11684,
+       14666,
+       9190.5,
+       11799,
+       11646,
+       12729,
+       15036,
+       11213,
+       14490,
+       13418,
+       21839,
+       19275,
+       25103,
+       21138,
+       21742
+      ],
+      "formats": [
+       "columns",
+       "area",
+       "line"
+      ]
+     },
+     {
+      "kind": "versus",
+      "from": 13954,
+      "to": 21742,
+      "fromText": "1.4만",
+      "toText": "2.2만",
+      "fromLabel": "직전 12주 평소",
+      "toLabel": "지난주"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "key": "surge:PyPI:vllm:2026-11-23",
+   "subject": "pkg:vllm",
+   "kind": "증가",
+   "tier": "small",
+   "score": 66,
+   "topic": "ai",
+   "headline": "지난주 vLLM 다운로드가 평소의 1.5배",
+   "card": {
+    "id": "ev-surge-vllm",
+    "k": "PyPI 다운로드",
+    "big": "1.5배",
+    "bl": "지난주 다운로드 · 평소와 비교",
+    "title": "지난주 vLLM 다운로드가 평소의 1.5배",
+    "easy": "평소 한 주보다 1.5배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
+    "body": "평일 하루 11만회, 직전 12주 평소는 7.6만회. 같은 주 대조군은 평소의 1.11배, AI 패키지 전반은 1.12배였습니다.",
+    "src": "PyPI 평일 다운로드 · 8월 24일 주–11월 23일 주",
+    "viz": [
+     {
+      "kind": "series",
+      "values": [
+       73289,
+       87519,
+       67557,
+       57255,
+       64644,
+       76128,
+       65867,
+       62169,
+       75588,
+       106402,
+       104657,
+       84103,
+       100343,
+       112384
+      ],
+      "formats": [
+       "columns",
+       "area",
+       "line"
+      ]
+     },
+     {
+      "kind": "versus",
+      "from": 75858,
+      "to": 112384,
+      "fromText": "7.6만",
+      "toText": "11만",
+      "fromLabel": "직전 12주 평소",
+      "toLabel": "지난주"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "key": "surge:PyPI:dspy:2026-11-23",
+   "subject": "pkg:dspy",
+   "kind": "증가",
+   "tier": "small",
+   "score": 63.2,
+   "topic": "ai",
+   "headline": "지난주 DSPy 다운로드가 평소의 1.4배",
+   "card": {
+    "id": "ev-surge-dspy",
+    "k": "PyPI 다운로드",
+    "big": "1.4배",
+    "bl": "지난주 다운로드 · 평소와 비교",
+    "title": "지난주 DSPy 다운로드가 평소의 1.4배",
+    "easy": "평소 한 주보다 1.4배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
+    "body": "평일 하루 31만회, 직전 12주 평소는 22만회. 같은 주 대조군은 평소의 1.11배, AI 패키지 전반은 1.12배였습니다.",
+    "src": "PyPI 평일 다운로드 · 8월 24일 주–11월 23일 주",
+    "viz": [
+     {
+      "kind": "series",
+      "values": [
+       180183,
+       210407,
+       195387,
+       216989,
+       249113,
+       253500,
+       214938,
+       244763,
+       226915,
+       210540,
+       204342,
+       244092,
+       270916,
+       314991
+      ],
+      "formats": [
+       "columns",
+       "area",
+       "line"
+      ]
+     },
+     {
+      "kind": "versus",
+      "from": 221952,
+      "to": 314991,
+      "fromText": "22만",
+      "toText": "31만",
+      "fromLabel": "직전 12주 평소",
+      "toLabel": "지난주"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "key": "surge:PyPI:openai-agents:2026-11-23",
+   "subject": "pkg:openai-agents",
+   "kind": "증가",
+   "tier": "small",
+   "score": 63,
+   "topic": "ai",
+   "headline": "지난주 OpenAI Agents 다운로드가 평소의 1.4배",
+   "card": {
+    "id": "ev-surge-openai-agents",
+    "k": "PyPI 다운로드",
+    "big": "1.4배",
+    "bl": "지난주 다운로드 · 평소와 비교",
+    "title": "지난주 OpenAI Agents 다운로드가 평소의 1.4배",
+    "easy": "평소 한 주보다 1.4배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
+    "body": "평일 하루 77만회, 직전 12주 평소는 54만회. 같은 주 대조군은 평소의 1.11배, AI 패키지 전반은 1.12배였습니다.",
+    "src": "PyPI 평일 다운로드 · 8월 24일 주–11월 23일 주",
+    "viz": [
+     {
+      "kind": "series",
+      "values": [
+       439865,
+       446734,
+       484237,
+       498994,
+       529149,
+       513103,
+       527284,
+       557433,
+       764362,
+       735727,
+       729873,
+       721452,
+       835426,
+       768143
+      ],
+      "formats": [
+       "columns",
+       "area",
+       "line"
+      ]
+     },
+     {
+      "kind": "versus",
+      "from": 543291,
+      "to": 768143,
+      "fromText": "54만",
+      "toText": "77만",
+      "fromLabel": "직전 12주 평소",
+      "toLabel": "지난주"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "key": "surge:PyPI:openai-whisper:2026-11-23",
+   "subject": "pkg:openai-whisper",
+   "kind": "증가",
+   "tier": "small",
+   "score": 60.9,
+   "topic": "ai",
+   "headline": "지난주 Whisper 다운로드가 평소의 1.3배",
+   "card": {
+    "id": "ev-surge-openai-whisper",
+    "k": "PyPI 다운로드",
+    "big": "1.3배",
+    "bl": "지난주 다운로드 · 평소와 비교",
+    "title": "지난주 Whisper 다운로드가 평소의 1.3배",
+    "easy": "평소 한 주보다 1.3배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
+    "body": "평일 하루 26만회, 직전 12주 평소는 19만회. 같은 주 대조군은 평소의 1.11배였습니다.",
+    "src": "PyPI 평일 다운로드 · 8월 24일 주–11월 23일 주",
+    "viz": [
+     {
+      "kind": "series",
+      "values": [
+       156743,
+       189272,
+       187095,
+       175253,
+       161784,
+       160347,
+       200675,
+       244364,
+       217531,
+       224669,
+       196575,
+       185321,
+       244658,
+       259947
+      ],
+      "formats": [
+       "columns",
+       "area",
+       "line"
+      ]
+     },
+     {
+      "kind": "versus",
+      "from": 192923.5,
+      "to": 259947,
+      "fromText": "19만",
+      "toText": "26만",
+      "fromLabel": "직전 12주 평소",
+      "toLabel": "지난주"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "key": "rank1:npm:@anthropic-ai/sdk:2026-11-23",
+   "subject": "pkg:@anthropic-ai/sdk",
+   "kind": "순위",
+   "tier": "small",
+   "score": 35,
+   "topic": "ai",
+   "headline": "npm에서 가장 빨리 크는 AI 패키지가 바뀌었습니다: Anthropic",
+   "card": {
+    "id": "ch-rank1-npm",
+    "k": "npm 순위",
+    "big": "+12.3%p",
+    "bl": "인기 패키지보다 더 늘어난 폭 · 4주",
+    "title": "npm에서 가장 빨리 크는 AI 패키지가 바뀌었습니다: Anthropic",
+    "easy": "npm에서 다른 패키지들보다 가장 빨리 크는 AI 도구가 바뀌었어요.",
+    "body": "지난번 1위는 Mastra.",
+    "src": "npm 평일 다운로드 · 11월 23일 주까지 4주",
+    "viz": [
+     {
+      "kind": "rank",
+      "items": [
+       {
+        "name": "Anthropic",
+        "value": 0.1232,
+        "label": "+12.3%p"
+       },
+       {
+        "name": "Ollama",
+        "value": 0.1084,
+        "label": "+10.8%p"
+       },
+       {
+        "name": "Mastra",
+        "value": 0.0959,
+        "label": "+9.6%p"
+       },
+       {
+        "name": "OpenAI",
+        "value": 0.0954,
+        "label": "+9.5%p"
+       },
+       {
+        "name": "Anthropic",
+        "value": 0.0825,
+        "label": "+8.3%p"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "key": "hftop:Qwen/Qwen3-4B-Instruct-2507:2026-11-30",
+   "subject": "hf:Qwen/Qwen3-4B-Instruct-2507",
+   "kind": "새로 진입",
+   "tier": "small",
+   "score": 18,
+   "topic": "ai",
+   "headline": "다운로드 상위 20에 새로: Qwen/​Qwen3‑4B‑Instruct‑2507",
+   "card": {
+    "id": "ch-hftop",
+    "k": "오픈 모델",
+    "big": "1개",
+    "bl": "다운로드 상위 20에 새로 든 모델",
+    "title": "다운로드 상위 20에 새로: Qwen/​Qwen3‑4B‑Instruct‑2507",
+    "easy": "많이 내려받는 오픈 AI 모델 상위 20위 안에 새 얼굴이 들어왔어요.",
+    "body": "Qwen/​Qwen3‑4B‑Instruct‑2507(1,469만).",
+    "src": "Hugging Face 다운로드 상위 · 2026-11-30",
+    "viz": []
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "key": "hftr:kandinskylab/Kandinsky-ImageSR-2.0:2026-11-30",
+   "subject": "hf:kandinskylab/Kandinsky-ImageSR-2.0",
+   "kind": "새로 진입",
+   "tier": "small",
+   "score": 12,
+   "topic": "ai",
+   "headline": "트렌딩 상위 5에 새로: kandinskylab/​Kandinsky‑ImageSR‑2.0",
+   "card": {
+    "id": "ch-hftr",
+    "k": "오픈 모델",
+    "big": "5위",
+    "bl": "Hugging Face 트렌딩",
+    "title": "트렌딩 상위 5에 새로: kandinskylab/​Kandinsky‑ImageSR‑2.0",
+    "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
+    "body": "image‑to‑image · 2026-11-24 공개.",
+    "src": "Hugging Face 트렌딩 · 2026-11-30",
+    "viz": [
+     {
+      "kind": "rank",
+      "items": [
+       {
+        "name": "Inkling-2-Mini",
+        "value": 1229,
+        "label": "21만"
+       },
+       {
+        "name": "Ternary-Bonsai-2.5-27B-GGUF",
+        "value": 738,
+        "label": "55만"
+       },
+       {
+        "name": "Inkling-2-Mini-GGUF",
+        "value": 551,
+        "label": "393만"
+       },
+       {
+        "name": "Sulphur-3",
+        "value": 513,
+        "label": "89만"
+       },
+       {
+        "name": "Kandinsky-ImageSR-2.0",
+        "value": 346,
+        "label": "1,744"
+       }
+      ]
+     }
+    ]
+   }
   }
  ]
 }
