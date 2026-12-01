@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Amazon · 리서치</title>
+<meta name="description" content="Amazon 관련 AX 리서치 모음" />
+
+<link rel="canonical" href="https://data.pivoxquant.com/briefs/tag/company-amazon" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="AX 트렌드 레이더" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:url" content="https://data.pivoxquant.com/briefs/tag/company-amazon" />
+<meta property="og:title" content="Amazon · 리서치" />
+<meta property="og:description" content="Amazon 관련 AX 리서치 모음" />
+<meta property="og:image" content="https://data.pivoxquant.com/og/home.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://data.pivoxquant.com/og/home.png" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<meta name="theme-color" content="#050505" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="manifest" href="/manifest.webmanifest" />
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-title" content="PivoxData" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="/ui.css?v=12" />
+<script>if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("/sw.js"));</script>
+<meta name="pd-auth" content="https://yjiztgummaxecriiuumt.supabase.co sb_publishable_mgqgsgdtNLUE3sqAiuKk1w_gfqalamB" />
+<meta name="pd-policy" content="2026-11-01" />
+
+<link rel="stylesheet" href="/research.css" />
+<style>
+  /* the briefings read like the rest of the site (2026-10-25): plain labels, hairline rules, bronze only where it means
+     something — no pills, no boxed cards. main's children sit on their own margins (no grid gap between every line). */
+  main{gap:0}
+  main>*,article{min-width:0}
+  .kicker{width:fit-content;font-size:13px;color:var(--mut);margin:28px 0 12px}
+  .kicker b{color:var(--bronze-hi);font-weight:600;margin-right:8px} .kicker a{color:var(--ink-2)}
+  article{max-width:720px}
+  h1.page{font-size:clamp(28px,4.4vw,40px);line-height:1.25;letter-spacing:-.03em;margin:0 0 12px;word-break:keep-all}
+  .lede{font-size:18px;line-height:1.75;color:var(--ink-2);margin:0 0 8px}
+  .meta{font-size:13px;color:var(--dim);margin:0 0 14px}
+  article h2{font-size:21px;line-height:1.4;letter-spacing:-.02em;margin:44px 0 12px}
+  article p{font-size:16.5px;line-height:1.85;color:var(--ink-2);margin:0 0 14px}
+  .src{font-size:13.5px;color:var(--mut);margin:6px 0 0;padding-left:12px;border-left:2px solid var(--bronze-line)}
+  .src a{color:var(--mut)} .src a:hover{color:var(--ink)}
+  /* a case (2026-10-26): its IT domain and the way it went in, the heading, then a small table — no box, hairlines */
+  .case-h{margin:44px 0 0} .case-h h2{margin:6px 0 14px}
+  .case-k{font-size:13px;color:var(--mut);margin:0}
+  .case{margin:0 0 20px;border-top:1px solid var(--line-2)}
+  .case>div{display:grid;grid-template-columns:76px 1fr;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+  .case dt{font-size:13px;color:var(--mut);padding-top:2px} .case dd{margin:0;font-size:15.5px;line-height:1.55;color:var(--ink)}
+  .case .none dd{color:var(--dim)} .case .q dd{font-weight:600}
+  ul.asks{margin:0 0 14px;padding-left:20px;list-style:disc} ul.asks li{font-size:16.5px;line-height:1.75;color:var(--ink-2);margin:2px 0} ul.asks li::marker{color:var(--dim)}
+  .sum{margin:44px 0 0;padding:18px 0 0;border-top:2px solid var(--bronze-line)}
+  .sum h2{margin:0 0 10px;font-size:17px} .sum ul{margin:0;padding-left:18px} .sum li{font-size:15.5px;line-height:1.75;color:var(--ink-2)}
+  .basis{margin:36px 0 0} .basis h2{font-size:15px;margin:0 0 8px;color:var(--ink)} .basis p{font-size:14px;line-height:1.7;color:var(--mut)}
+  .srcs{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px;font-size:14px} .srcs .d{color:var(--dim);font-size:12.5px}
+  .chips{display:flex;flex-wrap:wrap;gap:4px 14px;margin:10px 0 0}
+  .chip{font-size:13px;color:var(--mut)} .chip::before{content:"#";color:var(--dim);margin-right:1px} .chip:hover{color:var(--ink);text-decoration:underline}
+  .pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:40px 0 0}
+  .pn a{display:block;padding:14px 0;border-top:1px solid var(--line-2);color:var(--ink-2);font-size:14.5px;line-height:1.5}
+  .pn a:hover{text-decoration:none} .pn small{display:block;color:var(--dim);font-size:12px;margin-bottom:2px} .pn .next{text-align:right}
+  .rel{margin:36px 0 0} .rel h2{font-size:15px;margin:0 0 10px}
+  .more-links{display:flex;flex-wrap:wrap;gap:10px 18px;margin:28px 0 0;font-size:14px}
+  .intro{font-size:16px;color:var(--mut);max-width:640px;margin:0 0 20px}
+  .install{display:grid;gap:10px;max-width:760px;margin:0 0 24px;padding:14px 0;border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2);font-size:14px;color:var(--ink-2)}
+  .install .row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px} .install b{color:var(--ink)}
+  .install .alerts{padding-top:10px;border-top:1px solid var(--line)} .install label{display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+  .install input{accent-color:var(--bronze);width:16px;height:16px}
+  .install button{font:inherit;font-weight:600;padding:7px 14px;border-radius:var(--radius-cta);border:0;background:var(--bronze);color:#120e09;cursor:pointer}
+  .install .row button:first-of-type{margin-left:auto} .install button.ghost{background:none;border:1px solid var(--line-2);color:var(--mut)}
+  .install small{color:var(--mut)} .install small:empty{display:none} .install [hidden]{display:none}
+  /* a wide screen gets the alerts only: installing on the home screen is a phone thing */
+  @media(min-width:641px){ .install>.row:first-child,#install-ios{display:none} .install .alerts{padding-top:0;border-top:0} }
+  @media(max-width:640px){
+    main{gap:14px;padding-top:6px} .kicker{margin:14px 0 4px} .intro{margin-bottom:6px}
+    h1.page{font-size:28px}
+    .pn{grid-template-columns:1fr}.pn .next{text-align:left}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="topbar">
+  <a class="brand" href="/" aria-label="PivoxData — AX 트렌드 레이더 처음으로">Pivox<span class="b">Data</span></a>
+  <details class="tb-search"><summary aria-label="리서치 검색" title="리서치 검색"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15zM21 21l-5.2-5.2"/></svg></summary>
+    <form action="/briefs" method="get" role="search"><input type="search" name="q" placeholder="회사 · 사례 · 주제로 리서치 찾기" aria-label="리서치 검색" autocomplete="off" enterkeyhint="search" required /><button type="submit">찾기</button></form>
+  </details>
+  <nav class="nav" aria-label="사이트"><a href="/briefs">리서치</a><a href="/#news">공식 발표</a><a href="/#ax">지표</a><a href="/#glossary">용어 풀이</a><a href="/map">데이터 지도</a><a href="/saved" data-acct="saved" class="nav-acct">저장<span class="x">한 리서치</span><span class="n"></span></a><a href="/login" data-acct="login">로그인</a></nav>
+</header>
+
+<main>
+<div class="kicker"><b>리서치</b>회사·기관</div>
+  <h1 class="page">Amazon</h1>
+  <p class="intro">회사·기관 'Amazon' 관련 리서치 1편이에요. 형식을 가리지 않고 모았어요.</p>
+  
+  <ul class="list r-list"><li class="r-item" id="r-2026-12-02" data-format="news" data-topics="security erp cloud data" data-q="ai를 운영에 올리기 전, 울타리부터 친 한 주 이번 주 공식 발표 7건은 ai 모델의 성능보다 운영에 올리기 전에 챙길 것을 더 많이 다뤘어요. 보안 점검용 모델, 모델 위험 평가 기준, 데이터 거버넌스, ai 학습 동의 설정이 차례로 나왔어요. 각 발표를 도입 사례로 읽고, 우리 프로젝트에서 확인할 점으로 정리해요. 이번 주 ax 사건 보안·규제 erp·백오피스 클라우드·인프라 데이터·분석 보안·안전 인수·투자·제휴 데이터 openai nvidia databricks amazon mckinsey google 이번 주 발표는 어디서 나왔나 openai, amazon, databricks의 발표는 미국 라스베이거스에서 열린 aws re:invent 2026에서 나왔어요. nvidia는 gtc washington, d.c. 행사에서 모델 위험 평가 도구를 발표했어요. mckinsey는 공급망과 제조 기업의 현금 관리를 다룬 리서치 2건을 냈고, google은 검색 활동을 ai 학습에서 뺄 수 있는 설정을 발표했어요. mckinsey 리서치 2건은 원문을 읽지 못해 제목과 요약만 근거로 써요. 발표한 곳도 영역도 다르지만, 모두 ai를 실제 업무에 올릴 때 무엇을 먼저 갖출지에 닿아 있어요. 그래서 한 이야기로 묶어 읽어요. openai nvidia databricks amazon mckinsey google mckinsey openai, 보안 점검용 모델을 bedrock에 올려요 openai는 aws와의 협력을 넓혀, aws의 ai 모델 서비스 amazon bedrock에서 사이버 보안용 모델을 제공한다고 발표했어요. 대상 aws 고객은 daybreak red로 gpt-6 cyber를, daybreak blue로 gpt-6 sol과 gpt-6 luna를 쓸 수 있다고 했어요. 쓰임새는 자사 애플리케이션에서 공격에 악용될 수 있는 결함을 찾고 방어 체계를 시험하는 일이에요. 발표에 든 예는 jpmorgan chase예요. 이 은행 보안팀은 bedrock에서 이 모델을 레드팀 활동과 모의 해킹에 쓰고 있고, 약점을 찾은 뒤 대응을 평가하기까지 걸리는 시간을 줄이려 한다고 했어요. 어떤 변경을 할지는 보안팀이 정한다고 openai는 밝혔어요. openai는 필수 서비스 업종의 대상 고객에게 최대 $25 million 규모의 aws 크레딧을 내놓고, 고객 한 곳당 $50,000까지 받을 수 있다고 했어요. 크레딧은 2027년 3월 31일에 만료돼요. 또 aws continuum을 daybreak와 이어, 고객 aws 환경의 네트워크 경로와 접근 권한을 근거로 실제로 악용 가능한 취약점부터 가려낸다고 했어요. 보안·규제 영역에서 ai가 점검 도구로 들어오되, 판단은 사람에게 남겨 두는 구조로 읽혀요. 발표 속 설명처럼 같은 결함도 고객 기록에 닿는 공개 서비스냐, 격리된 시험 환경이냐에 따라 급한 정도가 달라요. 그래서 모의 해킹용 ai가 어떤 시스템까지 들여다볼지, 크레딧이 끝난 뒤 비용은 누가 댈지를 도입 전에 정해 두어야 해요. openai와 aws (openai 발표) daybreak cyber 모델·aws 크레딧 기업 보안팀의 취약점 점검 amazon bedrock에서 제공 openai aws와 openai, 엔지니어가 고객 현장으로 들어가요 amazon은 같은 협력을 aws 쪽에서 발표하며, 두 회사 엔지니어가 함께 고객을 돕는 새 공동 서비스를 내놨어요. 고객은 2026년 6월에 처음으로 bedrock에서 openai 모델과 코딩 에이전트 codex를 쓸 수 있게 됐어요. amazon은 bedrock에서 6개월이 안 되는 동안 openai 모델이 다른 어떤 공급사보다 빨리 늘었다고 밝혔어요. 새 방식은 aws와 openai 엔지니어가 고객사 자체 환경 안에서 고객 팀과 함께 ai를 운영 단계로 올리는 형태예요. amazon은 alphasense 등 5곳이 이미 bedrock에서 openai 모델을 쓰고 있다고 했어요. alphasense는 gpt-6.2로 상시 에이전트 superanalyst를 돌리고, 투자은행 딜 팀이 실사 질문을 맡기면 인용 가능한 근거를 단 투자 메모를 돌려받는다고 설명했어요. 클라우드·인프라 프로젝트에서 모델 공급과 구축 인력이 한 묶음으로 들어온다는 뜻이에요. 시범 단계에서 멈춘 과제를 운영으로 넘기는 일에 외부 일손이 직접 붙는 구조예요. alphasense가 토큰 처리량이 늘어나는 수요를 따라올지를 언급한 점도, 운영 단계에서는 용량과 비용이 함께 걸린다는 점을 보여 줘요. 외부 엔지니어가 우리 환경에 들어오면 접근 권한의 범위와 기간부터 정해야 해요. 그들이 떠난 뒤에도 내부 팀이 운영을 이어 갈 수 있도록 지식 이전 계획을 함께 세웠는지도 확인할 점이에요. aws와 openai (amazon 발표) 공동 현장 배치 엔지니어링 고객사 자체 환경의 ai 운영 양사 엔지니어가 고객팀과 협업 amazon nvidia, 모델 위험을 재는 공통 잣대를 내놨어요 nvidia는 개발자와 기업이 모델 위험을 평가하고 완화책을 시험하도록 돕는 model risk bench를 발표했어요. microsoft와 함께 해 온 위험 관리·평가 작업이 바탕이에요. 두 회사는 사이버 보안, 데이터 보호, 콘텐츠, 사람과 ai의 상호작용, 편향을 아우르는 공통 위험 분류 체계와 평가 지침을 만들었다고 밝혔어요. 도구 모음에는 공유된 위험 정의, 평가, 위험을 줄이기 위한 추가 학습이 함께 들어 있어요. open secure ai alliance 참여사들도 힘을 보태, fleet ai는 악의적인 도구 호출이나 위임받은 권한을 넘는 행동, 샌드박스 탈출 같은 문제를 평가하는 항목을 내놨어요. 별도로 artificial analysis는 이 분류 체계를 적용해 여러 모델을 비교하는 safety index를 운영하고, 해로운 요청과 정상 요청을 모두 시험한다고 했어요. 보안·규제 영역에서 모델 위험 점검이 회사마다 따로 만든 기준이 아니라 공통 분류로 묶이는 흐름으로 읽혀요. 정상 요청까지 시험하는 이유는 안전장치를 세게 걸었을 때 쓸모 있는 답변까지 막히지 않는지 보려는 데 있다고 발표는 설명해요. 에이전트가 권한을 넘는 행동을 평가 항목에 넣은 점은 ai 에이전트 도입 프로젝트와 바로 닿아 있어요. 우리 회사의 ai 평가 기준이 사이버 보안, 데이터 보호, 편향을 모두 다루는지 점검해 볼 때예요. 안전장치를 넣은 뒤 업무 답변 품질이 떨어지지 않았는지 재는 시험도 있는지 확인해야 해요. nvidia (microsoft와 공동 작업) model risk bench 평가 도구 모음 ai 모델의 위험 평가·완화 공통 위험 분류·평가 지침 공유 nvidia databricks, 데이터를 고객 계정에 둔 채 다뤄요 databricks는 2026 aws 올해의 파트너상에서 에너지·유틸리티, 헬스케어·생명과학, 소매·소비재 등 5개 부문을 받았다고 발표했어요. 에이전트 ai 도구, 마켓플레이스 등 8개 부문에서는 최종 후보에 올랐다고 했어요. 수상 소식이지만 발표에는 고객이 어떻게 쓰는지가 함께 적혀 있어 사례로 읽어요. databricks에 따르면 고객은 데이터를 자기 aws 계정에 둔 채, 관리 도구 unity catalog로 데이터와 모델, 에이전트를 한곳에서 관리해요. 모델은 amazon bedrock 모델을 포함해 고객이 고를 수 있고, genie로는 누구나 일상 언어로 자기 데이터에 질문할 수 있다고 했어요. 에너지 업계 트레이더와 분석가는 원자재, 가격, 운송 데이터를 코드 없이 묻고 찾고, 생명과학 팀은 임상·영업·공급망 분석을 한 플랫폼에서 돌린다고 밝혔어요. 데이터·분석 프로젝트에서 거버넌스가 ai 도입의 출발점이 된다는 뜻이에요. 모델과 에이전트까지 데이터와 같은 관리 체계 안에 넣는다는 점이 이번 발표의 핵심으로 읽혀요. 현업이 직접 묻는 도구가 늘수록, 누가 어떤 데이터에 닿을 수 있는지가 먼저 정리돼 있어야 해요. 우리 회사는 데이터, 모델, 에이전트의 권한을 한 화면에서 보고 있나요? 데이터가 흩어진 채로 자연어 질의 도구를 먼저 열면, 권한 밖의 데이터가 답변에 섞일 수 있어 순서를 따져 봐야 해요. databricks (aws 파트너 어워드) unity catalog·genie 고객사 aws 계정 안의 데이터·ai 데이터를 고객 계정에 둔 채 관리 databricks mckinsey, 공급망 운영에 에이전트를 제안해요 mckinsey는 변동성이 큰 환경에서의 공급망 운영 모델을 다룬 리서치를 냈어요. 원문을 읽지 못해 제목과 요약만 근거로 써요. 요약에 따르면 회복력은 모든 곳에 여유분을 쌓는 것과 다르다고 mckinsey는 말해요. mckinsey는 핵심 운영은 가볍게 유지하고, 가장 큰 위험을 겨냥한 구조적 조치를 하며, ai 에이전트로 부족이 닥치기 전에 움직이라고 제안했어요. 어떤 시스템에 어떻게 붙이는지, 실제 도입한 기업이 어디인지는 요약에 없어요. erp·백오피스 영역에서 에이전트가 공급망 판단의 앞단에 들어오는 그림으로 읽혀요. 재고를 넉넉히 쌓는 방식 대신, 위험이 큰 지점을 골라 미리 대응하는 쪽으로 무게가 옮겨 간다는 뜻이에요. 이런 구상이 돌아가려면 에이전트가 부족 신호를 미리 읽을 만큼 공급망 데이터가 모여 있어야 해요. 구매, 재고, 협력사 정보가 erp와 주변 시스템에 흩어져 있다면 연동부터 확인해야 해요. 공급망 리더 (mckinsey 리서치) ai 에이전트 공급망 운영 핵심은 가볍게, 큰 위험에 집중 mckinsey mckinsey, ai로 확보한 현금을 ai에 다시 써요 mckinsey는 제조 기업의 현금 최적화를 다룬 리서치를 냈어요. 이 글도 원문을 읽지 못해 제목과 요약만 근거로 써요. mckinsey는 제조 기업이 재무 건전성을 지키는 일과 ai 투자 가운데 하나를 고를 필요가 없다고 주장했어요. 요약에 따르면 ai 자체가 현금을 풀어 주고, 그렇게 확보한 돈으로 다음 ai·자동화 투자를 댈 수 있다는 구상이에요. 어느 업무에 어떤 도구를 쓰는지는 요약에 없어요. 참고로 ramp ai index(미국 기업의 유료 결제 기록 기준)에서 ai 도구에 돈을 내는 제조 기업 비율은 2026년 10월 62.8%였고, 1년 새 +19.6%p 늘었어요. erp·백오피스 영역에서 ai가 재무 업무의 도구이면서 다음 투자의 재원이 된다는 뜻이에요. ai 예산을 별도 항목으로 따로 받기보다 현금 흐름 개선과 묶어 설명하는 구조로 읽혀요. 이 구조를 쓰려면 ai로 확보한 현금을 어떤 재무 지표로 잴지 먼저 합의해야 해요. 지표 없이 재원을 약속하면 다음 단계 투자 판단이 흔들릴 수 있어요. 제조 기업 (mckinsey 리서치) ai·자동화 현금 관리·재무 ai로 확보한 현금을 다음 투자에 mckinsey google, 검색 기록과 ai 학습 동의를 나눠요 google은 검색 서비스 기록에 새 모델 학습 설정을 추가한다고 발표했어요. 사용자는 검색 서비스 기록을 켜 둔 채, 앞으로의 활동이 생성형 ai 모델 학습에 쓰이지 않도록 고를 수 있어요. 대상은 google 검색, 지도, 쇼핑을 포함한 검색 서비스예요. google은 이 설정을 앞으로 몇 달에 걸쳐 전 세계에 배포한다고 밝혔어요. 기업 도입 사례가 아닌 소비자 설정 변경이에요. 보안·규제 영역에서 기록을 남기는 일과 그 기록을 ai 학습에 쓰는 일을 따로 다룬다는 뜻이에요. 지금까지 하나로 묶여 있던 동의가 두 갈래로 나뉜 셈이에요. 고객 데이터를 쓰는 기업 ai 서비스도 같은 질문을 받을 수 있어요. 우리 서비스는 고객이 기록 보관은 유지하면서 ai 학습에서만 빠질 선택지를 주는지, 그 선택이 데이터 파이프라인에 반영되는지 확인해 두어야 해요. google ai 학습 제외 설정 검색·지도·쇼핑 활동 기록 몇 달에 걸쳐 전 세계에 배포 google 영역을 가로질러 보이는 흐름 이번 주 발표는 보안 점검, 모델 위험 평가, 데이터 거버넌스, 학습 동의로 이어져요. 영역은 달라도 모두 모델을 고르기 전, 운영에 올리기 전에 둘러칠 울타리를 다뤘어요. 최근 30일 동안 보안·규제 영역의 회사·정부 공식 ax 발표는 23건이었고, nvidia 4건, openai 3건 순으로 많았어요. 같은 기간 ai 에이전트 영역 발표는 62건으로 가장 많았어요. 에이전트 발표가 쌓이는 만큼 그 에이전트를 통제하는 장치에 대한 발표도 함께 나오고 있다고 볼 수 있어요. 또 하나의 공통점은 사람의 판단을 남겨 두는 설계예요. jpmorgan chase 보안팀은 변경 결정을 직접 하고, nvidia의 평가 항목은 에이전트가 위임받은 권한을 넘는지를 봐요. openai nvidia databricks amazon google it 컨설팅 관점 이번 흐름은 erp·crm·클라우드·데이터·보안 어느 영역의 ai 도입이든, 모델 선정보다 권한 범위, 위험 평가 기준, 데이터 관리 체계, 동의 관리를 먼저 설계해야 한다는 뜻으로 읽혀요. 외부 엔지니어와 크레딧처럼 도입을 돕는 지원이 늘수록, 지원이 끝난 뒤의 운영 주체와 비용도 처음부터 함께 그려야 해요. · ai가 점검하거나 접근할 시스템 범위와 외부 인력의 권한 기간을 정했나요? · 모델 위험 평가 기준이 사이버 보안, 데이터 보호, 편향을 함께 다루나요? · 데이터, 모델, 에이전트의 권한을 한곳에서 관리하고 있나요? · 고객이 ai 학습에서만 빠질 수 있는 선택지를 데이터 흐름에 반영했나요? · 크레딧이나 지원이 끝난 뒤의 ai 비용을 어떤 재원과 지표로 댈지 정했나요? openai와 aws는 bedrock에서 보안 점검용 cyber 모델과 크레딧, 현장 엔지니어를 함께 내놨어요. nvidia는 microsoft와 만든 공통 위험 분류로 model risk bench를 발표했어요. databricks는 데이터를 고객 aws 계정에 둔 채 데이터·모델·에이전트를 한곳에서 관리한다고 밝혔어요. google은 검색 기록 보관과 ai 학습 동의를 나눴어요. 도입 전에 권한 범위, 위험 평가 기준, 운영 이후 비용을 먼저 정해야 해요."><a class="r-card" href="/briefs/2026-12-02"><span class="r-k"><b>이번 주 AX 사건</b><span>보안·규제</span><span>ERP·백오피스</span><span>클라우드·인프라</span><span>데이터·분석</span></span><span class="r-t">AI를 운영에 올리기 전, 울타리부터 친 한 주</span><span class="r-l">이번 주 공식 발표 7건은 AI 모델의 성능보다 운영에 올리기 전에 챙길 것을 더 많이 다뤘어요. 보안 점검용 모델, 모델 위험 평가 기준, 데이터 거버넌스, AI 학습 동의 설정이 차례로 나왔어요. 각 발표를 도입 사례로 읽고, 우리 프로젝트에서 확인할 점으로 정리해요.</span><span class="r-m"><time datetime="2026-12-02">2026년 12월 2일</time><span>사례 7건 · 공식 발표 7건</span></span><img class="r-th" src="/social/out/2026-12-02/01.png" alt="" width="1080" height="1350" loading="lazy" decoding="async" /></a><div class="chips"><a class="chip theme" href="/briefs/tag/theme-deal">인수·투자·제휴</a><a class="chip company" href="/briefs/tag/company-openai">OpenAI</a><a class="chip company" href="/briefs/tag/company-nvidia">NVIDIA</a><a class="chip company" href="/briefs/tag/company-databricks">Databricks</a><a class="chip company" href="/briefs/tag/company-amazon">Amazon</a><a class="chip company" href="/briefs/tag/company-mckinsey">McKinsey</a><a class="chip company" href="/briefs/tag/company-google-ai">Google</a></div></li></ul>
+  <aside class="install" id="install">
+  <div class="row"><b>폰에 설치하기</b><span>홈 화면에 앱처럼 두고 새 리서치를 바로 확인하세요.</span><button type="button" id="install-btn" hidden>앱 설치</button></div>
+  <small id="install-ios" hidden>아이폰: 사파리 공유 버튼 → "홈 화면에 추가" (알림도 홈 화면에 추가한 뒤 켤 수 있어요)</small>
+  <div class="row alerts" id="alerts"><b>새 리서치 알림</b>
+    <label><input type="checkbox" value="news" checked /> 이번 주 AX 사건</label>
+    <label><input type="checkbox" value="policy" checked /> AI 정책 업데이트</label>
+    <label><input type="checkbox" value="monthly" checked /> 월간 AX 리포트 · 월간 정리</label>
+    <label><input type="checkbox" value="other" /> 그 밖의 리서치</label>
+    <button type="button" id="push-on">알림 받기</button><button type="button" id="push-off" class="ghost" hidden>알림 끄기</button>
+  </div>
+  <small id="push-state" aria-live="polite"></small>
+</aside>
+<script>
+(() => { let ev; const $ = (id) => document.getElementById(id), standalone = matchMedia("(display-mode: standalone)").matches, ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  if (standalone) document.querySelector(".install .row").hidden = true;
+  else if (ios) $("install-ios").hidden = false;
+  addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); ev = e; $("install-btn").hidden = false; });
+  $("install-btn").addEventListener("click", async () => { if (!ev) return; ev.prompt(); await ev.userChoice; ev = null; $("install-btn").hidden = true; });
+})();
+</script>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+window.OneSignalDeferred = window.OneSignalDeferred || [];
+OneSignalDeferred.push(async (OneSignal) => {
+  await OneSignal.init({ appId: "412fcb69-79ba-4111-a1dc-bb4ca940dcab", serviceWorkerPath: "sw.js", serviceWorkerParam: { scope: "/" } });
+  const $ = (id) => document.getElementById(id), boxes = [...document.querySelectorAll(".alerts input")];
+  const show = async () => {
+    const on = OneSignal.Notifications.permission && OneSignal.User.PushSubscription.optedIn;
+    const tags = on ? await OneSignal.User.getTags() : {};
+    if (on) boxes.forEach((b) => (b.checked = tags[b.value] === "1"));
+    $("push-on").textContent = on ? "알림 저장" : "알림 받기"; $("push-off").hidden = !on;
+    $("push-state").textContent = on ? "알림이 켜져 있어요. 받을 형식을 바꾸고 저장할 수 있어요." : "";
+  };
+  $("push-on").addEventListener("click", async () => {
+    const picked = boxes.filter((b) => b.checked).map((b) => b.value);
+    if (!picked.length) { $("push-state").textContent = "받을 형식을 하나 이상 골라 주세요."; return; }
+    if (!OneSignal.Notifications.isPushSupported()) { $("push-state").textContent = /iphone|ipad|ipod/i.test(navigator.userAgent) ? "아이폰은 먼저 홈 화면에 추가한 뒤, 그 앱에서 알림을 켤 수 있어요." : "이 브라우저는 알림을 지원하지 않아요."; return; }
+    await OneSignal.Notifications.requestPermission();
+    if (!OneSignal.Notifications.permission) { $("push-state").textContent = "브라우저에서 알림이 허용되지 않았어요."; return; }
+    await OneSignal.User.PushSubscription.optIn();
+    await OneSignal.User.addTags(Object.fromEntries(boxes.map((b) => [b.value, b.checked ? "1" : "0"])));
+    await show(); $("push-state").textContent = "알림을 켰어요. 새 리서치가 올라오면 알려 드릴게요.";
+  });
+  $("push-off").addEventListener("click", async () => { await OneSignal.User.PushSubscription.optOut(); await show(); $("push-state").textContent = "알림을 껐어요."; });
+  OneSignal.User.PushSubscription.addEventListener("change", show);
+  await show();
+});
+</script>
+  
+
+</main>
+
+<footer class="site">
+  <span>AX 트렌드 레이더 · 매일 갱신 · 무료</span>
+  <span class="links"><a href="/briefs">리서치</a><a href="/#news">공식 발표</a><a href="/#ax">지표</a><a href="/#glossary">용어 풀이</a><a href="/map">데이터 지도</a><a href="/#more">방법·검산</a><a href="https://github.com/seanbae-analyst/pivoxdata" target="_blank" rel="noopener">GitHub</a><a href="/terms">이용약관</a><a href="/privacy">개인정보 처리방침</a></span>
+</footer>
+
+<script>
+(() => { const p = location.pathname;
+  document.querySelectorAll(".topbar .nav a").forEach((a) => { const u = new URL(a.href); a.toggleAttribute("aria-current", u.pathname !== "/" && p.startsWith(u.pathname)); });
+  const s = document.querySelector(".tb-search");
+  if (s) {
+    const q = s.querySelector("input");
+    // "toggle" arrives a moment after the click: what was typed meanwhile stays
+    s.addEventListener("toggle", () => { if (s.open) { if (!q.value) q.value = new URLSearchParams(location.search).get("q") ?? ""; q.focus(); } });
+    s.addEventListener("keydown", (e) => { if (e.key === "Escape") { s.open = false; s.querySelector("summary").focus(); } });
+    document.addEventListener("click", (e) => { if (s.open && !s.contains(e.target)) s.open = false; });
+  } })();
+</script>
+<script type="module" src="/account.js"></script>
+</div>
+</body>
+</html>

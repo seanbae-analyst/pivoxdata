@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-02",
+ "images": [
+  "01.png",
+  "02.png",
+  "03.png",
+  "04.png",
+  "05.png",
+  "06.png",
+  "07.png",
+  "08.png",
+  "09.png",
+  "10.png",
+  "11.png",
+  "12.png",
+  "13.png",
+  "14.png",
+  "15.png",
+  "16.png",
+  "17.png",
+  "18.png",
+  "19.png"
+ ],
+ "image_base": "https://data.pivoxquant.com/social/out/2026-12-02/",
+ "caption": "이번 주 AX 발표는 AI를 운영에 올리기 전의 보안과 거버넌스를 다뤘어요.\nOpenAI는 Amazon Bedrock에 Cyber 모델을 올렸고, JPMorgan Chase는 이를 모의 해킹에 쓰고 있어요.\nAWS와 OpenAI는 고객사 환경에 두 회사 엔지니어를 함께 보내는 방식을 발표했어요.\nNVIDIA는 Microsoft와 만든 위험 분류 기준으로 Model Risk Bench를 내놨어요.\nDatabricks는 데이터를 고객 AWS 계정에 둔 채 Unity Catalog로 관리한다고 했어요.\nMcKinsey는 공급망에서 AI 에이전트로 부족에 먼저 대응하라고 했어요.\nMcKinsey는 제조 기업이 AI로 확보한 현금을 다음 AI 투자에 쓸 수 있다고 밝혔어요.\nGoogle은 검색 기록은 남기고 AI 학습에서는 빠질 수 있는 설정을 발표했어요.\n최근 30일 보안·규제 공식 발표는 23건이에요.\n우리 AI가 접근할 시스템 범위는 정해 두었나요?\n\n자세한 풀이: data.pivoxquant.com/briefs/2026-12-02\n출처(공식 발표): OpenAI · NVIDIA · Databricks · Amazon · McKinsey · Google — 원문 링크는 리서치 글에\n\n#AX #AI전환 #AI뉴스 #기업AI #IT컨설팅 #디지털전환 #인공지능",
+ "caption_source": "claude",
+ "caption_via": "Claude Code",
+ "story": {
+  "format": "newstheme",
+  "format_name": "AX 사건 묶어 보기",
+  "source": "claude",
+  "slides": 19
+ },
+ "caption_note": null,
+ "mode": "news",
+ "event": null,
+ "insights": [],
+ "checked": {
+  "numbers_allowed": 99,
+  "problems": []
+ }
+}

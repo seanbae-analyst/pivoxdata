@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-30",
+ "built_at": "2026-12-01",
  "page": "https://data.pivoxquant.com/",
  "topics": [
   {
@@ -313,11 +313,11 @@
     {
      "id": "dom-all",
      "k": "IT 영역 · 한눈에",
-     "big": "113건",
+     "big": "126건",
      "bl": "최근 30일 회사·정부 공식 AX 발표 · 한 발표가 여러 영역에 들 수 있어요",
      "title": "발표가 가장 많은 IT 영역은 AI 에이전트",
      "easy": "",
-     "body": "AI 에이전트 52건 · 클라우드·인프라 32건 · 업무 도구 23건 · 보안·규제 19건 · CRM·고객 12건 · 데이터·분석 10건 · ERP·백오피스 6건",
+     "body": "AI 에이전트 62건 · 클라우드·인프라 32건 · 업무 도구 24건 · 보안·규제 23건 · CRM·고객 12건 · 데이터·분석 12건 · ERP·백오피스 8건",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -325,8 +325,8 @@
        "items": [
         {
          "name": "AI 에이전트",
-         "value": 52,
-         "label": "52건"
+         "value": 62,
+         "label": "62건"
         },
         {
          "name": "클라우드·인프라",
@@ -335,13 +335,13 @@
         },
         {
          "name": "업무 도구",
-         "value": 23,
-         "label": "23건"
+         "value": 24,
+         "label": "24건"
         },
         {
          "name": "보안·규제",
-         "value": 19,
-         "label": "19건"
+         "value": 23,
+         "label": "23건"
         },
         {
          "name": "CRM·고객",
@@ -355,11 +355,11 @@
     {
      "id": "dom-agents",
      "k": "IT 영역 · AI 에이전트",
-     "big": "52건",
+     "big": "62건",
      "bl": "최근 30일 공식 발표 · 스스로 일하는 AI·업무 자동화 이야기",
      "title": "AI 에이전트, Snowflake 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: Amazon 11/30 — AWS Quick’s new AI-native productivity tools transform how work gets done · SAP 11/27 — Building Your First Agentic Use Case: New Whitepaper Offers a Road Map for Enterprise AI · McKinsey 11/24 — What is the agentic factory? An update to the machinery of transformation for financial-services businesses",
+     "body": "최근: Databricks 12/1 — Aurasell runs millisecond AI sales agents with Lakehouse//RT · Amazon 12/1 — AWS Continuum now provides end-to-end security for AI agents and software at machine speed · Amazon 12/1 — AWS Greenlight lets organizations trust AI agents with their most complex work",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -377,18 +377,18 @@
         },
         {
          "name": "Databricks",
+         "value": 8,
+         "label": "8건"
+        },
+        {
+         "name": "McKinsey",
          "value": 7,
          "label": "7건"
         },
         {
-         "name": "McKinsey",
-         "value": 4,
-         "label": "4건"
-        },
-        {
          "name": "Salesforce",
-         "value": 4,
-         "label": "4건"
+         "value": 6,
+         "label": "6건"
         }
        ]
       }
@@ -401,7 +401,7 @@
      "bl": "최근 30일 공식 발표 · 클라우드·데이터센터·칩·주권 AI 이야기",
      "title": "클라우드·인프라, NVIDIA 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: SAP 11/30 — How SAP Is Helping Accelerate India’s Growth · 과학기술정보통신부 11/27 — [보도참고] 초대형 사업 인공지능 데이터센터, 동해에서 떠오르다 · Amazon 11/23 — Amazon to purchase Decart's AI optimization technology to advance chip and model innovation for customers",
+     "body": "최근: SAP 11/30 — How SAP Is Helping Accelerate India’s Growth · McKinsey 11/30 — How M Group built a platform-led operating model to deliver better and faster outcomes for its clients · 과학기술정보통신부 11/27 — [보도참고] 초대형 사업 인공지능 데이터센터, 동해에서 떠오르다",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -419,8 +419,8 @@
         },
         {
          "name": "McKinsey",
-         "value": 4,
-         "label": "4건"
+         "value": 5,
+         "label": "5건"
         },
         {
          "name": "영국 정부",
@@ -439,11 +439,11 @@
     {
      "id": "dom-work",
      "k": "IT 영역 · 업무 도구",
-     "big": "23건",
+     "big": "24건",
      "bl": "최근 30일 공식 발표 · 전 직원이 쓰는 AI 도구·협업 이야기",
      "title": "업무 도구, OpenAI 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: Amazon 11/30 — AWS Quick’s new AI-native productivity tools transform how work gets done · McKinsey 11/24 — The AI readiness gap · McKinsey 11/19 — Building pharma’s laboratory of the future",
+     "body": "최근: McKinsey 11/30 — How M Group built a platform-led operating model to deliver better and faster outcomes for its clients · Amazon 11/30 — AWS Quick’s new AI-native productivity tools transform how work gets done · McKinsey 11/24 — The AI readiness gap",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -456,8 +456,8 @@
         },
         {
          "name": "McKinsey",
-         "value": 3,
-         "label": "3건"
+         "value": 4,
+         "label": "4건"
         },
         {
          "name": "Salesforce",
@@ -481,38 +481,38 @@
     {
      "id": "dom-security",
      "k": "IT 영역 · 보안·규제",
-     "big": "19건",
+     "big": "23건",
      "bl": "최근 30일 공식 발표 · AI 보안·안전·법·규제 이야기",
-     "title": "보안·규제, 영국 정부 발표가 가장 많아요",
+     "title": "보안·규제, NVIDIA 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: 과학기술정보통신부 11/26 — ‘인공지능의 모든 순간에 사이버보안, 대한민국 인공지능 보안 역량을 하나로’ 2026 인공지능 해킹 방어대회(ACDC) 개최 · Amazon 11/23 — AI safety can’t depend on an emergency brake. It needs better engineering. · McKinsey 11/23 — Rewiring GCC countries for AI: Realizing value in government",
+     "body": "최근: NVIDIA 12/1 — From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies · Amazon 12/1 — AWS Continuum now provides end-to-end security for AI agents and software at machine speed · OpenAI 12/1 — OpenAI and AWS expand partnership at re:Invent",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
        "kind": "rank",
        "items": [
         {
+         "name": "NVIDIA",
+         "value": 4,
+         "label": "4건"
+        },
+        {
+         "name": "OpenAI",
+         "value": 3,
+         "label": "3건"
+        },
+        {
          "name": "영국 정부",
          "value": 3,
          "label": "3건"
         },
         {
+         "name": "Amazon",
+         "value": 2,
+         "label": "2건"
+        },
+        {
          "name": "과학기술정보통신부",
-         "value": 2,
-         "label": "2건"
-        },
-        {
-         "name": "McKinsey",
-         "value": 2,
-         "label": "2건"
-        },
-        {
-         "name": "Snowflake",
-         "value": 2,
-         "label": "2건"
-        },
-        {
-         "name": "NVIDIA",
          "value": 2,
          "label": "2건"
         }
@@ -565,11 +565,11 @@
     {
      "id": "dom-data",
      "k": "IT 영역 · 데이터·분석",
-     "big": "10건",
+     "big": "12건",
      "bl": "최근 30일 공식 발표 · 데이터 플랫폼·분석·거버넌스 이야기",
      "title": "데이터·분석, Databricks 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: Databricks 11/24 — Data Modeling Best Practices for an Agentic CDP, Part 1: The Data Foundation · Snowflake 11/23 — Trust AI Agents to Act: Start With Your Data Foundation · Salesforce 11/17 — Informatica from Salesforce brings Trusted Enterprise Data into Microsoft Copilot, Microsoft Foundry, and Microsoft Fabric to Accelerate AI & Analytics",
+     "body": "최근: Databricks 12/1 — Aurasell runs millisecond AI sales agents with Lakehouse//RT · Salesforce 11/30 — Informatica from Salesforce Expands Collaboration with AWS to Accelerate Enterprise AI Workflows · Databricks 11/24 — Data Modeling Best Practices for an Agentic CDP, Part 1: The Data Foundation",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -577,8 +577,8 @@
        "items": [
         {
          "name": "Databricks",
-         "value": 4,
-         "label": "4건"
+         "value": 5,
+         "label": "5건"
         },
         {
          "name": "Snowflake",
@@ -587,8 +587,8 @@
         },
         {
          "name": "Salesforce",
-         "value": 1,
-         "label": "1건"
+         "value": 2,
+         "label": "2건"
         },
         {
          "name": "NVIDIA",
@@ -607,11 +607,11 @@
     {
      "id": "dom-erp",
      "k": "IT 영역 · ERP·백오피스",
-     "big": "6건",
+     "big": "8건",
      "bl": "최근 30일 공식 발표 · 재무·회계·구매·공급망·인사 이야기",
      "title": "ERP·백오피스, SAP 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: 과학기술정보통신부 11/20 — 과기정통부, 인공지능 반도체 업계 현안 점검...국제 협력·공급망 대응 모색 · SAP 11/20 — Takeda Turns to SAP S/4HANA to Support Digital Transformation · NVIDIA 11/16 — How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future",
+     "body": "최근: SAP 12/1 — How AI Is Reshaping the SAP S/4HANA Journey · McKinsey 12/1 — Agentic supply chain: A new operating model for a volatile world · 과학기술정보통신부 11/20 — 과기정통부, 인공지능 반도체 업계 현안 점검...국제 협력·공급망 대응 모색",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -619,8 +619,13 @@
        "items": [
         {
          "name": "SAP",
-         "value": 3,
-         "label": "3건"
+         "value": 4,
+         "label": "4건"
+        },
+        {
+         "name": "McKinsey",
+         "value": 1,
+         "label": "1건"
         },
         {
          "name": "과학기술정보통신부",
@@ -1123,50 +1128,30 @@
    }
   },
   {
-   "key": "rank1:npm:@anthropic-ai/sdk:2026-11-23",
-   "subject": "pkg:@anthropic-ai/sdk",
-   "kind": "순위",
+   "key": "month:202611",
+   "subject": "month:202611",
+   "kind": "집계",
    "tier": "small",
-   "score": 35,
+   "score": 20,
    "topic": "ai",
-   "headline": "npm에서 가장 빨리 크는 AI 패키지가 바뀌었습니다: Anthropic",
+   "headline": "2026년 11월 논문 집계가 끝났습니다",
    "card": {
-    "id": "ch-rank1-npm",
-    "k": "npm 순위",
-    "big": "+12.3%p",
-    "bl": "인기 패키지보다 더 늘어난 폭 · 4주",
-    "title": "npm에서 가장 빨리 크는 AI 패키지가 바뀌었습니다: Anthropic",
-    "easy": "npm에서 다른 패키지들보다 가장 빨리 크는 AI 도구가 바뀌었어요.",
-    "body": "지난번 1위는 Mastra.",
-    "src": "npm 평일 다운로드 · 11월 23일 주까지 4주",
+    "id": "ch-month",
+    "k": "연구",
+    "big": "10,499편",
+    "bl": "2026년 11월 AI 논문",
+    "title": "2026년 11월 논문 집계가 끝났습니다",
+    "easy": "지난달 나온 논문 수 집계가 끝났어요. 분야마다 1년 전 같은 달과 비교했어요.",
+    "body": "AI 10,499편(1년 전 대비 +49%).",
+    "src": "arXiv · 2026년 11월",
     "viz": [
      {
       "kind": "rank",
       "items": [
        {
-        "name": "Anthropic",
-        "value": 0.1232,
-        "label": "+12.3%p"
-       },
-       {
-        "name": "Ollama",
-        "value": 0.1084,
-        "label": "+10.8%p"
-       },
-       {
-        "name": "Mastra",
-        "value": 0.0959,
-        "label": "+9.6%p"
-       },
-       {
-        "name": "OpenAI",
-        "value": 0.0954,
-        "label": "+9.5%p"
-       },
-       {
-        "name": "Anthropic",
-        "value": 0.0825,
-        "label": "+8.3%p"
+        "name": "AI",
+        "value": 10499,
+        "label": "10,499편"
        }
       ]
      }
@@ -1174,70 +1159,50 @@
    }
   },
   {
-   "key": "hftop:Qwen/Qwen3-4B-Instruct-2507:2026-11-30",
-   "subject": "hf:Qwen/Qwen3-4B-Instruct-2507",
-   "kind": "새로 진입",
-   "tier": "small",
-   "score": 18,
-   "topic": "ai",
-   "headline": "다운로드 상위 20에 새로: Qwen/​Qwen3‑4B‑Instruct‑2507",
-   "card": {
-    "id": "ch-hftop",
-    "k": "오픈 모델",
-    "big": "1개",
-    "bl": "다운로드 상위 20에 새로 든 모델",
-    "title": "다운로드 상위 20에 새로: Qwen/​Qwen3‑4B‑Instruct‑2507",
-    "easy": "많이 내려받는 오픈 AI 모델 상위 20위 안에 새 얼굴이 들어왔어요.",
-    "body": "Qwen/​Qwen3‑4B‑Instruct‑2507(1,469만).",
-    "src": "Hugging Face 다운로드 상위 · 2026-11-30",
-    "viz": []
-   }
-  },
-  {
-   "key": "hftr:kandinskylab/Kandinsky-ImageSR-2.0:2026-11-30",
-   "subject": "hf:kandinskylab/Kandinsky-ImageSR-2.0",
+   "key": "hftr:baidu/Unlimited-SVG:2026-12-01",
+   "subject": "hf:baidu/Unlimited-SVG",
    "kind": "새로 진입",
    "tier": "small",
    "score": 12,
    "topic": "ai",
-   "headline": "트렌딩 상위 5에 새로: kandinskylab/​Kandinsky‑ImageSR‑2.0",
+   "headline": "트렌딩 상위 5에 새로: baidu/​Unlimited‑SVG",
    "card": {
     "id": "ch-hftr",
     "k": "오픈 모델",
-    "big": "5위",
+    "big": "3위",
     "bl": "Hugging Face 트렌딩",
-    "title": "트렌딩 상위 5에 새로: kandinskylab/​Kandinsky‑ImageSR‑2.0",
+    "title": "트렌딩 상위 5에 새로: baidu/​Unlimited‑SVG",
     "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
-    "body": "image‑to‑image · 2026-11-24 공개.",
-    "src": "Hugging Face 트렌딩 · 2026-11-30",
+    "body": "image‑text‑to‑text · 2026-11-25 공개.",
+    "src": "Hugging Face 트렌딩 · 2026-12-01",
     "viz": [
      {
       "kind": "rank",
       "items": [
        {
         "name": "Inkling-2-Mini",
-        "value": 1229,
-        "label": "21만"
+        "value": 1012,
+        "label": "26만"
        },
        {
         "name": "Ternary-Bonsai-2.5-27B-GGUF",
-        "value": 738,
-        "label": "55만"
+        "value": 857,
+        "label": "79만"
        },
        {
-        "name": "Inkling-2-Mini-GGUF",
-        "value": 551,
-        "label": "393만"
+        "name": "Unlimited-SVG",
+        "value": 600,
+        "label": "206"
        },
        {
         "name": "Sulphur-3",
-        "value": 513,
-        "label": "89만"
+        "value": 505,
+        "label": "103만"
        },
        {
         "name": "Kandinsky-ImageSR-2.0",
-        "value": 346,
-        "label": "1,744"
+        "value": 440,
+        "label": "4,002"
        }
       ]
      }
@@ -1324,22 +1289,22 @@
   {
    "group": "domain",
    "id": "dom-agents",
-   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 52건 · 발표가 많은 곳: Snowflake 9건, NVIDIA 9건, Databricks 7건"
+   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 62건 · 발표가 많은 곳: Snowflake 9건, NVIDIA 9건, Databricks 8건"
   },
   {
    "group": "domain",
    "id": "dom-cloud",
-   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 32건 · 발표가 많은 곳: NVIDIA 8건, 과학기술정보통신부 6건, McKinsey 4건"
+   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 32건 · 발표가 많은 곳: NVIDIA 8건, 과학기술정보통신부 6건, McKinsey 5건"
   },
   {
    "group": "domain",
    "id": "dom-work",
-   "text": "IT 영역 업무 도구(전 직원이 쓰는 AI 도구·협업): 최근 30일 회사·정부 공식 AX 발표 23건 · 발표가 많은 곳: OpenAI 6건, McKinsey 3건, Salesforce 3건"
+   "text": "IT 영역 업무 도구(전 직원이 쓰는 AI 도구·협업): 최근 30일 회사·정부 공식 AX 발표 24건 · 발표가 많은 곳: OpenAI 6건, McKinsey 4건, Salesforce 3건"
   },
   {
    "group": "domain",
    "id": "dom-security",
-   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 19건 · 발표가 많은 곳: 영국 정부 3건, 과학기술정보통신부 2건, McKinsey 2건"
+   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 23건 · 발표가 많은 곳: NVIDIA 4건, OpenAI 3건, 영국 정부 3건"
   },
   {
    "group": "domain",
@@ -1349,12 +1314,12 @@
   {
    "group": "domain",
    "id": "dom-data",
-   "text": "IT 영역 데이터·분석(데이터 플랫폼·분석·거버넌스): 최근 30일 회사·정부 공식 AX 발표 10건 · 발표가 많은 곳: Databricks 4건, Snowflake 3건, Salesforce 1건"
+   "text": "IT 영역 데이터·분석(데이터 플랫폼·분석·거버넌스): 최근 30일 회사·정부 공식 AX 발표 12건 · 발표가 많은 곳: Databricks 5건, Snowflake 3건, Salesforce 2건"
   },
   {
    "group": "domain",
    "id": "dom-erp",
-   "text": "IT 영역 ERP·백오피스(재무·회계·구매·공급망·인사): 최근 30일 회사·정부 공식 AX 발표 6건 · 발표가 많은 곳: SAP 3건, 과학기술정보통신부 1건, NVIDIA 1건"
+   "text": "IT 영역 ERP·백오피스(재무·회계·구매·공급망·인사): 최근 30일 회사·정부 공식 AX 발표 8건 · 발표가 많은 곳: SAP 4건, McKinsey 1건, 과학기술정보통신부 1건"
   }
  ],
  "news": [
@@ -1475,6 +1440,106 @@
    "method": "정책·규제"
   },
   {
+   "id": "574d73863e",
+   "src": "openai",
+   "source": "OpenAI",
+   "kind": "company",
+   "date": "2026-12-01",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+   "link": "https://openai.com/index/openai-aws-reinvent-2026",
+   "score": 3,
+   "domains": [
+    "보안·규제"
+   ],
+   "method": "파트너십"
+  },
+  {
+   "id": "5bb4e6ec63",
+   "src": "nvidia",
+   "source": "NVIDIA",
+   "kind": "company",
+   "date": "2026-12-01",
+   "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+   "summary": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]",
+   "link": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+   "score": 3,
+   "domains": [
+    "보안·규제"
+   ],
+   "method": "파트너십"
+  },
+  {
+   "id": "b252e7c46f",
+   "src": "databricks",
+   "source": "Databricks",
+   "kind": "company",
+   "date": "2026-12-01",
+   "title": "Databricks wins five 2026 AWS Partner of the Year awards",
+   "summary": "Databricks, the Data and AI company, has been named a winner in five categories of...",
+   "link": "https://www.databricks.com/blog/databricks-wins-five-2026-aws-partner-year-awards",
+   "score": 3,
+   "domains": [],
+   "method": null
+  },
+  {
+   "id": "cdd9eee7cf",
+   "src": "amazon",
+   "source": "Amazon",
+   "kind": "company",
+   "date": "2026-12-01",
+   "title": "AWS and OpenAI partner to help enterprises secure, build, and scale AI",
+   "summary": "Collaboration between AWS and OpenAI will help customers move AI into production faster and more securely.",
+   "link": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai?utm_source=rss",
+   "score": 3,
+   "domains": [],
+   "method": "파트너십"
+  },
+  {
+   "id": "f81d90d3c9",
+   "src": "mckinsey",
+   "source": "McKinsey",
+   "kind": "research",
+   "date": "2026-12-01",
+   "title": "Agentic supply chain: A new operating model for a volatile world",
+   "summary": "Resilience doesn’t mean redundancy everywhere. Leaders can keep core operations lean, make structural moves to target the biggest risks, and use AI agents to act before shortages hit.",
+   "link": "https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world",
+   "score": 3,
+   "domains": [
+    "ERP·백오피스",
+    "AI 에이전트"
+   ],
+   "method": "연구·보고서"
+  },
+  {
+   "id": "35b6939132",
+   "src": "google-ai",
+   "source": "Google",
+   "kind": "company",
+   "date": "2026-11-30",
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+   "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "score": 3,
+   "domains": [],
+   "method": "전사 배포"
+  },
+  {
+   "id": "ceb03c168b",
+   "src": "mckinsey",
+   "source": "McKinsey",
+   "kind": "research",
+   "date": "2026-11-30",
+   "title": "How cash optimization can make AI pay for itself",
+   "summary": "Manufacturers don’t have to choose between protecting the balance sheet and investing in AI. The technology itself can help free up cash—and fund the next wave of AI and automation.",
+   "link": "https://www.mckinsey.com/industries/industrials/our-insights/how-cash-optimization-can-make-ai-pay-for-itself",
+   "score": 3,
+   "domains": [
+    "AI 에이전트"
+   ],
+   "method": "투자"
+  },
+  {
    "id": "8d6c7c64bc",
    "src": "google-ai",
    "source": "Google",
@@ -1591,63 +1656,30 @@
    "method": "연구·보고서"
   },
   {
-   "id": "0604bc2b50",
-   "src": "openai",
-   "source": "OpenAI",
-   "kind": "company",
-   "date": "2026-11-17",
-   "title": "Astra for Law leads in legal intelligence",
-   "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-   "link": "https://openai.com/index/astra-law-6-2",
-   "score": 3,
-   "domains": [
-    "업무 도구"
-   ],
+   "id": "66a86a588d",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-01",
+   "title": "인공지능 시대, 단순한 지식 전달을 넘어 혁신으로··· 미래 과학자를 길러내는 과학교사 30명 선정",
+   "summary": "",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188028",
+   "score": 1,
+   "domains": [],
    "method": "정책·규제"
   },
   {
-   "id": "58da9c66b1",
-   "src": "openai",
-   "source": "OpenAI",
-   "kind": "company",
-   "date": "2026-11-17",
-   "title": "Introducing OpenAI for Chile",
-   "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-   "link": "https://openai.com/index/introducing-openai-for-chile",
-   "score": 3,
+   "id": "67ea536f47",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-01",
+   "title": "인공지능의 핵심, 소프트웨어 대도약을 견인한 소프트웨어 산업 유공자 포상 수여",
+   "summary": "- 「2026 소프트웨어 주간」, ‘제27회 소프트웨어 산업인의 날’ 기념식 개최 - - 이 대통령, “소프트웨어는 인공지능 서비스를 구현하는 핵심 기반... 기술 사업화와 해외 진출, 핵심 인재 양성을 체계적으로 지원해 나갈 것\" -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188025",
+   "score": 1,
    "domains": [],
-   "method": "파트너십"
-  },
-  {
-   "id": "bd11114f34",
-   "src": "salesforce",
-   "source": "Salesforce",
-   "kind": "company",
-   "date": "2026-11-17",
-   "title": "Salesforce and Microsoft Announce Copilotforce, Bringing Salesforce Customer Context and Sales Workflows to Microsoft Copilot",
-   "summary": "New integrations bring Salesforce customer context and sales workflows into Microsoft Copilot, enable real-time CRM collaboration in Microsoft Teams, and connect Salesforce Data 360 with Microsoft Fabric through bidirectional zero-copy data access. Accenture is serving as design and implementation partner along with being customer zero, deploying the integrations in its own global sales organization. SAN […]",
-   "link": "https://www.salesforce.com/news/stories/copilotforce-announcement/",
-   "score": 3,
-   "domains": [
-    "CRM·고객",
-    "업무 도구"
-   ],
-   "method": "파트너십"
-  },
-  {
-   "id": "c6c361c53b",
-   "src": "openai",
-   "source": "OpenAI",
-   "kind": "company",
-   "date": "2026-11-17",
-   "title": "Introducing ChatGPT for Sales",
-   "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
-   "link": "https://openai.com/index/introducing-chatgpt-for-sales",
-   "score": 3,
-   "domains": [
-    "CRM·고객"
-   ],
-   "method": "연구·보고서"
+   "method": "정책·규제"
   },
   {
    "id": "e614f41f15",
@@ -1782,32 +1814,6 @@
    "title": "인공지능 시대의 불확실성, 시민이 묻고 답하다!",
    "summary": "",
    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3187976",
-   "score": 1,
-   "domains": [],
-   "method": "정책·규제"
-  },
-  {
-   "id": "1650540208",
-   "src": "msit",
-   "source": "과학기술정보통신부",
-   "kind": "government",
-   "date": "2026-11-17",
-   "title": "과기정통부, 인공지능 시대 국가지식정보 활용 혁신 방안 논의",
-   "summary": "- 한국지능정보사회진흥원‧국립중앙도서관과 함께 「2026년 국가지식정보 정책 발전 발표회」 개최 - - 민간·해외 지식정보 연계, 인공지능 활용 기반 강화 등 국가지식정보 정책과제 논의 -",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3187971",
-   "score": 1,
-   "domains": [],
-   "method": "정책·규제"
-  },
-  {
-   "id": "a1c947da58",
-   "src": "eu",
-   "source": "EU 집행위원회",
-   "kind": "government",
-   "date": "2026-11-17",
-   "title": "EU Leaders discuss AI and Europe's role in Ukraine peace negotiations during informal summit in Dublin",
-   "summary": "European Commission News Brussels, 17 Nov 2026 President of the European Commission, Ursula von der Leyen, was in Dublin on 12 and 13 November to attend the informal EUCO hosted by the Irish Presidency. Lea...",
-   "link": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2477",
    "score": 1,
    "domains": [],
    "method": "정책·규제"
