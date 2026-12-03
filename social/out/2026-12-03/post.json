@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-03",
+ "images": [
+  "01.png",
+  "02.png",
+  "03.png",
+  "04.png",
+  "05.png",
+  "06.png",
+  "07.png",
+  "08.png",
+  "09.png",
+  "10.png",
+  "11.png",
+  "12.png",
+  "13.png",
+  "14.png",
+  "15.png",
+  "16.png",
+  "17.png",
+  "18.png",
+  "19.png"
+ ],
+ "image_base": "https://data.pivoxquant.com/social/out/2026-12-03/",
+ "caption": "이번 주 AX 발표 7건은 AI를 이미 쓰는 시스템 안에 들이는 이야기였어요.\nAWS와 Anthropic은 Claude를 고객사 자체 데이터센터에서 돌린다고 발표했어요.\n→ 데이터를 밖에 못 내는 곳도 같은 API로 AI를 쓸 길이 생겨요.\nSalesforce와 OpenAI는 ChatGPTforce로 ChatGPT에서 CRM을 다룰 수 있게 했어요.\n→ 기존 권한과 승인 절차가 AI 안으로 따라와요.\n과기정통부는 「모두의 인공지능」에 철도 승차권 예매를 연다고 밝혔어요.\n→ 공공 예매 창구가 대화형으로 넓어져요.\nOpenAI는 Salesforce가 개발자와 지식 노동자에게 ChatGPT Enterprise와 Codex를 준다고 했어요.\n→ 제휴와 사내 배포가 한 발표에 묶였어요.\nInformatica는 데이터 거버넌스 기능을 AWS 에이전트 도구에 넣어요.\n→ 에이전트 도입 범위가 데이터 정비까지 넓어져요.\nSnowflake는 AWS와의 협력, Cortex AI 연동, 데이터 상호 운용성을 소개했어요.\nMcKinsey는 AI 도입은 널리 퍼졌지만 이익에는 아직 덜 드러났다고 봤어요.\n공통점은 새 시스템보다 기존 시스템에 AI를 붙이는 방식이라는 점이에요.\n우리 회사라면 AI에 넘길 권한과 승인 규칙부터 정했는지 확인해 보세요.\n\n자세한 풀이: data.pivoxquant.com/briefs/2026-12-03\n출처(공식 발표): 과학기술정보통신부 · Amazon · McKinsey · OpenAI · Snowflake · Salesforce — 원문 링크는 리서치 글에\n\n#AX #AI전환 #AI뉴스 #기업AI #IT컨설팅 #디지털전환 #인공지능",
+ "caption_source": "claude",
+ "caption_via": "Claude Code",
+ "story": {
+  "format": "newstheme",
+  "format_name": "AX 사건 묶어 보기",
+  "source": "claude",
+  "slides": 19
+ },
+ "caption_note": null,
+ "mode": "news",
+ "event": null,
+ "insights": [],
+ "checked": {
+  "numbers_allowed": 93,
+  "problems": []
+ }
+}

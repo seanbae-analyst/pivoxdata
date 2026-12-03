@@ -9096,6 +9096,110 @@
      }
     ]
    }
+  },
+  {
+   "date": "2026-12-03",
+   "key": "hf:Amazon-FMR/Ergo",
+   "subject": "hf:Amazon-FMR/Ergo",
+   "kind": "새 1위",
+   "tier": "big",
+   "score": 45,
+   "topic": "ai",
+   "headline": "Hugging Face 트렌딩 1위가 바뀌었습니다: Amazon‑FMR/​Ergo",
+   "card": {
+    "id": "ev-hf-trending",
+    "k": "빅 케이스 · 오픈 모델",
+    "big": "♥ 1,665",
+    "bl": "좋아요",
+    "title": "Hugging Face 트렌딩 1위가 바뀌었습니다: Amazon‑FMR/​Ergo",
+    "easy": "지금 가장 주목받는 오픈 AI 모델이 바뀌었어요.",
+    "body": "text‑generation · 2026-11-23 공개. 직전 1위는 thinkingmachines/​Inkling‑2‑Mini.",
+    "src": "Hugging Face 트렌딩 · 2026-12-03",
+    "viz": [
+     {
+      "kind": "rank",
+      "items": [
+       {
+        "name": "Ergo",
+        "value": 1435,
+        "label": "3,035"
+       },
+       {
+        "name": "Unlimited-SVG",
+        "value": 1149,
+        "label": "5,610"
+       },
+       {
+        "name": "Inkling-2-Mini",
+        "value": 903,
+        "label": "29만"
+       },
+       {
+        "name": "Ternary-Bonsai-2.5-27B-GGUF",
+        "value": 648,
+        "label": "88만"
+       },
+       {
+        "name": "Kandinsky-ImageSR-2.0",
+        "value": 485,
+        "label": "5,452"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "key": "hftr:kandinskylab/Kandinsky-ImageSR-2.0:2026-12-03",
+   "subject": "hf:kandinskylab/Kandinsky-ImageSR-2.0",
+   "kind": "새로 진입",
+   "tier": "small",
+   "score": 12,
+   "topic": "ai",
+   "headline": "트렌딩 상위 5에 새로: kandinskylab/​Kandinsky‑ImageSR‑2.0",
+   "card": {
+    "id": "ch-hftr",
+    "k": "오픈 모델",
+    "big": "5위",
+    "bl": "Hugging Face 트렌딩",
+    "title": "트렌딩 상위 5에 새로: kandinskylab/​Kandinsky‑ImageSR‑2.0",
+    "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
+    "body": "image‑to‑image · 2026-11-24 공개.",
+    "src": "Hugging Face 트렌딩 · 2026-12-03",
+    "viz": [
+     {
+      "kind": "rank",
+      "items": [
+       {
+        "name": "Ergo",
+        "value": 1435,
+        "label": "3,035"
+       },
+       {
+        "name": "Unlimited-SVG",
+        "value": 1149,
+        "label": "5,610"
+       },
+       {
+        "name": "Inkling-2-Mini",
+        "value": 903,
+        "label": "29만"
+       },
+       {
+        "name": "Ternary-Bonsai-2.5-27B-GGUF",
+        "value": 648,
+        "label": "88만"
+       },
+       {
+        "name": "Kandinsky-ImageSR-2.0",
+        "value": 485,
+        "label": "5,452"
+       }
+      ]
+     }
+    ]
+   }
   }
  ]
 }
