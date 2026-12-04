@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-04",
+ "images": [
+  "01.png",
+  "02.png",
+  "03.png",
+  "04.png",
+  "05.png",
+  "06.png",
+  "07.png",
+  "08.png",
+  "09.png",
+  "10.png",
+  "11.png",
+  "12.png",
+  "13.png",
+  "14.png",
+  "15.png"
+ ],
+ "image_base": "https://data.pivoxquant.com/social/out/2026-12-04/",
+ "caption": "이번 주 발표 5건은 AI를 받칠 조직, 권한, 예산을 다뤘어요.\nSK텔레콤은 흩어진 AX 기획·기술 역량을 AX추진본부로 모았어요.\nAX를 기간 시스템과 일하는 방식의 개편으로 다룬다는 뜻으로 읽혀요.\nSalesforce는 에이전트에 신원과 공유 기억을 주는 기능을 발표했어요.\n에이전트 도입 때 접근 관리 설계를 함께 해야 한다는 뜻이에요.\nSalesforce는 Legora 등 AI 앱 기업과 제휴하고 MCP Server 출시를 앞뒀어요.\nCRM이 데이터와 규칙을 내주는 기반이 된다는 뜻이에요.\n과학기술정보통신부는 2027년도 예산 29.7조 원을 확정했어요.\nAI 인재 육성 예산이 기업 인력 계획의 한 축이 될 수 있어요.\n정부 R&D 예산은 39.4조 원으로 확정됐어요.\n지역·기초연구까지 AI 연구 분야가 넓어진다는 뜻이에요.\nAI를 붙이기보다 받칠 틀을 짜는 흐름이에요.\n우리 회사는 에이전트별 권한을 따로 주고 있나요?\n\n자세한 풀이: data.pivoxquant.com/briefs/2026-12-04\n출처(공식 발표): 과학기술정보통신부 · Salesforce · SK텔레콤 — 원문 링크는 리서치 글에\n\n#AX #AI전환 #AI뉴스 #기업AI #IT컨설팅 #디지털전환 #인공지능",
+ "caption_source": "claude",
+ "caption_via": "Claude Code",
+ "story": {
+  "format": "newsweek",
+  "format_name": "이번 주 AX 사건",
+  "source": "claude",
+  "slides": 15
+ },
+ "caption_note": null,
+ "mode": "news",
+ "event": null,
+ "insights": [],
+ "checked": {
+  "numbers_allowed": 97,
+  "problems": []
+ }
+}

@@ -1,0 +1,612 @@
+{
+ "date": "2026-12-04",
+ "mode": "news",
+ "topic": null,
+ "format": "newsweek",
+ "format_name": "이번 주 AX 사건",
+ "industry": null,
+ "source": "claude",
+ "via": "Claude Code",
+ "proofread": true,
+ "note": null,
+ "originals": 5,
+ "original_numbers": [],
+ "slides": [
+  {
+   "kind": "cover",
+   "refs": [],
+   "kicker": "이번 주 AX 사건",
+   "title": "AI 다음 숙제는\n조직과 기반일까요?",
+   "body": "통신사는 조직을 바꾸고,\nCRM 회사는 에이전트에\n신원을 줬어요.\n정부는 AI 예산을 확정했어요."
+  },
+  {
+   "kind": "text",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "title": "12월 3일,\n발표 5건이 나왔어요",
+   "body": "SK텔레콤, Salesforce,\n과학기술정보통신부가\n같은 날 발표했어요.\n도구가 아니라 AI를 받칠 틀을\n다뤄서 함께 읽어요.",
+   "src": "출처 · 과학기술정보통신부 · Salesforce · SK텔레콤 발표 5건"
+  },
+  {
+   "kind": "case",
+   "refs": [
+    5
+   ],
+   "title": "SKT,\nAX추진본부 신설",
+   "body": "SK텔레콤은\n2027년 조직개편을 발표했어요.\n흩어져 있던 AX 기획과\n기술 역량을 새 본부에\n모은다고 밝혔어요.",
+   "src": "출처 · SK텔레콤 공식 발표 · 12/3",
+   "case": {
+    "who": "SK텔레콤",
+    "what": "AX추진본부, AX변화관리협의체",
+    "where": "사업총괄 산하, 차세대 BSS·OSS 개발",
+    "how": "흩어진 AX 기획·기술 역량을 한 본부로",
+    "domain": "ERP·백오피스",
+    "method": "자체 구축",
+    "check": "AX 기획과 기술 담당이 한 조직에서 결정하나요?",
+    "ref": 5
+   },
+   "kicker": "ERP·백오피스 · 자체 구축"
+  },
+  {
+   "kind": "meaning",
+   "refs": [
+    5
+   ],
+   "title": "AX가 개인 도구에서\n조직 단위로 가요",
+   "body": "SKT는 BSS(사업 지원 시스템)와\nOSS(운영 지원 시스템) 개발도\n함께 묶었어요.\nAX를 기간 시스템과\n일하는 방식의 개편으로\n다룬다는 뜻으로 읽혀요.",
+   "src": "출처 · SK텔레콤 공식 발표 · 12/3",
+   "case": {
+    "who": "SK텔레콤",
+    "what": "AX추진본부, AX변화관리협의체",
+    "where": "사업총괄 산하, 차세대 BSS·OSS 개발",
+    "how": "흩어진 AX 기획·기술 역량을 한 본부로",
+    "domain": "ERP·백오피스",
+    "method": "자체 구축",
+    "check": "AX 기획과 기술 담당이 한 조직에서 결정하나요?",
+    "ref": 5
+   },
+   "kicker": "ERP·백오피스 · 무슨 뜻인가"
+  },
+  {
+   "kind": "case",
+   "refs": [
+    3
+   ],
+   "title": "Salesforce,\n에이전트에 신원 부여",
+   "body": "Salesforce는\nAgent Identity와\nAgent Memory를 발표했어요.\n에이전트별 신원과 권한 범위,\n공유 기억을 주는 기능이에요.",
+   "src": "출처 · Salesforce 공식 발표 · 12/3",
+   "case": {
+    "who": "Salesforce",
+    "what": "Agent Identity, Agent Memory",
+    "where": "여러 모델·플랫폼의 AI 에이전트",
+    "how": "에이전트별 신원·접근 범위·공유 기억",
+    "domain": "AI 에이전트",
+    "method": "제품 출시",
+    "check": "에이전트마다 접근 권한과 행동 기록을 따로 관리하나요?",
+    "ref": 3
+   },
+   "kicker": "AI 에이전트 · 제품 출시"
+  },
+  {
+   "kind": "meaning",
+   "refs": [
+    3
+   ],
+   "title": "에이전트도 계정과\n권한을 관리해요",
+   "body": "에이전트를 사람 계정처럼\n신원과 권한으로 다루자는\n흐름으로 읽혀요.\n에이전트 도입 때\n접근 관리 설계를\n함께 해야 한다는 뜻이에요.",
+   "src": "출처 · Salesforce 공식 발표 · 12/3",
+   "case": {
+    "who": "Salesforce",
+    "what": "Agent Identity, Agent Memory",
+    "where": "여러 모델·플랫폼의 AI 에이전트",
+    "how": "에이전트별 신원·접근 범위·공유 기억",
+    "domain": "AI 에이전트",
+    "method": "제품 출시",
+    "check": "에이전트마다 접근 권한과 행동 기록을 따로 관리하나요?",
+    "ref": 3
+   },
+   "kicker": "AI 에이전트 · 무슨 뜻인가"
+  },
+  {
+   "kind": "case",
+   "refs": [
+    4
+   ],
+   "title": "Salesforce,\nAIforce 생태계 확장",
+   "body": "Salesforce는 Legora 등\nAI 앱 기업과 제휴했다고\n밝혔어요.\nAI 앱을 Salesforce에 잇는\nMCP Server도 출시를 앞뒀어요.",
+   "src": "출처 · Salesforce 공식 발표 · 12/3",
+   "case": {
+    "who": "Salesforce와 Legora 등",
+    "what": "Salesforce MCP Server",
+    "where": "계약 검토, 발표 자료, 앱 개발",
+    "how": "AI 앱 기업과 제휴해 데이터 연동",
+    "domain": "CRM·고객",
+    "method": "파트너십",
+    "check": "CRM 데이터를 외부 AI 앱에 열 때 권한 범위를 정했나요?",
+    "ref": 4
+   },
+   "kicker": "CRM·고객 · 파트너십"
+  },
+  {
+   "kind": "meaning",
+   "refs": [
+    4
+   ],
+   "title": "CRM 데이터가\nAI 앱으로 나가요",
+   "body": "고객 데이터와 업무 절차를\n새로 쌓지 않고\n다른 AI 앱에서 쓰게 하려는\n구조로 읽혀요.\nCRM이 화면보다\n데이터와 규칙을 내주는\n기반이 된다는 뜻이에요.",
+   "src": "출처 · Salesforce 공식 발표 · 12/3",
+   "case": {
+    "who": "Salesforce와 Legora 등",
+    "what": "Salesforce MCP Server",
+    "where": "계약 검토, 발표 자료, 앱 개발",
+    "how": "AI 앱 기업과 제휴해 데이터 연동",
+    "domain": "CRM·고객",
+    "method": "파트너십",
+    "check": "CRM 데이터를 외부 AI 앱에 열 때 권한 범위를 정했나요?",
+    "ref": 4
+   },
+   "kicker": "CRM·고객 · 무슨 뜻인가"
+  },
+  {
+   "kind": "case",
+   "refs": [
+    2
+   ],
+   "title": "과기정통부 예산\n29.7조 원 확정",
+   "body": "과학기술정보통신부는\n2027년도 예산을 확정했다고\n밝혔어요.\n2026년도 추경(추가경정예산)\n대비 24.8% 늘었어요.",
+   "src": "출처 · 과학기술정보통신부 보도자료 · 12/3",
+   "case": {
+    "who": "과학기술정보통신부",
+    "what": "2027년도 부처 예산 29.7조 원",
+    "where": "미래전략기술 사업, AI 인재 육성",
+    "how": "2026년도 추경 대비 24.8% 증액",
+    "domain": "클라우드·인프라",
+    "method": "투자",
+    "check": "정부 AI 사업·인재 지원과 우리 도입 일정이 맞물리나요?",
+    "ref": 2
+   },
+   "kicker": "클라우드·인프라 · 투자"
+  },
+  {
+   "kind": "meaning",
+   "refs": [
+    2
+   ],
+   "title": "AI 인재 육성에도\n예산이 실려요",
+   "body": "요약에 미래전략기술 사업과\nAI 인재 육성이 함께 적혔어요.\n기업 도입 프로젝트에선\n정부 인재 사업이\n인력 계획의 한 축이\n될 수 있다는 뜻이에요.",
+   "src": "출처 · 과학기술정보통신부 보도자료 · 12/3",
+   "case": {
+    "who": "과학기술정보통신부",
+    "what": "2027년도 부처 예산 29.7조 원",
+    "where": "미래전략기술 사업, AI 인재 육성",
+    "how": "2026년도 추경 대비 24.8% 증액",
+    "domain": "클라우드·인프라",
+    "method": "투자",
+    "check": "정부 AI 사업·인재 지원과 우리 도입 일정이 맞물리나요?",
+    "ref": 2
+   },
+   "kicker": "클라우드·인프라 · 무슨 뜻인가"
+  },
+  {
+   "kind": "case",
+   "refs": [
+    1
+   ],
+   "title": "정부 R&D 예산\n39.4조 원 확정",
+   "body": "과학기술정보통신부는\n2027년도 정부 연구개발(R&D)\n예산을 39.4조 원으로\n확정했다고 밝혔어요.\n2년간 약 10조 원 늘린 규모예요.",
+   "src": "출처 · 과학기술정보통신부 보도자료 · 12/3",
+   "case": {
+    "who": "과학기술정보통신부",
+    "what": "2027년도 정부 R&D 예산 39.4조 원",
+    "where": "인공지능, 지역·기초연구",
+    "how": "2년간 약 10조 원 증액",
+    "domain": "클라우드·인프라",
+    "method": "투자",
+    "check": "정부 R&D 과제와 연계할 우리 AI 과제를 정리해 뒀나요?",
+    "ref": 1
+   },
+   "kicker": "클라우드·인프라 · 투자"
+  },
+  {
+   "kind": "meaning",
+   "refs": [
+    1
+   ],
+   "title": "AI 연구가 지역과\n기초까지 넓어져요",
+   "body": "요약에는 AI와 함께\n지역·기초연구가 나란히 적혔어요.\n공동 연구 과제를 찾는 기업엔\n살펴볼 분야가 늘어난다는 뜻이에요.",
+   "src": "출처 · 과학기술정보통신부 보도자료 · 12/3",
+   "case": {
+    "who": "과학기술정보통신부",
+    "what": "2027년도 정부 R&D 예산 39.4조 원",
+    "where": "인공지능, 지역·기초연구",
+    "how": "2년간 약 10조 원 증액",
+    "domain": "클라우드·인프라",
+    "method": "투자",
+    "check": "정부 R&D 과제와 연계할 우리 AI 과제를 정리해 뒀나요?",
+    "ref": 1
+   },
+   "kicker": "클라우드·인프라 · 무슨 뜻인가"
+  },
+  {
+   "kind": "text",
+   "refs": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "title": "AI를 붙이기보다\n받칠 틀을 짜요",
+   "body": "SKT는 조직을, Salesforce는\n에이전트 신원과 연결을,\n정부는 예산을 다시 짰어요.\nAI 도입이\n기반을 정비하는 쪽으로\n옮겨 가는 흐름이에요.",
+   "src": "출처 · 과학기술정보통신부 · Salesforce · SK텔레콤 발표 4건"
+  },
+  {
+   "kind": "list",
+   "refs": [],
+   "title": "도입 전에\n확인할 점",
+   "items": [
+    "AX 기획·기술이 한 조직에 있나요?",
+    "에이전트별 권한을 따로 주나요?",
+    "에이전트 행동을 감사할 수 있나요?",
+    "CRM 데이터를 어디까지 열지 정했나요?",
+    "정부 AI 지원 사업을 확인했나요?"
+   ]
+  },
+  {
+   "kind": "end",
+   "refs": [],
+   "title": "도구보다 먼저\n틀을 점검해요",
+   "body": "조직, 권한, 데이터 연결, 예산.\n이번 주 발표 5건이\n짚은 네 가지예요."
+  }
+ ],
+ "caption": "이번 주 발표 5건은 AI를 받칠 조직, 권한, 예산을 다뤘어요.\nSK텔레콤은 흩어진 AX 기획·기술 역량을 AX추진본부로 모았어요.\nAX를 기간 시스템과 일하는 방식의 개편으로 다룬다는 뜻으로 읽혀요.\nSalesforce는 에이전트에 신원과 공유 기억을 주는 기능을 발표했어요.\n에이전트 도입 때 접근 관리 설계를 함께 해야 한다는 뜻이에요.\nSalesforce는 Legora 등 AI 앱 기업과 제휴하고 MCP Server 출시를 앞뒀어요.\nCRM이 데이터와 규칙을 내주는 기반이 된다는 뜻이에요.\n과학기술정보통신부는 2027년도 예산 29.7조 원을 확정했어요.\nAI 인재 육성 예산이 기업 인력 계획의 한 축이 될 수 있어요.\n정부 R&D 예산은 39.4조 원으로 확정됐어요.\n지역·기초연구까지 AI 연구 분야가 넓어진다는 뜻이에요.\nAI를 붙이기보다 받칠 틀을 짜는 흐름이에요.\n우리 회사는 에이전트별 권한을 따로 주고 있나요?",
+ "cases": [
+  {
+   "who": "SK텔레콤",
+   "what": "AX추진본부, AX변화관리협의체",
+   "where": "사업총괄 산하, 차세대 BSS·OSS 개발",
+   "how": "흩어진 AX 기획·기술 역량을 한 본부로",
+   "domain": "ERP·백오피스",
+   "method": "자체 구축",
+   "check": "AX 기획과 기술 담당이 한 조직에서 결정하나요?",
+   "ref": 5,
+   "source": "SK텔레콤",
+   "date": "2026-12-03",
+   "link": "https://news.sktelecom.com/233522"
+  },
+  {
+   "who": "Salesforce",
+   "what": "Agent Identity, Agent Memory",
+   "where": "여러 모델·플랫폼의 AI 에이전트",
+   "how": "에이전트별 신원·접근 범위·공유 기억",
+   "domain": "AI 에이전트",
+   "method": "제품 출시",
+   "check": "에이전트마다 접근 권한과 행동 기록을 따로 관리하나요?",
+   "ref": 3,
+   "source": "Salesforce",
+   "date": "2026-12-03",
+   "link": "https://www.salesforce.com/news/stories/agent-identity-business-context/"
+  },
+  {
+   "who": "Salesforce와 Legora 등",
+   "what": "Salesforce MCP Server",
+   "where": "계약 검토, 발표 자료, 앱 개발",
+   "how": "AI 앱 기업과 제휴해 데이터 연동",
+   "domain": "CRM·고객",
+   "method": "파트너십",
+   "check": "CRM 데이터를 외부 AI 앱에 열 때 권한 범위를 정했나요?",
+   "ref": 4,
+   "source": "Salesforce",
+   "date": "2026-12-03",
+   "link": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/"
+  },
+  {
+   "who": "과학기술정보통신부",
+   "what": "2027년도 부처 예산 29.7조 원",
+   "where": "미래전략기술 사업, AI 인재 육성",
+   "how": "2026년도 추경 대비 24.8% 증액",
+   "domain": "클라우드·인프라",
+   "method": "투자",
+   "check": "정부 AI 사업·인재 지원과 우리 도입 일정이 맞물리나요?",
+   "ref": 2,
+   "source": "과학기술정보통신부",
+   "date": "2026-12-03",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188047"
+  },
+  {
+   "who": "과학기술정보통신부",
+   "what": "2027년도 정부 R&D 예산 39.4조 원",
+   "where": "인공지능, 지역·기초연구",
+   "how": "2년간 약 10조 원 증액",
+   "domain": "클라우드·인프라",
+   "method": "투자",
+   "check": "정부 R&D 과제와 연계할 우리 AI 과제를 정리해 뒀나요?",
+   "ref": 1,
+   "source": "과학기술정보통신부",
+   "date": "2026-12-03",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188046"
+  }
+ ],
+ "sources": [
+  {
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-03",
+   "title": "과학기술로 뿌리내리는 대한민국 대도약의 씨앗, 2027년도 정부 연구개발 예산 39.4조 원으로 확정",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188046",
+   "id": "a84ce7c8a9",
+   "original": true
+  },
+  {
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-03",
+   "title": "인공지능･첨단과학기술 본격 투자로 ‘대체불가 대한민국’ 시동",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188047",
+   "id": "add052246a",
+   "original": true
+  },
+  {
+   "source": "Salesforce",
+   "kind": "company",
+   "date": "2026-12-03",
+   "title": "Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business",
+   "link": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+   "id": "2782bc7412",
+   "original": true
+  },
+  {
+   "source": "Salesforce",
+   "kind": "company",
+   "date": "2026-12-03",
+   "title": "Salesforce Expands AIforce to Power a New Generation of AI Applications",
+   "link": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/",
+   "id": "aaaf85f2a1",
+   "original": true
+  },
+  {
+   "source": "SK텔레콤",
+   "kind": "company",
+   "date": "2026-12-03",
+   "title": "SKT, 2027년 조직개편 시행",
+   "link": "https://news.sktelecom.com/233522",
+   "id": "adbc333b07",
+   "original": true
+  }
+ ],
+ "article": {
+  "title": "AI를 받칠 틀을 다시 짠 하루: 조직, 에이전트 신원, 정부 예산",
+  "lede": "12월 3일 SK텔레콤, Salesforce, 과학기술정보통신부가 같은 날 발표 5건을 냈어요. 새 AI 도구 소식은 없었어요. 대신 AX를 맡을 조직, 에이전트의 신원과 권한, CRM 데이터를 외부 AI 앱에 잇는 통로, 내년 정부 예산처럼 AI를 받치는 틀을 다뤘어요.",
+  "sections": [
+   {
+    "heading": "SKT, 흩어진 AX 역량을 한 본부로 모아요",
+    "body": "SK텔레콤은 3일 2027년 조직개편과 임원 인사를 발표했어요. 올해 운영한 두 개의 CIC(사내 독립 기업) 체제를 내년에는 '사업총괄' 체제로 바꾼다고 밝혔어요. 사업총괄은 한명진 현 MNO CIC장이 맡고, 산하에 마케팅, Network, AI Biz&Tech, AI전략사업 부문이 들어가요.\n\nAX 쪽 변화의 중심은 사업총괄 아래 새로 만든 AX추진본부예요. SKT는 여러 곳에 나뉘어 있던 AX 기획과 기술 인력을 이 본부에 모은다고 밝혔어요. 개인의 업무 효율을 넘어 조직 생산성과 사업 성과까지 노린다는 설명이에요. 차세대 BSS와 OSS 개발도 통합해 추진하고, 전사의 일하는 방식과 문화를 다룰 AX변화관리협의체를 따로 운영한다고 했어요. AI 데이터센터 사업은 AI DC사업부문과 SK하이퍼가 함께 맡고, 정석근 SK하이퍼 대표가 부문장을 겸임해요.\n\n기획 조직, 기술 조직, 기간 시스템 개발, 변화 관리를 한 체계에 묶은 구성이에요. AX를 직원 개인이 쓰는 도구의 문제로 두지 않고, 고객과 요금을 다루는 시스템과 망 운영 시스템을 다시 만드는 일과 함께 다룬다는 뜻으로 읽혀요. 백오피스 시스템의 차세대 개발이 AX 과제와 같은 테이블에 오른 셈이에요.\n\n우리 회사라면 AX 과제를 기획하는 팀과 시스템을 만드는 팀이 따로 결정하고 있지 않은지 먼저 봐야 해요. 둘이 갈라져 있으면 시범 과제는 늘어나도 기간 시스템에는 반영되지 않기 쉬워요. 변화 관리를 맡을 협의 구조가 있는지도 함께 확인할 점이에요.",
+    "refs": [
+     5
+    ],
+    "case": {
+     "who": "SK텔레콤",
+     "what": "AX추진본부, AX변화관리협의체",
+     "where": "사업총괄 산하, 차세대 BSS·OSS 개발",
+     "how": "흩어진 AX 기획·기술 역량을 한 본부로",
+     "domain": "ERP·백오피스",
+     "method": "자체 구축",
+     "check": "AX 기획과 기술 담당이 한 조직에서 결정하나요?",
+     "ref": 5
+    },
+    "sources": [
+     {
+      "source": "SK텔레콤",
+      "kind": "company",
+      "date": "2026-12-03",
+      "title": "SKT, 2027년 조직개편 시행",
+      "link": "https://news.sktelecom.com/233522"
+     }
+    ]
+   },
+   {
+    "heading": "Salesforce, AI 에이전트에 신원과 공유 기억을 줘요",
+    "body": "Salesforce는 에이전트 기반 기능 두 가지, Agent Identity와 Agent Memory를 발표했어요. Agent Identity는 에이전트마다 고유한 신원을 주고, Scoped Access(접근 범위 지정)로 그 에이전트가 직원 대신 무엇을 보고 무엇을 할 수 있는지 정하는 기능이에요. Agent Memory는 사람과 다른 에이전트가 쌓은 지식을 에이전트들이 함께 쓰게 하는 기능이에요.\n\nSalesforce는 지금 기업의 에이전트 절반이 서로 떨어져 움직인다고 짚었어요. 에이전트마다 연동, 접근 권한, 지식 출처를 따로 만들면 개발 시간과 보안 위험, 비용이 커진다는 설명이에요. 발표 속 임원 발언에는 에이전트의 모든 행동이 승인되고 감사 가능해야 한다는 말과, 기반을 다시 만들지 않고 일마다 알맞은 에이전트를 고를 수 있어야 한다는 말이 담겼어요. 다른 모델과 플랫폼에서 만든 에이전트까지 이 기반을 쓰게 하겠다는 것이 Salesforce의 설명이에요.\n\n이 발표는 에이전트를 사람 직원처럼 계정과 권한으로 관리하자는 방향으로 읽혀요. 최근 30일 공식 AX 발표 가운데 AI 에이전트 영역이 60건으로 가장 많았고, Salesforce도 그중 8건을 냈어요. 에이전트 수가 늘수록 기능보다 신원 관리와 접근 통제가 프로젝트의 주된 설계 과제가 된다는 뜻이에요.\n\n우리 프로젝트에서는 에이전트가 사람 계정을 빌려 쓰고 있는지부터 확인해야 해요. 그렇다면 어떤 행동을 누가 했는지 나중에 가려내기 어려워요. 에이전트별로 권한을 따로 주고, 행동 기록을 남겨 감사할 수 있는지가 점검 항목이에요.",
+    "refs": [
+     3
+    ],
+    "case": {
+     "who": "Salesforce",
+     "what": "Agent Identity, Agent Memory",
+     "where": "여러 모델·플랫폼의 AI 에이전트",
+     "how": "에이전트별 신원·접근 범위·공유 기억",
+     "domain": "AI 에이전트",
+     "method": "제품 출시",
+     "check": "에이전트마다 접근 권한과 행동 기록을 따로 관리하나요?",
+     "ref": 3
+    },
+    "sources": [
+     {
+      "source": "Salesforce",
+      "kind": "company",
+      "date": "2026-12-03",
+      "title": "Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business",
+      "link": "https://www.salesforce.com/news/stories/agent-identity-business-context/"
+     }
+    ]
+   },
+   {
+    "heading": "Salesforce, CRM 데이터를 외부 AI 앱으로 열어요",
+    "body": "Salesforce는 AIforce 생태계를 넓힌다고 발표했어요. 법무 AI 기업 Legora를 비롯한 AI 앱 기업 5곳과 새로 손잡고, 기업이 Salesforce에 쌓인 고객 정보와 업무 절차를 계약서 초안, 발표 자료, 맞춤 앱 개발에 가져다 쓰게 한다는 내용이에요. Salesforce는 주요 AI 챗봇과 업무 비서와는 이미 연동을 마쳤고, 같은 기능을 더 많은 AI 앱에 열겠다고 설명했어요.\n\n연결 통로는 Salesforce MCP Server예요. Headless Toolkit의 핵심 구성 요소이고, 정식 출시를 앞두고 있다고 했어요. 예로 든 Legora에서는 법무팀이 Salesforce의 고객 정보와 거래 조건을 법무 업무 화면으로 가져와, 계약 조항을 근거와 함께 검토하고 영업 기회 정보도 Legora 안에서 고칠 수 있다고 설명했어요. 발표에 나온 Salesforce 임원은 에이전트가 각 회사의 규칙과 승인 절차 안에서 움직이고, 에이전트마다 신원을 갖게 했다고 말했어요.\n\nCRM이 사람이 들여다보는 화면에서, 데이터와 업무 규칙을 다른 AI 앱에 내주는 기반으로 쓰임새가 넓어진다는 뜻으로 읽혀요. 기업 입장에서는 수년간 쌓은 고객 데이터와 보안 설정을 새로 만들지 않고 여러 AI 앱에서 쓰는 구조예요. 반대로 CRM 데이터가 나가는 출구가 늘어난다는 뜻이기도 해요.\n\n그래서 확인할 점은 데이터를 어디까지 여느냐예요. 법무, 영업, 기획 등 부서마다 외부 AI 앱이 읽고 고칠 수 있는 CRM 항목을 따로 정했는지, 승인 절차가 앱 바깥에서도 지켜지는지를 봐야 해요.",
+    "refs": [
+     4
+    ],
+    "case": {
+     "who": "Salesforce와 Legora 등",
+     "what": "Salesforce MCP Server",
+     "where": "계약 검토, 발표 자료, 앱 개발",
+     "how": "AI 앱 기업과 제휴해 데이터 연동",
+     "domain": "CRM·고객",
+     "method": "파트너십",
+     "check": "CRM 데이터를 외부 AI 앱에 열 때 권한 범위를 정했나요?",
+     "ref": 4
+    },
+    "sources": [
+     {
+      "source": "Salesforce",
+      "kind": "company",
+      "date": "2026-12-03",
+      "title": "Salesforce Expands AIforce to Power a New Generation of AI Applications",
+      "link": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/"
+     }
+    ]
+   },
+   {
+    "heading": "과기정통부, 2027년도 예산 29.7조 원 확정",
+    "body": "과학기술정보통신부는 2027년도 부처 예산을 29.7조 원으로 확정했다고 밝혔어요. 2026년도 추경 대비 24.8% 늘어난 규모라고 했어요. 보도자료 제목에는 인공지능과 첨단과학기술에 투자한다는 내용이 담겼어요.\n\n요약에 적힌 쓰임새는 3대 초대형 사업과 7대 미래전략기술 사업, 그리고 과학기술·인공지능 인재 육성이에요. 사업별 금액과 세부 과제는 첨부파일에 있고, 이 글에서는 읽지 못해 다루지 않아요.\n\n기업 도입 프로젝트와 바로 닿는 부분은 인재 육성이에요. AI 프로젝트에서 사람을 구하는 일이 병목이라면, 정부 인재 사업이 인력 계획을 짤 때 참고할 축이 될 수 있다는 뜻이에요.\n\n우리 회사의 내년 AI 도입 일정과 정부 사업 공고 시점이 맞물리는지 확인해 둘 필요가 있어요. 첨부된 세부 사업 목록에서 우리 업종이나 과제와 겹치는 항목이 있는지 보는 것이 첫 단계예요.",
+    "refs": [
+     2
+    ],
+    "case": {
+     "who": "과학기술정보통신부",
+     "what": "2027년도 부처 예산 29.7조 원",
+     "where": "미래전략기술 사업, AI 인재 육성",
+     "how": "2026년도 추경 대비 24.8% 증액",
+     "domain": "클라우드·인프라",
+     "method": "투자",
+     "check": "정부 AI 사업·인재 지원과 우리 도입 일정이 맞물리나요?",
+     "ref": 2
+    },
+    "sources": [
+     {
+      "source": "과학기술정보통신부",
+      "kind": "government",
+      "date": "2026-12-03",
+      "title": "인공지능･첨단과학기술 본격 투자로 ‘대체불가 대한민국’ 시동",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188047"
+     }
+    ]
+   },
+   {
+    "heading": "정부 R&D 예산 39.4조 원, AI와 지역·기초연구에",
+    "body": "과학기술정보통신부는 2027년도 정부 연구개발 예산을 39.4조 원으로 확정했다고 밝혔어요. 요약에는 2년 동안 약 10조 원을 늘렸다고 적혔어요. 앞의 29.7조 원은 과기정통부 한 부처의 예산이고, 39.4조 원은 정부 전체의 연구개발 예산이에요.\n\n요약은 인공지능과 7대 미래 전략기술을 집중 지원하고, 지역과 기초연구 투자도 늘린다고 설명해요. 이 발표도 원문 본문은 첨부파일에 있어, 분야별 배분은 이 글에서 다루지 않아요.\n\n요약에는 인공지능과 함께 지역·기초연구가 나란히 적혔어요. 정부 과제와 연계한 공동 연구를 찾는 기업이라면, 수도권 밖 거점이나 기초 단계 연구에서도 살펴볼 분야가 늘어난다는 뜻으로 읽혀요.\n\n확인할 점은 우리 쪽 준비예요. 정부 R&D 공고가 나왔을 때 바로 내밀 수 있게, 회사 안의 AI 과제 후보와 필요한 데이터, 협력 기관을 미리 정리해 뒀는지 봐야 해요.",
+    "refs": [
+     1
+    ],
+    "case": {
+     "who": "과학기술정보통신부",
+     "what": "2027년도 정부 R&D 예산 39.4조 원",
+     "where": "인공지능, 지역·기초연구",
+     "how": "2년간 약 10조 원 증액",
+     "domain": "클라우드·인프라",
+     "method": "투자",
+     "check": "정부 R&D 과제와 연계할 우리 AI 과제를 정리해 뒀나요?",
+     "ref": 1
+    },
+    "sources": [
+     {
+      "source": "과학기술정보통신부",
+      "kind": "government",
+      "date": "2026-12-03",
+      "title": "과학기술로 뿌리내리는 대한민국 대도약의 씨앗, 2027년도 정부 연구개발 예산 39.4조 원으로 확정",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188046"
+     }
+    ]
+   },
+   {
+    "heading": "공통 흐름: AI를 붙이기 전에 받칠 틀부터",
+    "body": "다섯 발표 모두 새 AI 모델이나 앱 출시가 중심이 아니었어요. SKT는 AX를 맡을 조직과 변화 관리 체계를, Salesforce는 에이전트의 신원과 데이터 연결 통로를, 과기정통부는 내년 예산을 정했어요.\n\n세 곳이 다룬 것은 결국 같은 질문이에요. 누가 AX를 책임지는지, AI가 무엇에 접근해도 되는지, 데이터를 어디로 흘려보낼지, 돈과 사람을 어디서 마련할지예요. AI 도입의 무게가 기능 시험에서 기반 정비로 옮겨 가는 흐름으로 읽혀요.\n\n참고로 Ramp AI Index(미국 기업, 유료 결제 기준)에서 AI 도구에 돈을 내는 미국 기업 비율은 2026년 10월 56.8%로, 1년 전 43.5%에서 +13.3%p 올랐어요. 도구를 쓰는 회사가 늘어난 만큼 그 뒤의 조직과 권한 문제를 정리할 필요도 커진 셈이에요.",
+    "refs": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "sources": [
+     {
+      "source": "과학기술정보통신부",
+      "kind": "government",
+      "date": "2026-12-03",
+      "title": "인공지능･첨단과학기술 본격 투자로 ‘대체불가 대한민국’ 시동",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188047"
+     },
+     {
+      "source": "Salesforce",
+      "kind": "company",
+      "date": "2026-12-03",
+      "title": "Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business",
+      "link": "https://www.salesforce.com/news/stories/agent-identity-business-context/"
+     },
+     {
+      "source": "Salesforce",
+      "kind": "company",
+      "date": "2026-12-03",
+      "title": "Salesforce Expands AIforce to Power a New Generation of AI Applications",
+      "link": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/"
+     },
+     {
+      "source": "SK텔레콤",
+      "kind": "company",
+      "date": "2026-12-03",
+      "title": "SKT, 2027년 조직개편 시행",
+      "link": "https://news.sktelecom.com/233522"
+     }
+    ]
+   },
+   {
+    "heading": "IT 컨설팅 관점",
+    "body": "이번 발표들은 AI 도입 프로젝트의 범위가 도구 선정을 넘어선다는 점을 보여 줘요. ERP·백오피스에서는 BSS·OSS 같은 기간 시스템 개편이 AX 과제와 묶이고, CRM에서는 데이터를 외부 AI 앱에 여는 권한 설계가, AI 에이전트 영역에서는 에이전트 계정과 감사 기록이 보안·거버넌스의 일부가 돼요. 프로젝트 초기에 조직, 권한, 데이터 연결, 예산을 함께 그려야 한다는 뜻이에요.\n\n· AX 기획과 시스템 개발이 한 조직에서 결정되고, 변화 관리를 맡을 협의 구조가 있나요?\n· 에이전트마다 별도 신원과 권한을 주고, 행동 기록을 감사할 수 있나요?\n· CRM 데이터를 외부 AI 앱에 열 때 부서별 항목과 승인 절차를 정했나요?\n· 기존 기간 시스템 개편 일정과 AI 도입 일정이 서로 맞물려 있나요?\n· 2027년도 정부 AI 사업·인재 지원과 연계할 과제 후보를 정리해 뒀나요?",
+    "refs": [],
+    "sources": []
+   }
+  ],
+  "takeaways": [
+   "SKT는 흩어진 AX 기획·기술을 AX추진본부로 모으고 차세대 BSS·OSS 개발을 통합한다고 밝혔어요.",
+   "Salesforce는 에이전트별 신원·접근 범위를 주는 Agent Identity와 공유 기억 Agent Memory를 발표했어요.",
+   "Salesforce는 MCP Server로 CRM 데이터와 절차를 Legora 등 외부 AI 앱에 잇는다고 밝혔어요.",
+   "과기정통부는 2027년도 부처 예산 29.7조 원, 정부 R&D 예산 39.4조 원을 확정했다고 밝혔어요.",
+   "도구보다 조직, 권한, 데이터 연결, 예산을 먼저 점검할 때예요."
+  ],
+  "terms": [
+   {
+    "term": "BSS",
+    "def": "사업 지원 시스템이에요. 통신사에서 상품, 요금, 고객 정보, 청구처럼 고객과 돈을 다루는 업무를 처리하는 시스템을 말해요."
+   },
+   {
+    "term": "OSS",
+    "def": "운영 지원 시스템이에요. 통신망의 장비와 서비스 상태를 관리하고 장애를 처리하는 등 망 운영을 맡는 시스템을 말해요."
+   },
+   {
+    "term": "MCP Server",
+    "def": "AI 모델이나 에이전트가 외부 시스템의 데이터와 기능을 정해진 방식으로 불러 쓰도록 연결해 주는 서버예요. AI와 업무 시스템 사이의 표준 연결 통로라고 보면 돼요."
+   }
+  ],
+  "source": "claude",
+  "tags": {
+   "themes": [
+    "deal",
+    "security",
+    "work"
+   ],
+   "industries": [
+    "telecom",
+    "public",
+    "tech"
+   ],
+   "companies": [
+    {
+     "id": "msit",
+     "name": "과학기술정보통신부"
+    },
+    {
+     "id": "salesforce",
+     "name": "Salesforce"
+    },
+    {
+     "id": "skt",
+     "name": "SK텔레콤"
+    }
+   ]
+  }
+ },
+ "series": "news"
+}
