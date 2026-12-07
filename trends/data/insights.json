@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-06",
+ "built_at": "2026-12-07",
  "page": "https://data.pivoxquant.com/",
  "topics": [
   {
@@ -641,6 +641,61 @@
  ],
  "events": [
   {
+   "key": "surge:PyPI:fastmcp:2026-11-30",
+   "subject": "pkg:fastmcp",
+   "kind": "급증",
+   "tier": "big",
+   "score": 97.4,
+   "topic": "ai",
+   "headline": "지난주 FastMCP 다운로드가 평소의 2.3배",
+   "card": {
+    "id": "ev-surge-fastmcp",
+    "k": "PyPI 다운로드",
+    "big": "2.3배",
+    "bl": "지난주 다운로드 · 평소와 비교",
+    "title": "지난주 FastMCP 다운로드가 평소의 2.3배",
+    "easy": "평소 한 주보다 2.3배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
+    "body": "평일 하루 516만회, 직전 12주 평소는 223만회. 같은 주 대조군은 평소의 1.19배, AI 패키지 전반은 1.15배였습니다.",
+    "src": "PyPI 평일 다운로드 · 8월 24일 주–11월 30일 주",
+    "viz": [
+     {
+      "kind": "series",
+      "values": [
+       1577192,
+       1838757,
+       1957934,
+       1999130,
+       1912593,
+       2189290,
+       2193118,
+       2225541,
+       2306476,
+       2236825,
+       2345686,
+       2576616,
+       2941017,
+       4035588,
+       5158093
+      ],
+      "formats": [
+       "columns",
+       "area",
+       "line"
+      ]
+     },
+     {
+      "kind": "versus",
+      "from": 2231183,
+      "to": 5158093,
+      "fromText": "223만",
+      "toText": "516만",
+      "fromLabel": "직전 12주 평소",
+      "toLabel": "지난주"
+     }
+    ]
+   }
+  },
+  {
    "key": "capex:2026Q3",
    "subject": "capex",
    "kind": "공시",
@@ -728,135 +783,26 @@
    }
   },
   {
-   "key": "surge:PyPI:fastmcp:2026-11-23",
-   "subject": "pkg:fastmcp",
-   "kind": "급증",
-   "tier": "big",
-   "score": 81.4,
-   "topic": "ai",
-   "headline": "지난주 FastMCP 다운로드가 평소의 1.8배",
-   "card": {
-    "id": "ev-surge-fastmcp",
-    "k": "PyPI 다운로드",
-    "big": "1.8배",
-    "bl": "지난주 다운로드 · 평소와 비교",
-    "title": "지난주 FastMCP 다운로드가 평소의 1.8배",
-    "easy": "평소 한 주보다 1.8배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
-    "body": "평일 하루 404만회, 직전 12주 평소는 221만회. 같은 주 대조군은 평소의 1.11배, AI 패키지 전반은 1.12배였습니다.",
-    "src": "PyPI 평일 다운로드 · 8월 24일 주–11월 23일 주",
-    "viz": [
-     {
-      "kind": "series",
-      "values": [
-       1577192,
-       1838757,
-       1957934,
-       1999130,
-       1912593,
-       2189290,
-       2193118,
-       2225541,
-       2306476,
-       2236825,
-       2345686,
-       2576616,
-       2941017,
-       4035588
-      ],
-      "formats": [
-       "columns",
-       "area",
-       "line"
-      ]
-     },
-     {
-      "kind": "versus",
-      "from": 2209329.5,
-      "to": 4035588,
-      "fromText": "221만",
-      "toText": "404만",
-      "fromLabel": "직전 12주 평소",
-      "toLabel": "지난주"
-     }
-    ]
-   }
-  },
-  {
-   "key": "surge:PyPI:faster-whisper:2026-11-23",
-   "subject": "pkg:faster-whisper",
-   "kind": "급증",
-   "tier": "big",
-   "score": 74.5,
-   "topic": "ai",
-   "headline": "지난주 faster‑whisper 다운로드가 평소의 1.7배",
-   "card": {
-    "id": "ev-surge-faster-whisper",
-    "k": "PyPI 다운로드",
-    "big": "1.7배",
-    "bl": "지난주 다운로드 · 평소와 비교",
-    "title": "지난주 faster‑whisper 다운로드가 평소의 1.7배",
-    "easy": "평소 한 주보다 1.7배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
-    "body": "평일 하루 87만회, 직전 12주 평소는 53만회. 같은 주 대조군은 평소의 1.11배였습니다.",
-    "src": "PyPI 평일 다운로드 · 8월 24일 주–11월 23일 주",
-    "viz": [
-     {
-      "kind": "series",
-      "values": [
-       237656,
-       285645,
-       294361,
-       304896,
-       356143,
-       419208,
-       491489,
-       567273,
-       609978,
-       677380,
-       713288,
-       769306,
-       857445,
-       873838
-      ],
-      "formats": [
-       "columns",
-       "area",
-       "line"
-      ]
-     },
-     {
-      "kind": "versus",
-      "from": 529381,
-      "to": 873838,
-      "fromText": "53만",
-      "toText": "87만",
-      "fromLabel": "직전 12주 평소",
-      "toLabel": "지난주"
-     }
-    ]
-   }
-  },
-  {
-   "key": "surge:npm:@qwen-code/qwen-code:2026-11-23",
+   "key": "surge:npm:@qwen-code/qwen-code:2026-11-30",
    "subject": "pkg:@qwen-code/qwen-code",
-   "kind": "증가",
-   "tier": "small",
-   "score": 67.8,
+   "kind": "급증",
+   "tier": "big",
+   "score": 82.9,
    "topic": "ai",
-   "headline": "지난주 Qwen Code 다운로드가 평소의 1.6배",
+   "headline": "지난주 Qwen Code 다운로드가 평소의 2.0배",
    "card": {
     "id": "ev-surge-@qwen-code/qwen-code",
     "k": "npm 다운로드",
-    "big": "1.6배",
+    "big": "2.0배",
     "bl": "지난주 다운로드 · 평소와 비교",
-    "title": "지난주 Qwen Code 다운로드가 평소의 1.6배",
-    "easy": "평소 한 주보다 1.6배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
-    "body": "평일 하루 2.2만회, 직전 12주 평소는 1.4만회. 같은 주 대조군은 평소의 1.15배였습니다.",
-    "src": "npm 평일 다운로드 · 6월 1일 주–11월 23일 주",
+    "title": "지난주 Qwen Code 다운로드가 평소의 2.0배",
+    "easy": "평소 한 주보다 2.0배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
+    "body": "평일 하루 3.0만회, 직전 12주 평소는 1.5만회. 같은 주 대조군은 평소의 1.23배였습니다.",
+    "src": "npm 평일 다운로드 · 6월 8일 주–11월 30일 주",
     "viz": [
      {
       "kind": "series",
       "values": [
-       18098,
        24191,
        14995,
        11401,
@@ -881,7 +827,8 @@
        19275,
        25103,
        21138,
-       21742
+       21742,
+       30189
       ],
       "formats": [
        "columns",
@@ -891,10 +838,10 @@
      },
      {
       "kind": "versus",
-      "from": 13954,
-      "to": 21742,
-      "fromText": "1.4만",
-      "toText": "2.2만",
+      "from": 14763,
+      "to": 30189,
+      "fromText": "1.5만",
+      "toText": "3.0만",
       "fromLabel": "직전 12주 평소",
       "toLabel": "지난주"
      }
@@ -902,40 +849,185 @@
    }
   },
   {
-   "key": "surge:PyPI:vllm:2026-11-23",
-   "subject": "pkg:vllm",
-   "kind": "증가",
-   "tier": "small",
-   "score": 66,
+   "key": "ath:npm:@google/genai:2026-11-30",
+   "subject": "pkg:@google/genai",
+   "kind": "최고치",
+   "tier": "big",
+   "score": 54.2,
    "topic": "ai",
-   "headline": "지난주 vLLM 다운로드가 평소의 1.5배",
+   "headline": "Google GenAI 주간 다운로드가 역대 최고",
    "card": {
-    "id": "ev-surge-vllm",
-    "k": "PyPI 다운로드",
-    "big": "1.5배",
-    "bl": "지난주 다운로드 · 평소와 비교",
-    "title": "지난주 vLLM 다운로드가 평소의 1.5배",
-    "easy": "평소 한 주보다 1.5배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
-    "body": "평일 하루 11만회, 직전 12주 평소는 7.6만회. 같은 주 대조군은 평소의 1.11배, AI 패키지 전반은 1.12배였습니다.",
-    "src": "PyPI 평일 다운로드 · 8월 24일 주–11월 23일 주",
+    "id": "ev-ath-@google/genai",
+    "k": "npm 최고치",
+    "big": "615만",
+    "bl": "평일 하루 다운로드, 지난주",
+    "title": "Google GenAI 주간 다운로드가 역대 최고",
+    "easy": "기록이 시작된 뒤 가장 많이 내려받은 주예요. 이전 최고보다 +14% 많아요.",
+    "body": "이전 최고(11월 16일 주)보다 +14% 많습니다. 4주 성장 +12.0%, 대조군 +7.9%.",
+    "src": "npm 평일 다운로드 · 2024년 12월 9일 주–2026년 11월 30일 주",
     "viz": [
      {
       "kind": "series",
       "values": [
-       73289,
-       87519,
-       67557,
-       57255,
-       64644,
-       76128,
-       65867,
-       62169,
-       75588,
-       106402,
-       104657,
-       84103,
-       100343,
-       112384
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       163.5,
+       431,
+       2554,
+       5674,
+       8624,
+       12921,
+       19149,
+       19625,
+       24993,
+       28715,
+       36028,
+       43726,
+       47518,
+       58391,
+       62916,
+       110886,
+       130591,
+       121982,
+       122916,
+       140428,
+       149779,
+       168526,
+       162021,
+       185504,
+       182945,
+       205577,
+       288940,
+       303097,
+       282774,
+       236569,
+       259101,
+       351276,
+       282641,
+       281519,
+       297050,
+       294792,
+       339474,
+       332989,
+       380895,
+       416431,
+       441386,
+       292954,
+       309716,
+       526190,
+       549713,
+       572567,
+       720946,
+       739447,
+       827683,
+       774691,
+       1238915,
+       1329218,
+       1519897,
+       1526094,
+       1437610,
+       1472883,
+       1500994,
+       1662024,
+       1599448,
+       1842290,
+       1677291,
+       1749169,
+       1892756,
+       2147130,
+       1969804,
+       2466495,
+       2451531,
+       2482111,
+       2404159,
+       2378296,
+       2585567,
+       2667914,
+       2764375,
+       2744970,
+       3076834,
+       3288564,
+       3567029,
+       3861508.5,
+       4093540,
+       4022374,
+       4205180,
+       4664850,
+       4551587,
+       4429141,
+       4864536,
+       4666085,
+       5370130,
+       4840736,
+       5379648,
+       5289437,
+       6145706
+      ],
+      "formats": [
+       "line",
+       "area",
+       "columns"
+      ]
+     },
+     {
+      "kind": "versus",
+      "from": 5379648,
+      "to": 6145706,
+      "fromText": "538만",
+      "toText": "615만",
+      "fromLabel": "이전 최고",
+      "toLabel": "지난주"
+     }
+    ]
+   }
+  },
+  {
+   "key": "surge:PyPI:faster-whisper:2026-11-30",
+   "subject": "pkg:faster-whisper",
+   "kind": "증가",
+   "tier": "small",
+   "score": 69.8,
+   "topic": "ai",
+   "headline": "지난주 faster‑whisper 다운로드가 평소의 1.7배",
+   "card": {
+    "id": "ev-surge-faster-whisper",
+    "k": "PyPI 다운로드",
+    "big": "1.7배",
+    "bl": "지난주 다운로드 · 평소와 비교",
+    "title": "지난주 faster‑whisper 다운로드가 평소의 1.7배",
+    "easy": "평소 한 주보다 1.7배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
+    "body": "평일 하루 98만회, 직전 12주 평소는 59만회. 같은 주 대조군은 평소의 1.19배였습니다.",
+    "src": "PyPI 평일 다운로드 · 8월 24일 주–11월 30일 주",
+    "viz": [
+     {
+      "kind": "series",
+      "values": [
+       237656,
+       285645,
+       294361,
+       304896,
+       356143,
+       419208,
+       491489,
+       567273,
+       609978,
+       677380,
+       713288,
+       769306,
+       857445,
+       873838,
+       975836
       ],
       "formats": [
        "columns",
@@ -945,10 +1037,10 @@
      },
      {
       "kind": "versus",
-      "from": 75858,
-      "to": 112384,
-      "fromText": "7.6만",
-      "toText": "11만",
+      "from": 588625.5,
+      "to": 975836,
+      "fromText": "59만",
+      "toText": "98만",
       "fromLabel": "직전 12주 평소",
       "toLabel": "지난주"
      }
@@ -956,212 +1048,207 @@
    }
   },
   {
-   "key": "surge:PyPI:dspy:2026-11-23",
+   "key": "ath:PyPI:llama-cpp-python:2026-11-30",
+   "subject": "pkg:llama-cpp-python",
+   "kind": "최고치",
+   "tier": "small",
+   "score": 42.2,
+   "topic": "ai",
+   "headline": "llama.cpp 주간 다운로드가 역대 최고",
+   "card": {
+    "id": "ev-ath-llama-cpp-python",
+    "k": "PyPI 최고치",
+    "big": "2.3만",
+    "bl": "평일 하루 다운로드, 지난주",
+    "title": "llama.cpp 주간 다운로드가 역대 최고",
+    "easy": "기록이 시작된 뒤 가장 많이 내려받은 주예요. 이전 최고보다 +2% 많아요.",
+    "body": "이전 최고(8월 24일 주)보다 +2% 많습니다. 4주 성장 +13.0%, 대조군 +3.4%.",
+    "src": "PyPI 평일 다운로드 · 8월 24일 주–11월 30일 주",
+    "viz": [
+     {
+      "kind": "series",
+      "values": [
+       22878,
+       21287,
+       16627,
+       16087,
+       17031,
+       21266,
+       21469,
+       19241,
+       18721,
+       19956,
+       19766,
+       20584,
+       21934,
+       21904,
+       23380
+      ],
+      "formats": [
+       "line",
+       "area",
+       "columns"
+      ]
+     },
+     {
+      "kind": "versus",
+      "from": 22878,
+      "to": 23380,
+      "fromText": "2.3만",
+      "toText": "2.3만",
+      "fromLabel": "이전 최고",
+      "toLabel": "지난주"
+     }
+    ]
+   }
+  },
+  {
+   "key": "rank1:npm:@ai-sdk/xai:2026-11-30",
+   "subject": "pkg:@ai-sdk/xai",
+   "kind": "순위",
+   "tier": "small",
+   "score": 35,
+   "topic": "ai",
+   "headline": "npm에서 가장 빨리 크는 AI 패키지가 바뀌었습니다: AI SDK용 xAI",
+   "card": {
+    "id": "ch-rank1-npm",
+    "k": "npm 순위",
+    "big": "+11.9%p",
+    "bl": "인기 패키지보다 더 늘어난 폭 · 4주",
+    "title": "npm에서 가장 빨리 크는 AI 패키지가 바뀌었습니다: AI SDK용 xAI",
+    "easy": "npm에서 다른 패키지들보다 가장 빨리 크는 AI 도구가 바뀌었어요.",
+    "body": "지난번 1위는 Anthropic.",
+    "src": "npm 평일 다운로드 · 11월 30일 주까지 4주",
+    "viz": [
+     {
+      "kind": "rank",
+      "items": [
+       {
+        "name": "xAI",
+        "value": 0.1191,
+        "label": "+11.9%p"
+       },
+       {
+        "name": "DeepSeek",
+        "value": 0.113,
+        "label": "+11.3%p"
+       },
+       {
+        "name": "Anthropic",
+        "value": 0.1123,
+        "label": "+11.2%p"
+       },
+       {
+        "name": "Anthropic",
+        "value": 0.1113,
+        "label": "+11.1%p"
+       },
+       {
+        "name": "Mastra",
+        "value": 0.1078,
+        "label": "+10.8%p"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "top3:pypi:dspy+litellm:2026-11-30",
    "subject": "pkg:dspy",
-   "kind": "증가",
+   "kind": "순위",
    "tier": "small",
-   "score": 63.2,
+   "score": 25,
    "topic": "ai",
-   "headline": "지난주 DSPy 다운로드가 평소의 1.4배",
+   "headline": "DSPy, PyPI 성장 상위 3에 새로",
    "card": {
-    "id": "ev-surge-dspy",
-    "k": "PyPI 다운로드",
-    "big": "1.4배",
-    "bl": "지난주 다운로드 · 평소와 비교",
-    "title": "지난주 DSPy 다운로드가 평소의 1.4배",
-    "easy": "평소 한 주보다 1.4배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
-    "body": "평일 하루 31만회, 직전 12주 평소는 22만회. 같은 주 대조군은 평소의 1.11배, AI 패키지 전반은 1.12배였습니다.",
-    "src": "PyPI 평일 다운로드 · 8월 24일 주–11월 23일 주",
+    "id": "ch-top3-pypi",
+    "k": "PyPI 순위",
+    "big": "+27.2%p",
+    "bl": "인기 패키지보다 더 늘어난 폭 · 4주",
+    "title": "DSPy, PyPI 성장 상위 3에 새로",
+    "easy": "빨리 크는 AI 도구 상위 3위 안에 새로 들어왔어요.",
+    "body": "상위 3: FastMCP(+58.0%p), DSPy(+27.2%p), LiteLLM(+17.0%p).",
+    "src": "PyPI 평일 다운로드 · 11월 30일 주까지 4주",
     "viz": [
      {
-      "kind": "series",
-      "values": [
-       180183,
-       210407,
-       195387,
-       216989,
-       249113,
-       253500,
-       214938,
-       244763,
-       226915,
-       210540,
-       204342,
-       244092,
-       270916,
-       314991
-      ],
-      "formats": [
-       "columns",
-       "area",
-       "line"
+      "kind": "rank",
+      "items": [
+       {
+        "name": "FastMCP",
+        "value": 0.58,
+        "label": "+58.0%p"
+       },
+       {
+        "name": "DSPy",
+        "value": 0.2723,
+        "label": "+27.2%p"
+       },
+       {
+        "name": "LiteLLM",
+        "value": 0.1698,
+        "label": "+17.0%p"
+       },
+       {
+        "name": "MCP SDK",
+        "value": 0.1221,
+        "label": "+12.2%p"
+       },
+       {
+        "name": "OpenAI Agents",
+        "value": 0.1194,
+        "label": "+11.9%p"
+       }
       ]
-     },
-     {
-      "kind": "versus",
-      "from": 221952,
-      "to": 314991,
-      "fromText": "22만",
-      "toText": "31만",
-      "fromLabel": "직전 12주 평소",
-      "toLabel": "지난주"
      }
     ]
    }
   },
   {
-   "key": "surge:PyPI:openai-agents:2026-11-23",
-   "subject": "pkg:openai-agents",
-   "kind": "증가",
-   "tier": "small",
-   "score": 63,
-   "topic": "ai",
-   "headline": "지난주 OpenAI Agents 다운로드가 평소의 1.4배",
-   "card": {
-    "id": "ev-surge-openai-agents",
-    "k": "PyPI 다운로드",
-    "big": "1.4배",
-    "bl": "지난주 다운로드 · 평소와 비교",
-    "title": "지난주 OpenAI Agents 다운로드가 평소의 1.4배",
-    "easy": "평소 한 주보다 1.4배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
-    "body": "평일 하루 77만회, 직전 12주 평소는 54만회. 같은 주 대조군은 평소의 1.11배, AI 패키지 전반은 1.12배였습니다.",
-    "src": "PyPI 평일 다운로드 · 8월 24일 주–11월 23일 주",
-    "viz": [
-     {
-      "kind": "series",
-      "values": [
-       439865,
-       446734,
-       484237,
-       498994,
-       529149,
-       513103,
-       527284,
-       557433,
-       764362,
-       735727,
-       729873,
-       721452,
-       835426,
-       768143
-      ],
-      "formats": [
-       "columns",
-       "area",
-       "line"
-      ]
-     },
-     {
-      "kind": "versus",
-      "from": 543291,
-      "to": 768143,
-      "fromText": "54만",
-      "toText": "77만",
-      "fromLabel": "직전 12주 평소",
-      "toLabel": "지난주"
-     }
-    ]
-   }
-  },
-  {
-   "key": "surge:PyPI:openai-whisper:2026-11-23",
-   "subject": "pkg:openai-whisper",
-   "kind": "증가",
-   "tier": "small",
-   "score": 60.9,
-   "topic": "ai",
-   "headline": "지난주 Whisper 다운로드가 평소의 1.3배",
-   "card": {
-    "id": "ev-surge-openai-whisper",
-    "k": "PyPI 다운로드",
-    "big": "1.3배",
-    "bl": "지난주 다운로드 · 평소와 비교",
-    "title": "지난주 Whisper 다운로드가 평소의 1.3배",
-    "easy": "평소 한 주보다 1.3배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
-    "body": "평일 하루 26만회, 직전 12주 평소는 19만회. 같은 주 대조군은 평소의 1.11배였습니다.",
-    "src": "PyPI 평일 다운로드 · 8월 24일 주–11월 23일 주",
-    "viz": [
-     {
-      "kind": "series",
-      "values": [
-       156743,
-       189272,
-       187095,
-       175253,
-       161784,
-       160347,
-       200675,
-       244364,
-       217531,
-       224669,
-       196575,
-       185321,
-       244658,
-       259947
-      ],
-      "formats": [
-       "columns",
-       "area",
-       "line"
-      ]
-     },
-     {
-      "kind": "versus",
-      "from": 192923.5,
-      "to": 259947,
-      "fromText": "19만",
-      "toText": "26만",
-      "fromLabel": "직전 12주 평소",
-      "toLabel": "지난주"
-     }
-    ]
-   }
-  },
-  {
-   "key": "hftr:prism-ml/Ternary-Bonsai-2.5-27B-GGUF:2026-12-06",
-   "subject": "hf:prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "key": "hftr:AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF:2026-12-07",
+   "subject": "hf:AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "kind": "새로 진입",
    "tier": "small",
    "score": 12,
    "topic": "ai",
-   "headline": "트렌딩 상위 5에 새로: prism‑ml/​Ternary‑Bonsai‑2.5‑27B‑GGUF",
+   "headline": "트렌딩 상위 5에 새로: AtomicChat/​Qwen4‑35B‑A3B‑Uncensored‑GGUF",
    "card": {
     "id": "ch-hftr",
     "k": "오픈 모델",
     "big": "5위",
     "bl": "Hugging Face 트렌딩",
-    "title": "트렌딩 상위 5에 새로: prism‑ml/​Ternary‑Bonsai‑2.5‑27B‑GGUF",
+    "title": "트렌딩 상위 5에 새로: AtomicChat/​Qwen4‑35B‑A3B‑Uncensored‑GGUF",
     "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
-    "body": "text‑generation · 2026-11-24 공개.",
-    "src": "Hugging Face 트렌딩 · 2026-12-06",
+    "body": "image‑text‑to‑text · 2026-12-04 공개.",
+    "src": "Hugging Face 트렌딩 · 2026-12-07",
     "viz": [
      {
       "kind": "rank",
       "items": [
        {
         "name": "Qwen4-35B-A3B",
-        "value": 4797,
-        "label": "6.4만"
+        "value": 5277,
+        "label": "10만"
        },
        {
         "name": "Ergo",
-        "value": 1953,
-        "label": "2.0만"
+        "value": 2034,
+        "label": "2.3만"
        },
        {
         "name": "Qwen4-35B-A3B-GGUF",
-        "value": 1717,
-        "label": "742만"
+        "value": 1971,
+        "label": "1,125만"
        },
        {
         "name": "Unlimited-SVG",
-        "value": 1627,
-        "label": "2.4만"
+        "value": 1789,
+        "label": "2.5만"
        },
        {
-        "name": "Ternary-Bonsai-2.5-27B-GGUF",
-        "value": 437,
-        "label": "110만"
+        "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "value": 629.3,
+        "label": "188만"
        }
       ]
      }
@@ -1282,23 +1369,6 @@
   }
  ],
  "news": [
-  {
-   "id": "e7fab70aad",
-   "src": "ukgov",
-   "source": "영국 정부",
-   "kind": "government",
-   "date": "2026-11-23",
-   "title": "Sovereign AI and National Security Strategic Investment Fund backing British autonomous defence systems firm",
-   "summary": "UK Government’s Sovereign AI Fund and the National Security Strategic Investment Fund (NSSIF) invest in AI defence firm Agon",
-   "link": "https://www.gov.uk/government/news/sovereign-ai-and-national-security-strategic-investment-fund-backing-british-autonomous-defence-systems-firm",
-   "score": 7,
-   "domains": [
-    "클라우드·인프라",
-    "보안·규제",
-    "AI 에이전트"
-   ],
-   "method": "투자"
-  },
   {
    "id": "a84ce7c8a9",
    "src": "msit",
@@ -1654,38 +1724,6 @@
    "method": "파트너십"
   },
   {
-   "id": "7d007c9d64",
-   "src": "mckinsey",
-   "source": "McKinsey",
-   "kind": "research",
-   "date": "2026-11-23",
-   "title": "Rewiring GCC countries for AI: Realizing value in government",
-   "summary": "AI use is near universal in the Gulf Cooperation Council, but value creation has not kept pace. In the public sector, turning adoption into impact requires attention to delivery and sovereignty issues.",
-   "link": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/rewiring-gcc-countries-for-ai-realizing-value-in-government",
-   "score": 3,
-   "domains": [
-    "클라우드·인프라",
-    "보안·규제"
-   ],
-   "method": "연구·보고서"
-  },
-  {
-   "id": "be168b8995",
-   "src": "snowflake",
-   "source": "Snowflake",
-   "kind": "company",
-   "date": "2026-11-23",
-   "title": "Trust AI Agents to Act: Start With Your Data Foundation",
-   "summary": "AI agents are moving from answering questions to taking action. Learn how a governed data foundation and an agentic control plane help enterprises scale AI.",
-   "link": "https://www.snowflake.com/content/snowflake-site/global/en/blog/trust-ai-agents-data-foundation",
-   "score": 3,
-   "domains": [
-    "데이터·분석",
-    "AI 에이전트"
-   ],
-   "method": null
-  },
-  {
    "id": "834a4de925",
    "src": "amazon",
    "source": "Amazon",
@@ -1699,6 +1737,19 @@
     "AI 에이전트"
    ],
    "method": "연구·보고서"
+  },
+  {
+   "id": "c3302751aa",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-04",
+   "title": "류제명 제2차관, 폴란드 하원 인공지능 및 알고리즘 투명성 상설소위원회 의원단 면담",
+   "summary": "",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188048",
+   "score": 1,
+   "domains": [],
+   "method": "정책·규제"
   },
   {
    "id": "c8ed4045cb",
@@ -1889,32 +1940,6 @@
     "AI 에이전트"
    ],
    "method": "정책·규제"
-  },
-  {
-   "id": "2fd48610ad",
-   "src": "msit",
-   "source": "과학기술정보통신부",
-   "kind": "government",
-   "date": "2026-11-23",
-   "title": "국가 과학 인공지능 역량 결집해 초지능 과학 혁신을 선도한다",
-   "summary": "- 배경훈 부총리, 국가 과학 인공지능 연구센터(NAIS) 방문 및 전문가 간담회 개최 -- 국가 과학 인공지능 자원·역량을 결집하고, 인공지능 과학자 구현을 위한 산학연 협력 방안 논의 -",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3187990",
-   "score": 1,
-   "domains": [],
-   "method": "파트너십"
-  },
-  {
-   "id": "4beda13af0",
-   "src": "msit",
-   "source": "과학기술정보통신부",
-   "kind": "government",
-   "date": "2026-11-23",
-   "title": "인공지능·인간형 로봇부터 전기차까지, 미래 일상을 움직일 ‘차세대 이차전지’ 핵심 성과 한자리에",
-   "summary": "- 최신 기술 동향 및 연구개발 성과 공유를 위한「차세대 이차전지 성과공유회」개최 - - 산학연관이 함께하는「차세대 이차전지 민관협의체」개최 -",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3187993",
-   "score": 1,
-   "domains": [],
-   "method": "연구·보고서"
   }
  ]
 }
