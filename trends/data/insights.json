@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-07",
+ "built_at": "2026-12-08",
  "page": "https://data.pivoxquant.com/",
  "topics": [
   {
@@ -313,11 +313,11 @@
     {
      "id": "dom-all",
      "k": "IT 영역 · 한눈에",
-     "big": "115건",
+     "big": "120건",
      "bl": "최근 30일 회사·정부 공식 AX 발표 · 한 발표가 여러 영역에 들 수 있어요",
      "title": "발표가 가장 많은 IT 영역은 AI 에이전트",
      "easy": "",
-     "body": "AI 에이전트 60건 · 클라우드·인프라 29건 · 보안·규제 21건 · 업무 도구 20건 · CRM·고객 11건 · 데이터·분석 8건 · ERP·백오피스 7건",
+     "body": "AI 에이전트 64건 · 클라우드·인프라 29건 · 보안·규제 23건 · 업무 도구 20건 · CRM·고객 11건 · 데이터·분석 8건 · ERP·백오피스 7건",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -325,8 +325,8 @@
        "items": [
         {
          "name": "AI 에이전트",
-         "value": 60,
-         "label": "60건"
+         "value": 64,
+         "label": "64건"
         },
         {
          "name": "클라우드·인프라",
@@ -335,8 +335,8 @@
         },
         {
          "name": "보안·규제",
-         "value": 21,
-         "label": "21건"
+         "value": 23,
+         "label": "23건"
         },
         {
          "name": "업무 도구",
@@ -355,16 +355,21 @@
     {
      "id": "dom-agents",
      "k": "IT 영역 · AI 에이전트",
-     "big": "60건",
+     "big": "64건",
      "bl": "최근 30일 공식 발표 · 스스로 일하는 AI·업무 자동화 이야기",
-     "title": "AI 에이전트, Databricks 발표가 가장 많아요",
+     "title": "AI 에이전트, McKinsey 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: Capgemini 12/4 — Agentic AI in retail: How retailers can find opportunity in uncertainty · Databricks 12/4 — How partners use Lakebase Postgres branching on Azure Databricks · Capgemini 12/4 — The preference advantage: First-party data, personalization and loyalty in the agentic era",
+     "body": "최근: SK텔레콤 12/8 — SKT, 국산 NPU ‘리벨서버’ 도입 · 과학기술정보통신부 12/8 — K-문샷 인공지능 신약 임무, 핵심기술·연구역량 결집 본격화 · McKinsey 12/7 — ‘Guardrails before scale’ key to speed in agentic software development",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
        "kind": "rank",
        "items": [
+        {
+         "name": "McKinsey",
+         "value": 10,
+         "label": "10건"
+        },
         {
          "name": "Databricks",
          "value": 9,
@@ -377,11 +382,6 @@
         },
         {
          "name": "NVIDIA",
-         "value": 8,
-         "label": "8건"
-        },
-        {
-         "name": "McKinsey",
          "value": 8,
          "label": "8건"
         },
@@ -439,11 +439,11 @@
     {
      "id": "dom-security",
      "k": "IT 영역 · 보안·규제",
-     "big": "21건",
+     "big": "23건",
      "bl": "최근 30일 공식 발표 · AI 보안·안전·법·규제 이야기",
      "title": "보안·규제, NVIDIA 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: Anthropic 12/5 — Joint statement from Anthropic and OpenAI on recent advances in cryptography · Salesforce 12/4 — Don’t vibe code your CRM — vibe code with it · Anthropic 12/2 — Joint statement on transition to post-quantum cryptography",
+     "body": "최근: SK텔레콤 12/8 — [칼럼] “기술의 대중화에서 편익의 대중화로”… 모두의 AI가 이끌 가치의 전환 · McKinsey 12/7 — ‘Guardrails before scale’ key to speed in agentic software development · Anthropic 12/5 — Joint statement from Anthropic and OpenAI on recent advances in cryptography",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -460,17 +460,17 @@
          "label": "3건"
         },
         {
+         "name": "McKinsey",
+         "value": 2,
+         "label": "2건"
+        },
+        {
          "name": "Anthropic",
          "value": 2,
          "label": "2건"
         },
         {
          "name": "Salesforce",
-         "value": 2,
-         "label": "2건"
-        },
-        {
-         "name": "Amazon",
          "value": 2,
          "label": "2건"
         }
@@ -527,7 +527,7 @@
      "bl": "최근 30일 공식 발표 · 영업·마케팅·고객 상담 이야기",
      "title": "CRM·고객, Salesforce 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: Capgemini 12/4 — Agentic AI in retail: How retailers can find opportunity in uncertainty · Salesforce 12/4 — Don’t vibe code your CRM — vibe code with it · Capgemini 12/4 — The preference advantage: First-party data, personalization and loyalty in the agentic era",
+     "body": "최근: Capgemini 12/4 — Agentic AI in retail: How retailers can find opportunity in uncertainty · Salesforce 12/4 — Don’t Vibe Code Your CRM — Vibe Code With It · Capgemini 12/4 — The preference advantage: First-party data, personalization and loyalty in the agentic era",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -1103,156 +1103,23 @@
    }
   },
   {
-   "key": "rank1:npm:@ai-sdk/xai:2026-11-30",
-   "subject": "pkg:@ai-sdk/xai",
-   "kind": "순위",
-   "tier": "small",
-   "score": 35,
-   "topic": "ai",
-   "headline": "npm에서 가장 빨리 크는 AI 패키지가 바뀌었습니다: AI SDK용 xAI",
-   "card": {
-    "id": "ch-rank1-npm",
-    "k": "npm 순위",
-    "big": "+11.9%p",
-    "bl": "인기 패키지보다 더 늘어난 폭 · 4주",
-    "title": "npm에서 가장 빨리 크는 AI 패키지가 바뀌었습니다: AI SDK용 xAI",
-    "easy": "npm에서 다른 패키지들보다 가장 빨리 크는 AI 도구가 바뀌었어요.",
-    "body": "지난번 1위는 Anthropic.",
-    "src": "npm 평일 다운로드 · 11월 30일 주까지 4주",
-    "viz": [
-     {
-      "kind": "rank",
-      "items": [
-       {
-        "name": "xAI",
-        "value": 0.1191,
-        "label": "+11.9%p"
-       },
-       {
-        "name": "DeepSeek",
-        "value": 0.113,
-        "label": "+11.3%p"
-       },
-       {
-        "name": "Anthropic",
-        "value": 0.1123,
-        "label": "+11.2%p"
-       },
-       {
-        "name": "Anthropic",
-        "value": 0.1113,
-        "label": "+11.1%p"
-       },
-       {
-        "name": "Mastra",
-        "value": 0.1078,
-        "label": "+10.8%p"
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "key": "top3:pypi:dspy+litellm:2026-11-30",
-   "subject": "pkg:dspy",
-   "kind": "순위",
-   "tier": "small",
-   "score": 25,
-   "topic": "ai",
-   "headline": "DSPy, PyPI 성장 상위 3에 새로",
-   "card": {
-    "id": "ch-top3-pypi",
-    "k": "PyPI 순위",
-    "big": "+27.2%p",
-    "bl": "인기 패키지보다 더 늘어난 폭 · 4주",
-    "title": "DSPy, PyPI 성장 상위 3에 새로",
-    "easy": "빨리 크는 AI 도구 상위 3위 안에 새로 들어왔어요.",
-    "body": "상위 3: FastMCP(+58.0%p), DSPy(+27.2%p), LiteLLM(+17.0%p).",
-    "src": "PyPI 평일 다운로드 · 11월 30일 주까지 4주",
-    "viz": [
-     {
-      "kind": "rank",
-      "items": [
-       {
-        "name": "FastMCP",
-        "value": 0.58,
-        "label": "+58.0%p"
-       },
-       {
-        "name": "DSPy",
-        "value": 0.2723,
-        "label": "+27.2%p"
-       },
-       {
-        "name": "LiteLLM",
-        "value": 0.1698,
-        "label": "+17.0%p"
-       },
-       {
-        "name": "MCP SDK",
-        "value": 0.1221,
-        "label": "+12.2%p"
-       },
-       {
-        "name": "OpenAI Agents",
-        "value": 0.1194,
-        "label": "+11.9%p"
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "key": "hftr:AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF:2026-12-07",
-   "subject": "hf:AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "key": "hftop:unsloth/Qwen4-35B-A3B-GGUF:2026-12-08",
+   "subject": "hf:unsloth/Qwen4-35B-A3B-GGUF",
    "kind": "새로 진입",
    "tier": "small",
-   "score": 12,
+   "score": 18,
    "topic": "ai",
-   "headline": "트렌딩 상위 5에 새로: AtomicChat/​Qwen4‑35B‑A3B‑Uncensored‑GGUF",
+   "headline": "다운로드 상위 20에 새로: unsloth/​Qwen4‑35B‑A3B‑GGUF",
    "card": {
-    "id": "ch-hftr",
+    "id": "ch-hftop",
     "k": "오픈 모델",
-    "big": "5위",
-    "bl": "Hugging Face 트렌딩",
-    "title": "트렌딩 상위 5에 새로: AtomicChat/​Qwen4‑35B‑A3B‑Uncensored‑GGUF",
-    "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
-    "body": "image‑text‑to‑text · 2026-12-04 공개.",
-    "src": "Hugging Face 트렌딩 · 2026-12-07",
-    "viz": [
-     {
-      "kind": "rank",
-      "items": [
-       {
-        "name": "Qwen4-35B-A3B",
-        "value": 5277,
-        "label": "10만"
-       },
-       {
-        "name": "Ergo",
-        "value": 2034,
-        "label": "2.3만"
-       },
-       {
-        "name": "Qwen4-35B-A3B-GGUF",
-        "value": 1971,
-        "label": "1,125만"
-       },
-       {
-        "name": "Unlimited-SVG",
-        "value": 1789,
-        "label": "2.5만"
-       },
-       {
-        "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-        "value": 629.3,
-        "label": "188만"
-       }
-      ]
-     }
-    ]
+    "big": "1개",
+    "bl": "다운로드 상위 20에 새로 든 모델",
+    "title": "다운로드 상위 20에 새로: unsloth/​Qwen4‑35B‑A3B‑GGUF",
+    "easy": "많이 내려받는 오픈 AI 모델 상위 20위 안에 새 얼굴이 들어왔어요.",
+    "body": "unsloth/​Qwen4‑35B‑A3B‑GGUF(1,443만).",
+    "src": "Hugging Face 다운로드 상위 · 2026-12-08",
+    "viz": []
    }
   }
  ],
@@ -1335,7 +1202,7 @@
   {
    "group": "domain",
    "id": "dom-agents",
-   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 60건 · 발표가 많은 곳: Databricks 9건, Salesforce 8건, NVIDIA 8건"
+   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 64건 · 발표가 많은 곳: McKinsey 10건, Databricks 9건, Salesforce 8건"
   },
   {
    "group": "domain",
@@ -1345,7 +1212,7 @@
   {
    "group": "domain",
    "id": "dom-security",
-   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 21건 · 발표가 많은 곳: NVIDIA 4건, 영국 정부 3건, Anthropic 2건"
+   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 23건 · 발표가 많은 곳: NVIDIA 4건, 영국 정부 3건, McKinsey 2건"
   },
   {
    "group": "domain",
@@ -1369,6 +1236,19 @@
   }
  ],
  "news": [
+  {
+   "id": "1ac0d0c27f",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-08",
+   "title": "과기정통부, 엔비디아와 함께 차세대 지능형 기지국 혁신 선도",
+   "summary": "- 과기정통부-엔비디아, ｢6G Vision Fest｣ 행사서 지능형 기지국 생태계 협력 양해각서 체결 - - 엔비디아의 대규모 현물장비 지원을 통한 국내 산·학·연 공동 활용 ‘지능형 기지국 연구·실증 거점’ 구축, 과기정통부 연구개발·실증사업 연계 지원 - - 미래 6세대 이동통신·물리적 인공지능의 핵심 기반 시설인 지능형 기지국 생태계 육성과 세계 최고의 ‘개방형 거점’으로 도약 위한 기반 마련 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188060",
+   "score": 4,
+   "domains": [],
+   "method": "파트너십"
+  },
   {
    "id": "a84ce7c8a9",
    "src": "msit",
@@ -1448,6 +1328,21 @@
    "score": 4,
    "domains": [],
    "method": "연구·보고서"
+  },
+  {
+   "id": "0e721902f6",
+   "src": "skt",
+   "source": "SK텔레콤",
+   "kind": "company",
+   "date": "2026-12-08",
+   "title": "SKT, 국산 NPU ‘리벨서버’ 도입",
+   "summary": "– 리벨리온 2세대 NPU ‘리벨100’이 탑재된 AI 추론용 ‘리벨서버’ 40대 도입 – 과기정통부 성능지표 ‘K-Perf’ 기반으로 한국정보통신기술협회(TTA) 성능 검증 완료 – ‘모두의 AI’·사내 AI 에이전트에 적용해 국산 NPU 실서비스 사례",
+   "link": "https://news.sktelecom.com/233655",
+   "score": 3,
+   "domains": [
+    "AI 에이전트"
+   ],
+   "method": "기존 시스템에 내장"
   },
   {
    "id": "1422c37a01",
@@ -1711,19 +1606,6 @@
    "method": "투자"
   },
   {
-   "id": "8d6c7c64bc",
-   "src": "google-ai",
-   "source": "Google",
-   "kind": "company",
-   "date": "2026-11-24",
-   "title": "How Gemini is changing the game for Golden State's organization and fans.",
-   "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-   "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-   "score": 3,
-   "domains": [],
-   "method": "파트너십"
-  },
-  {
    "id": "834a4de925",
    "src": "amazon",
    "source": "Amazon",
@@ -1737,6 +1619,47 @@
     "AI 에이전트"
    ],
    "method": "연구·보고서"
+  },
+  {
+   "id": "1a6cae73fd",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-08",
+   "title": "K-문샷 인공지능 신약 임무, 핵심기술·연구역량 결집 본격화",
+   "summary": "- 인공지능 신약 임무 핵심·관련·전략연구사업을 아우르는 사업 협의회 출범 - - 인공지능 모델 · 자율 실험 · 신약 개발 등 주요 사업 성과 공유 및 ’27년 신규 핵심사업 추진방향 논의 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188061",
+   "score": 1,
+   "domains": [
+    "AI 에이전트"
+   ],
+   "method": "연구·보고서"
+  },
+  {
+   "id": "027cb7879d",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-07",
+   "title": "인공지능을 현실로 만드는 6세대 이동통신, 한국 통신산업 다시 뛴다! 과기정통부, 「6G Vision Fest 2026」 개최",
+   "summary": "- 12월8일(화) ~ 11일(금), 인천 송도 컨벤시아에서 4일간 개최 -- 국내 6세대 이동통신 연구개발 중간성과와 국내외 주요기업의 6세대 이동통신·인공지능·저궤도 위성 등 차세대 네트워크 기술 및 미래 서비스 전시·시연 - - 국제 학술회의 통해 6세대 이동통신 국제 기술·표준 동향 공유 및 발전방향 논의 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188055",
+   "score": 1,
+   "domains": [],
+   "method": "연구·보고서"
+  },
+  {
+   "id": "bb3d22529a",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-07",
+   "title": "구혁채 제1차관, 정상외교 성과 점검을 위한 과학기술·정보통신 해외주재관 간담회 개최",
+   "summary": "- 정상외교 성과 후속 조치 현황을 점검하고, 실질적 결실 방안 모색 - - 국제 인공지능・첨단기술 변화, 연구 안보 등 국제협력 정책 환경 공유 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188057",
+   "score": 1,
+   "domains": [],
+   "method": "정책·규제"
   },
   {
    "id": "c3302751aa",
@@ -1923,21 +1846,6 @@
    "score": 1,
    "domains": [
     "보안·규제"
-   ],
-   "method": "정책·규제"
-  },
-  {
-   "id": "170d0d286c",
-   "src": "msit",
-   "source": "과학기술정보통신부",
-   "kind": "government",
-   "date": "2026-11-24",
-   "title": "과기정통부, 인공지능 자율화가 바꿀 미래 산업·사회 질서 논의",
-   "summary": "",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188002",
-   "score": 1,
-   "domains": [
-    "AI 에이전트"
    ],
    "method": "정책·규제"
   }

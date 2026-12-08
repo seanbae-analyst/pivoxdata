@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-08",
+ "images": [
+  "01.png",
+  "02.png",
+  "03.png",
+  "04.png",
+  "05.png",
+  "06.png",
+  "07.png",
+  "08.png",
+  "09.png",
+  "10.png",
+  "11.png",
+  "12.png",
+  "13.png"
+ ],
+ "image_base": "https://data.pivoxquant.com/social/out/2026-12-08/",
+ "caption": "이번 주 AX 발표 4건은 모두 운영 전 시험 단계를 다뤘어요.\nSK텔레콤은 리벨리온 NPU 서버 40대를 AI 데이터센터에 들였다고 밝혔어요.\n실사용 조건으로 재는 K-Perf 검증이 도입 앞에 놓였어요.\n과기정통부는 엔비디아와 지능형 기지국 협력 양해각서를 맺었어요.\n산·학·연이 함께 쓰는 실증 거점을 만든다는 계획이에요.\nDatabricks는 파트너가 운영 DB 복제 브랜치에서 AI 에이전트를 시험한다고 밝혔어요.\n운영 권한 없이 실데이터로 고치고 Git 절차로 반영하는 흐름이에요.\n과기정통부는 AI 대리인 사업자, 통신사 등과 간담회를 열었어요.\n협의체에서 사례 검토와 실태 점검을 이어 간다고 했어요.\n인프라, 에이전트, 규제 모두 시험대를 먼저 두고 있어요.\n우리 프로젝트에는 운영 데이터 없이 시험할 환경이 있나요?\n\n자세한 풀이: data.pivoxquant.com/briefs/2026-12-08\n출처(공식 발표): 과학기술정보통신부 · SK텔레콤 · Databricks — 원문 링크는 리서치 글에\n\n#AX #AI전환 #AI뉴스 #기업AI #IT컨설팅 #디지털전환 #인공지능",
+ "caption_source": "claude",
+ "caption_via": "Claude Code",
+ "story": {
+  "format": "newstheme",
+  "format_name": "AX 사건 묶어 보기",
+  "source": "claude",
+  "slides": 13
+ },
+ "caption_note": null,
+ "mode": "news",
+ "event": null,
+ "insights": [],
+ "checked": {
+  "numbers_allowed": 96,
+  "problems": []
+ }
+}

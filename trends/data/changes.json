@@ -9913,6 +9913,27 @@
      }
     ]
    }
+  },
+  {
+   "date": "2026-12-08",
+   "key": "hftop:unsloth/Qwen4-35B-A3B-GGUF:2026-12-08",
+   "subject": "hf:unsloth/Qwen4-35B-A3B-GGUF",
+   "kind": "새로 진입",
+   "tier": "small",
+   "score": 18,
+   "topic": "ai",
+   "headline": "다운로드 상위 20에 새로: unsloth/​Qwen4‑35B‑A3B‑GGUF",
+   "card": {
+    "id": "ch-hftop",
+    "k": "오픈 모델",
+    "big": "1개",
+    "bl": "다운로드 상위 20에 새로 든 모델",
+    "title": "다운로드 상위 20에 새로: unsloth/​Qwen4‑35B‑A3B‑GGUF",
+    "easy": "많이 내려받는 오픈 AI 모델 상위 20위 안에 새 얼굴이 들어왔어요.",
+    "body": "unsloth/​Qwen4‑35B‑A3B‑GGUF(1,443만).",
+    "src": "Hugging Face 다운로드 상위 · 2026-12-08",
+    "viz": []
+   }
   }
  ]
 }

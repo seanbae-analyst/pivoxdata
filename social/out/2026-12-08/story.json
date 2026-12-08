@@ -1,0 +1,543 @@
+{
+ "date": "2026-12-08",
+ "mode": "news",
+ "topic": null,
+ "format": "newstheme",
+ "format_name": "AX 사건 묶어 보기",
+ "industry": null,
+ "source": "claude",
+ "via": "Claude Code",
+ "proofread": true,
+ "note": null,
+ "originals": 2,
+ "original_numbers": [],
+ "slides": [
+  {
+   "kind": "cover",
+   "refs": [],
+   "kicker": "이번 주 AX 사건",
+   "title": "AI를 들이기 전,\n어디서 시험하나요?",
+   "body": "이번 주 공식 발표 4건은\n운영에 앞선 검증과 실증을\n공통으로 다뤄요."
+  },
+  {
+   "kind": "text",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "kicker": "배경",
+   "title": "발표 4건,\n세 곳에서 나왔어요",
+   "body": "SK텔레콤, 과학기술정보통신부,\nDatabricks가 낸 발표예요.\n인프라, 에이전트, 규제 영역에서\n모두 시험 단계를 다뤄요.",
+   "src": "출처 · 과학기술정보통신부 · SK텔레콤 · Databricks 발표 4건"
+  },
+  {
+   "kind": "case",
+   "refs": [
+    2
+   ],
+   "title": "SKT, 국산 NPU\n서버 40대 도입",
+   "body": "SK텔레콤은 NPU(AI 연산 전용 칩)\n서버 ‘리벨서버’ 40대를\n들였다고 밝혔어요.\n도입 전에 TTA가 K-Perf로\n성능을 쟀다고 했어요.",
+   "src": "출처 · SK텔레콤 공식 발표 · 12/8",
+   "case": {
+    "who": "SK텔레콤",
+    "what": "리벨리온 NPU 서버 ‘리벨서버’ 40대",
+    "where": "자사 AI 데이터센터의 추론 서비스",
+    "how": "K-Perf 성능 검증 후 서비스에 적용",
+    "domain": "클라우드·인프라",
+    "method": "인프라 확장",
+    "check": "실제 사용 조건으로 잰 추론 성능 기준을 갖고 있나요?",
+    "ref": 2
+   },
+   "kicker": "클라우드·인프라 · 인프라 확장"
+  },
+  {
+   "kind": "meaning",
+   "refs": [
+    2
+   ],
+   "title": "성능은\n실제 사용 조건으로 재요",
+   "body": "K-Perf는 칩의 최대 성능이 아니라\n챗봇·문서 검색 같은 실사용을\n가정해 재는 지표예요.\n추론 인프라를 고를 때\n측정 기준부터 정해야 한다는 뜻이에요.",
+   "src": "출처 · SK텔레콤 공식 발표 · 12/8",
+   "case": {
+    "who": "SK텔레콤",
+    "what": "리벨리온 NPU 서버 ‘리벨서버’ 40대",
+    "where": "자사 AI 데이터센터의 추론 서비스",
+    "how": "K-Perf 성능 검증 후 서비스에 적용",
+    "domain": "클라우드·인프라",
+    "method": "인프라 확장",
+    "check": "실제 사용 조건으로 잰 추론 성능 기준을 갖고 있나요?",
+    "ref": 2
+   },
+   "kicker": "클라우드·인프라 · 무슨 뜻인가"
+  },
+  {
+   "kind": "case",
+   "refs": [
+    1
+   ],
+   "title": "과기정통부, 엔비디아와\n기지국 협약",
+   "body": "과학기술정보통신부는 엔비디아와\n지능형 기지국 협력 양해각서를\n맺었다고 밝혔어요.\n엔비디아가 현물 장비를 지원해요.",
+   "src": "출처 · 과학기술정보통신부 보도자료 · 12/8",
+   "case": {
+    "who": "과학기술정보통신부·엔비디아",
+    "what": "지능형 기지국 협력 양해각서",
+    "where": "산·학·연 공동 연구·실증 거점",
+    "how": "엔비디아 현물장비 지원, R&D 연계",
+    "domain": "클라우드·인프라",
+    "method": "파트너십",
+    "check": "외부 공동 실증 환경을 우리 검증에 쓸 수 있나요?",
+    "ref": 1
+   },
+   "kicker": "클라우드·인프라 · 파트너십"
+  },
+  {
+   "kind": "meaning",
+   "refs": [
+    1
+   ],
+   "title": "장비를 함께 쓰는\n실증 거점이 생겨요",
+   "body": "산·학·연이 같이 쓰는\n연구·실증 거점을 만든다는 계획이에요.\n통신 인프라의 AI도 공용 시험대에서\n먼저 검증받는 구조로 읽혀요.",
+   "src": "출처 · 과학기술정보통신부 보도자료 · 12/8",
+   "case": {
+    "who": "과학기술정보통신부·엔비디아",
+    "what": "지능형 기지국 협력 양해각서",
+    "where": "산·학·연 공동 연구·실증 거점",
+    "how": "엔비디아 현물장비 지원, R&D 연계",
+    "domain": "클라우드·인프라",
+    "method": "파트너십",
+    "check": "외부 공동 실증 환경을 우리 검증에 쓸 수 있나요?",
+    "ref": 1
+   },
+   "kicker": "클라우드·인프라 · 무슨 뜻인가"
+  },
+  {
+   "kind": "case",
+   "refs": [
+    4
+   ],
+   "title": "Databricks,\n운영 DB 복제 브랜치",
+   "body": "Databricks는 Lakebase에서\n운영 DB를 몇 초 만에 복제·분기하는\n방식을 파트너가 쓴다고 밝혔어요.\nLakebase는 데이터를 레이크에 두는\nPostgres DB예요.",
+   "src": "출처 · Databricks 공식 발표 · 12/4",
+   "case": {
+    "who": "파트너사 (Databricks 발표)",
+    "what": "Lakebase Postgres 브랜칭",
+    "where": "Azure Databricks 에이전트 개발",
+    "how": "운영 DB 복제 브랜치 시험 후 Git 반영",
+    "domain": "AI 에이전트",
+    "method": "기존 시스템에 내장",
+    "check": "운영 접근 없이 실데이터로 에이전트를 시험할 수 있나요?",
+    "ref": 4
+   },
+   "kicker": "AI 에이전트 · 기존 시스템에 내장"
+  },
+  {
+   "kind": "meaning",
+   "refs": [
+    4
+   ],
+   "title": "운영 권한 없이\n실데이터로 시험해요",
+   "body": "개발자나 코딩 에이전트가 브랜치에서\n고친 뒤 Git 절차로\n반영하는 흐름이에요.\nAI 에이전트 프로젝트의 병목이\nDB 시험 환경에 있다는 뜻이에요.",
+   "src": "출처 · Databricks 공식 발표 · 12/4",
+   "case": {
+    "who": "파트너사 (Databricks 발표)",
+    "what": "Lakebase Postgres 브랜칭",
+    "where": "Azure Databricks 에이전트 개발",
+    "how": "운영 DB 복제 브랜치 시험 후 Git 반영",
+    "domain": "AI 에이전트",
+    "method": "기존 시스템에 내장",
+    "check": "운영 접근 없이 실데이터로 에이전트를 시험할 수 있나요?",
+    "ref": 4
+   },
+   "kicker": "AI 에이전트 · 무슨 뜻인가"
+  },
+  {
+   "kind": "case",
+   "refs": [
+    3
+   ],
+   "title": "과기정통부, AI 대리인\n사업자와 간담회",
+   "body": "과학기술정보통신부는 AI 대리인\n사업자, 이음터, 통신사와\n간담회를 열었다고 밝혔어요.\n참석자들은 협력이 필요하다는 데\n뜻을 모았다고 했어요.",
+   "src": "출처 · 과학기술정보통신부 보도자료 · 12/4",
+   "case": {
+    "who": "과학기술정보통신부",
+    "what": "AI 대리인 사업자 간담회·협의체",
+    "where": "AI 대리인 사업자, 이음터, 통신사",
+    "how": "협의체 운영, 사례 검토·실태점검",
+    "domain": "보안·규제",
+    "method": "정책·규제",
+    "check": "AI가 이용자를 대신할 때의 보호 기준을 정했나요?",
+    "ref": 3
+   },
+   "kicker": "보안·규제 · 정책·규제"
+  },
+  {
+   "kind": "meaning",
+   "refs": [
+    3
+   ],
+   "title": "규칙은 협의체에서\n먼저 다듬어져요",
+   "body": "과기정통부는 협의체를 이어 가며\n국내외 사례를 살피고\n실태를 점검한다고 밝혔어요.\n대리인형 AI 서비스는\n이용자 보호 기준을 함께\n챙겨야 한다는 뜻이에요.",
+   "src": "출처 · 과학기술정보통신부 보도자료 · 12/4",
+   "case": {
+    "who": "과학기술정보통신부",
+    "what": "AI 대리인 사업자 간담회·협의체",
+    "where": "AI 대리인 사업자, 이음터, 통신사",
+    "how": "협의체 운영, 사례 검토·실태점검",
+    "domain": "보안·규제",
+    "method": "정책·규제",
+    "check": "AI가 이용자를 대신할 때의 보호 기준을 정했나요?",
+    "ref": 3
+   },
+   "kicker": "보안·규제 · 무슨 뜻인가"
+  },
+  {
+   "kind": "text",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "kicker": "공통 흐름",
+   "title": "운영 전에\n시험대를 둬요",
+   "body": "SKT는 공인 지표로 성능을 쟀고,\n파트너는 DB 복제본에서 시험했어요.\n정부도 실증 거점과 실태 점검을\n앞세웠어요.",
+   "src": "출처 · 과학기술정보통신부 · SK텔레콤 · Databricks 발표 4건"
+  },
+  {
+   "kind": "list",
+   "refs": [],
+   "title": "도입 프로젝트에서\n확인할 점",
+   "items": [
+    "실사용 조건의 성능 기준이 있나요?",
+    "운영 데이터 없이 시험할 수 있나요?",
+    "GPU·NPU를 서비스별로 나눴나요?",
+    "수정 결과가 기존 승인 절차를 타나요?",
+    "이용자 보호 기준을 점검했나요?"
+   ]
+  },
+  {
+   "kind": "end",
+   "refs": [],
+   "title": "검증 환경이\n도입의 출발점이에요",
+   "body": "칩, 데이터베이스, 서비스 규칙 모두\n운영 전에 시험하는 장치를 갖췄어요.\n우리 프로젝트의 시험대부터\n점검해 보세요."
+  }
+ ],
+ "caption": "이번 주 AX 발표 4건은 모두 운영 전 시험 단계를 다뤘어요.\nSK텔레콤은 리벨리온 NPU 서버 40대를 AI 데이터센터에 들였다고 밝혔어요.\n실사용 조건으로 재는 K-Perf 검증이 도입 앞에 놓였어요.\n과기정통부는 엔비디아와 지능형 기지국 협력 양해각서를 맺었어요.\n산·학·연이 함께 쓰는 실증 거점을 만든다는 계획이에요.\nDatabricks는 파트너가 운영 DB 복제 브랜치에서 AI 에이전트를 시험한다고 밝혔어요.\n운영 권한 없이 실데이터로 고치고 Git 절차로 반영하는 흐름이에요.\n과기정통부는 AI 대리인 사업자, 통신사 등과 간담회를 열었어요.\n협의체에서 사례 검토와 실태 점검을 이어 간다고 했어요.\n인프라, 에이전트, 규제 모두 시험대를 먼저 두고 있어요.\n우리 프로젝트에는 운영 데이터 없이 시험할 환경이 있나요?",
+ "cases": [
+  {
+   "who": "SK텔레콤",
+   "what": "리벨리온 NPU 서버 ‘리벨서버’ 40대",
+   "where": "자사 AI 데이터센터의 추론 서비스",
+   "how": "K-Perf 성능 검증 후 서비스에 적용",
+   "domain": "클라우드·인프라",
+   "method": "인프라 확장",
+   "check": "실제 사용 조건으로 잰 추론 성능 기준을 갖고 있나요?",
+   "ref": 2,
+   "source": "SK텔레콤",
+   "date": "2026-12-08",
+   "link": "https://news.sktelecom.com/233655"
+  },
+  {
+   "who": "과학기술정보통신부·엔비디아",
+   "what": "지능형 기지국 협력 양해각서",
+   "where": "산·학·연 공동 연구·실증 거점",
+   "how": "엔비디아 현물장비 지원, R&D 연계",
+   "domain": "클라우드·인프라",
+   "method": "파트너십",
+   "check": "외부 공동 실증 환경을 우리 검증에 쓸 수 있나요?",
+   "ref": 1,
+   "source": "과학기술정보통신부",
+   "date": "2026-12-08",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188060"
+  },
+  {
+   "who": "파트너사 (Databricks 발표)",
+   "what": "Lakebase Postgres 브랜칭",
+   "where": "Azure Databricks 에이전트 개발",
+   "how": "운영 DB 복제 브랜치 시험 후 Git 반영",
+   "domain": "AI 에이전트",
+   "method": "기존 시스템에 내장",
+   "check": "운영 접근 없이 실데이터로 에이전트를 시험할 수 있나요?",
+   "ref": 4,
+   "source": "Databricks",
+   "date": "2026-12-04",
+   "link": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks"
+  },
+  {
+   "who": "과학기술정보통신부",
+   "what": "AI 대리인 사업자 간담회·협의체",
+   "where": "AI 대리인 사업자, 이음터, 통신사",
+   "how": "협의체 운영, 사례 검토·실태점검",
+   "domain": "보안·규제",
+   "method": "정책·규제",
+   "check": "AI가 이용자를 대신할 때의 보호 기준을 정했나요?",
+   "ref": 3,
+   "source": "과학기술정보통신부",
+   "date": "2026-12-04",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188049"
+  }
+ ],
+ "sources": [
+  {
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-08",
+   "title": "과기정통부, 엔비디아와 함께 차세대 지능형 기지국 혁신 선도",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188060",
+   "id": "1ac0d0c27f",
+   "original": false
+  },
+  {
+   "source": "SK텔레콤",
+   "kind": "company",
+   "date": "2026-12-08",
+   "title": "SKT, 국산 NPU ‘리벨서버’ 도입",
+   "link": "https://news.sktelecom.com/233655",
+   "id": "0e721902f6",
+   "original": true
+  },
+  {
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-04",
+   "title": "과기정통부, 인공지능 대리인 사업자 및 이음터·통신사와 간담회 개최",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188049",
+   "id": "1422c37a01",
+   "original": false
+  },
+  {
+   "source": "Databricks",
+   "kind": "company",
+   "date": "2026-12-04",
+   "title": "How partners use Lakebase Postgres branching on Azure Databricks",
+   "link": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
+   "id": "7b65940a0e",
+   "original": true
+  }
+ ],
+ "article": {
+  "title": "AI를 들이기 전, 어디서 시험하나요?",
+  "lede": "이번 주 공식 발표 4건은 운영에 앞선 검증과 실증을 공통으로 다뤄요.",
+  "sections": [
+   {
+    "heading": "발표 4건, 세 곳에서 나왔어요",
+    "body": "SK텔레콤, 과학기술정보통신부, Databricks가 낸 발표예요. 인프라, 에이전트, 규제 영역에서 모두 시험 단계를 다뤄요.",
+    "refs": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sources": [
+     {
+      "source": "과학기술정보통신부",
+      "kind": "government",
+      "date": "2026-12-08",
+      "title": "과기정통부, 엔비디아와 함께 차세대 지능형 기지국 혁신 선도",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188060"
+     },
+     {
+      "source": "SK텔레콤",
+      "kind": "company",
+      "date": "2026-12-08",
+      "title": "SKT, 국산 NPU ‘리벨서버’ 도입",
+      "link": "https://news.sktelecom.com/233655"
+     },
+     {
+      "source": "과학기술정보통신부",
+      "kind": "government",
+      "date": "2026-12-04",
+      "title": "과기정통부, 인공지능 대리인 사업자 및 이음터·통신사와 간담회 개최",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188049"
+     },
+     {
+      "source": "Databricks",
+      "kind": "company",
+      "date": "2026-12-04",
+      "title": "How partners use Lakebase Postgres branching on Azure Databricks",
+      "link": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks"
+     }
+    ]
+   },
+   {
+    "heading": "SKT, 국산 NPU 서버 40대 도입",
+    "body": "SK텔레콤은 NPU(AI 연산 전용 칩) 서버 ‘리벨서버’ 40대를 들였다고 밝혔어요. 도입 전에 TTA가 K-Perf로 성능을 쟀다고 했어요.\n\nK-Perf는 칩의 최대 성능이 아니라 챗봇·문서 검색 같은 실사용을 가정해 재는 지표예요. 추론 인프라를 고를 때 측정 기준부터 정해야 한다는 뜻이에요.",
+    "refs": [
+     2
+    ],
+    "case": {
+     "who": "SK텔레콤",
+     "what": "리벨리온 NPU 서버 ‘리벨서버’ 40대",
+     "where": "자사 AI 데이터센터의 추론 서비스",
+     "how": "K-Perf 성능 검증 후 서비스에 적용",
+     "domain": "클라우드·인프라",
+     "method": "인프라 확장",
+     "check": "실제 사용 조건으로 잰 추론 성능 기준을 갖고 있나요?",
+     "ref": 2
+    },
+    "sources": [
+     {
+      "source": "SK텔레콤",
+      "kind": "company",
+      "date": "2026-12-08",
+      "title": "SKT, 국산 NPU ‘리벨서버’ 도입",
+      "link": "https://news.sktelecom.com/233655"
+     }
+    ]
+   },
+   {
+    "heading": "과기정통부, 엔비디아와 기지국 협약",
+    "body": "과학기술정보통신부는 엔비디아와 지능형 기지국 협력 양해각서를 맺었다고 밝혔어요. 엔비디아가 현물 장비를 지원해요.\n\n산·학·연이 같이 쓰는 연구·실증 거점을 만든다는 계획이에요. 통신 인프라의 AI도 공용 시험대에서 먼저 검증받는 구조로 읽혀요.",
+    "refs": [
+     1
+    ],
+    "case": {
+     "who": "과학기술정보통신부·엔비디아",
+     "what": "지능형 기지국 협력 양해각서",
+     "where": "산·학·연 공동 연구·실증 거점",
+     "how": "엔비디아 현물장비 지원, R&D 연계",
+     "domain": "클라우드·인프라",
+     "method": "파트너십",
+     "check": "외부 공동 실증 환경을 우리 검증에 쓸 수 있나요?",
+     "ref": 1
+    },
+    "sources": [
+     {
+      "source": "과학기술정보통신부",
+      "kind": "government",
+      "date": "2026-12-08",
+      "title": "과기정통부, 엔비디아와 함께 차세대 지능형 기지국 혁신 선도",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188060"
+     }
+    ]
+   },
+   {
+    "heading": "Databricks, 운영 DB 복제 브랜치",
+    "body": "Databricks는 Lakebase에서 운영 DB를 몇 초 만에 복제·분기하는 방식을 파트너가 쓴다고 밝혔어요. Lakebase는 데이터를 레이크에 두는 Postgres DB예요.\n\n개발자나 코딩 에이전트가 브랜치에서 고친 뒤 Git 절차로 반영하는 흐름이에요. AI 에이전트 프로젝트의 병목이 DB 시험 환경에 있다는 뜻이에요.",
+    "refs": [
+     4
+    ],
+    "case": {
+     "who": "파트너사 (Databricks 발표)",
+     "what": "Lakebase Postgres 브랜칭",
+     "where": "Azure Databricks 에이전트 개발",
+     "how": "운영 DB 복제 브랜치 시험 후 Git 반영",
+     "domain": "AI 에이전트",
+     "method": "기존 시스템에 내장",
+     "check": "운영 접근 없이 실데이터로 에이전트를 시험할 수 있나요?",
+     "ref": 4
+    },
+    "sources": [
+     {
+      "source": "Databricks",
+      "kind": "company",
+      "date": "2026-12-04",
+      "title": "How partners use Lakebase Postgres branching on Azure Databricks",
+      "link": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks"
+     }
+    ]
+   },
+   {
+    "heading": "과기정통부, AI 대리인 사업자와 간담회",
+    "body": "과학기술정보통신부는 AI 대리인 사업자, 이음터, 통신사와 간담회를 열었다고 밝혔어요. 참석자들은 협력이 필요하다는 데 뜻을 모았다고 했어요.\n\n과기정통부는 협의체를 이어 가며 국내외 사례를 살피고 실태를 점검한다고 밝혔어요. 대리인형 AI 서비스는 이용자 보호 기준을 함께 챙겨야 한다는 뜻이에요.",
+    "refs": [
+     3
+    ],
+    "case": {
+     "who": "과학기술정보통신부",
+     "what": "AI 대리인 사업자 간담회·협의체",
+     "where": "AI 대리인 사업자, 이음터, 통신사",
+     "how": "협의체 운영, 사례 검토·실태점검",
+     "domain": "보안·규제",
+     "method": "정책·규제",
+     "check": "AI가 이용자를 대신할 때의 보호 기준을 정했나요?",
+     "ref": 3
+    },
+    "sources": [
+     {
+      "source": "과학기술정보통신부",
+      "kind": "government",
+      "date": "2026-12-04",
+      "title": "과기정통부, 인공지능 대리인 사업자 및 이음터·통신사와 간담회 개최",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188049"
+     }
+    ]
+   },
+   {
+    "heading": "운영 전에 시험대를 둬요",
+    "body": "SKT는 공인 지표로 성능을 쟀고, 파트너는 DB 복제본에서 시험했어요. 정부도 실증 거점과 실태 점검을 앞세웠어요.",
+    "refs": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sources": [
+     {
+      "source": "과학기술정보통신부",
+      "kind": "government",
+      "date": "2026-12-08",
+      "title": "과기정통부, 엔비디아와 함께 차세대 지능형 기지국 혁신 선도",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188060"
+     },
+     {
+      "source": "SK텔레콤",
+      "kind": "company",
+      "date": "2026-12-08",
+      "title": "SKT, 국산 NPU ‘리벨서버’ 도입",
+      "link": "https://news.sktelecom.com/233655"
+     },
+     {
+      "source": "과학기술정보통신부",
+      "kind": "government",
+      "date": "2026-12-04",
+      "title": "과기정통부, 인공지능 대리인 사업자 및 이음터·통신사와 간담회 개최",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188049"
+     },
+     {
+      "source": "Databricks",
+      "kind": "company",
+      "date": "2026-12-04",
+      "title": "How partners use Lakebase Postgres branching on Azure Databricks",
+      "link": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks"
+     }
+    ]
+   },
+   {
+    "heading": "도입 프로젝트에서 확인할 점",
+    "body": "· 실사용 조건의 성능 기준이 있나요?\n\n· 운영 데이터 없이 시험할 수 있나요?\n\n· GPU·NPU를 서비스별로 나눴나요?\n\n· 수정 결과가 기존 승인 절차를 타나요?\n\n· 이용자 보호 기준을 점검했나요?",
+    "refs": [],
+    "sources": []
+   }
+  ],
+  "takeaways": [
+   "칩, 데이터베이스, 서비스 규칙 모두",
+   "운영 전에 시험하는 장치를 갖췄어요.",
+   "우리 프로젝트의 시험대부터",
+   "점검해 보세요."
+  ],
+  "source": "slides",
+  "terms": [],
+  "tags": {
+   "themes": [],
+   "industries": [],
+   "companies": [
+    {
+     "id": "msit",
+     "name": "과학기술정보통신부"
+    },
+    {
+     "id": "skt",
+     "name": "SK텔레콤"
+    },
+    {
+     "id": "databricks",
+     "name": "Databricks"
+    }
+   ]
+  }
+ },
+ "series": "news"
+}
