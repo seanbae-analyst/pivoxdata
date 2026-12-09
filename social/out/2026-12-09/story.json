@@ -1,0 +1,455 @@
+{
+ "date": "2026-12-09",
+ "mode": "news",
+ "topic": null,
+ "format": "newstheme",
+ "format_name": "AX 사건 묶어 보기",
+ "industry": null,
+ "source": "claude",
+ "via": "Claude Code",
+ "proofread": true,
+ "note": null,
+ "originals": 1,
+ "original_numbers": [
+  "6.2"
+ ],
+ "slides": [
+  {
+   "kind": "cover",
+   "refs": [],
+   "kicker": "이번 주 AX 사건",
+   "title": "AI 도입,\n소프트웨어만의 일일까요?",
+   "body": "이번 주 공식 발표 3건은\n통신망, 냉각, 업무 도구를 다뤄요."
+  },
+  {
+   "kind": "text",
+   "refs": [
+    1,
+    2,
+    3
+   ],
+   "title": "두 건은 인프라,\n한 건은 업무 도구예요",
+   "body": "삼성전자는 9일 두 건을 발표했고,\nOpenAI는 8일 금융사와 맺은\n계약을 알렸어요.\nAI를 받치는 설비와\nAI를 쓰는 도구를 함께 봐요.",
+   "src": "출처 · 삼성전자 · OpenAI 발표 3건"
+  },
+  {
+   "kind": "case",
+   "refs": [
+    1
+   ],
+   "title": "삼성전자, 현장에\nAI 기지국 망 실증",
+   "body": "삼성전자는 SK텔레콤, KT와\nAI RAN(AI를 붙인 기지국)을 쓴\n5G 단독모드(SA) 망을 깔아\n피지컬 AI를 실증했다고 밝혔어요.",
+   "src": "출처 · 삼성전자 공식 발표 · 12/9",
+   "case": {
+    "who": "삼성전자 (SK텔레콤, KT와 협력)",
+    "what": "AI RAN 적용 5G SA 네트워크",
+    "where": "산업 현장",
+    "how": "이동통신사와 협력해 실증",
+    "domain": "클라우드·인프라",
+    "method": "파트너십",
+    "check": "현장 데이터가 통신망을 지날 때 보안 기준은 정했나?",
+    "ref": 1
+   },
+   "kicker": "클라우드·인프라 · 파트너십"
+  },
+  {
+   "kind": "meaning",
+   "refs": [
+    1
+   ],
+   "title": "현장 AI 과제에\n통신망이 들어와요",
+   "body": "현장 AI 과제가 앱만이 아니라\n통신망 설계까지 걸친다는 뜻이에요.\n망 담당 조직, 통신사와\n일정을 함께 짜야 하는 일로 읽혀요.",
+   "src": "출처 · 삼성전자 공식 발표 · 12/9",
+   "case": {
+    "who": "삼성전자 (SK텔레콤, KT와 협력)",
+    "what": "AI RAN 적용 5G SA 네트워크",
+    "where": "산업 현장",
+    "how": "이동통신사와 협력해 실증",
+    "domain": "클라우드·인프라",
+    "method": "파트너십",
+    "check": "현장 데이터가 통신망을 지날 때 보안 기준은 정했나?",
+    "ref": 1
+   },
+   "kicker": "클라우드·인프라 · 무슨 뜻인가"
+  },
+  {
+   "kind": "case",
+   "refs": [
+    2
+   ],
+   "title": "삼성전자,\n美 냉각기업 인수",
+   "body": "삼성전자는 미국\n냉각·공조(HVAC) 기업 모덱서스의\n지분 100%를 145억 달러에\n사기로 했다고 밝혔어요.",
+   "src": "출처 · 삼성전자 공식 발표 · 12/9",
+   "case": {
+    "who": "삼성전자",
+    "what": "모덱서스(AI데이터센터 냉각·공조)",
+    "where": "DX 부문 공조 사업",
+    "how": "지분 100% 인수, 145억 달러",
+    "domain": "클라우드·인프라",
+    "method": "인수",
+    "check": "AI 서버 증설 계획에 냉각·전력 용량 검토가 들어 있나?",
+    "ref": 2
+   },
+   "kicker": "클라우드·인프라 · 인수"
+  },
+  {
+   "kind": "meaning",
+   "refs": [
+    2
+   ],
+   "title": "냉각도 AI 인프라의\n한 축이 돼요",
+   "body": "삼성전자는 공조를 로봇, 메드텍과\n함께 신성장 분야로 정했다고 했어요.\n데이터센터 증설에서 냉각이\n따로 따질 설계 항목이라는 뜻이에요.",
+   "src": "출처 · 삼성전자 공식 발표 · 12/9",
+   "case": {
+    "who": "삼성전자",
+    "what": "모덱서스(AI데이터센터 냉각·공조)",
+    "where": "DX 부문 공조 사업",
+    "how": "지분 100% 인수, 145억 달러",
+    "domain": "클라우드·인프라",
+    "method": "인수",
+    "check": "AI 서버 증설 계획에 냉각·전력 용량 검토가 들어 있나?",
+    "ref": 2
+   },
+   "kicker": "클라우드·인프라 · 무슨 뜻인가"
+  },
+  {
+   "kind": "case",
+   "refs": [
+    3
+   ],
+   "title": "Millennium,\nChatGPT 사용 넓혀요",
+   "body": "OpenAI는 투자회사\nMillennium이 다년 계약으로\nChatGPT와 Codex(코딩 AI)\n사용을 넓힌다고 발표했어요.",
+   "src": "출처 · OpenAI 공식 발표 · 12/8",
+   "case": {
+    "who": "Millennium (OpenAI 발표)",
+    "what": "ChatGPT, Codex, OpenAI 전문 인력",
+    "where": "투자·기술·운영 팀",
+    "how": "다년 계약, OpenAI 엔지니어 협업",
+    "domain": "업무 도구",
+    "method": "파트너십",
+    "check": "외부 엔지니어와 함께 다룰 업무를 고르는 기준이 있나?",
+    "ref": 3
+   },
+   "kicker": "업무 도구 · 파트너십"
+  },
+  {
+   "kind": "meaning",
+   "refs": [
+    3
+   ],
+   "title": "도구 배포에\n엔지니어가 붙어요",
+   "body": "OpenAI 엔지니어가 계속\n현업 팀과 적용처를 찾는다고 해요.\n도구 배포 뒤 업무 설계까지\n계약에 담긴다는 뜻이에요.",
+   "src": "출처 · OpenAI 공식 발표 · 12/8",
+   "case": {
+    "who": "Millennium (OpenAI 발표)",
+    "what": "ChatGPT, Codex, OpenAI 전문 인력",
+    "where": "투자·기술·운영 팀",
+    "how": "다년 계약, OpenAI 엔지니어 협업",
+    "domain": "업무 도구",
+    "method": "파트너십",
+    "check": "외부 엔지니어와 함께 다룰 업무를 고르는 기준이 있나?",
+    "ref": 3
+   },
+   "kicker": "업무 도구 · 무슨 뜻인가"
+  },
+  {
+   "kind": "text",
+   "refs": [
+    1,
+    2,
+    3
+   ],
+   "title": "AI 도입이\n설비와 사람으로 번져요",
+   "body": "통신망, 냉각, 엔지니어 협업.\n세 발표 모두 모델 바깥의 일을 다뤄요.\nAI 예산의 범위가\n넓어진다는 신호로 볼 수 있어요.",
+   "src": "출처 · 삼성전자 · OpenAI 발표 3건"
+  },
+  {
+   "kind": "list",
+   "refs": [],
+   "title": "도입 프로젝트에서\n확인할 점",
+   "items": [
+    "현장 AI에 맞는 통신망을 갖췄나요?",
+    "AI 서버 냉각·전력 용량은 충분한가요?",
+    "외부 엔지니어와 협업 범위를 정했나요?",
+    "다년 계약의 비용 구조를 따져 봤나요?",
+    "현장 데이터 보안 기준이 있나요?"
+   ]
+  },
+  {
+   "kind": "end",
+   "refs": [],
+   "title": "AI 도입은\n모델 밖에서도 일어나요",
+   "body": "통신망, 냉각, 사람.\n이번 주 발표 3건이 짚은\nAI 도입의 바깥 범위예요."
+  }
+ ],
+ "caption": "이번 주 AX 발표 3건은 AI 도입이 모델 바깥으로 넓어진 장면을 보여 줘요.\n삼성전자는 SK텔레콤, KT와 산업 현장에 AI 기지국 망을 깔고 피지컬 AI를 실증했다고 밝혔어요.\n현장 AI 과제에 통신망 설계가 함께 들어간다는 뜻이에요.\n삼성전자는 미국 냉각·공조 기업 모덱서스 지분 100%를 145억 달러에 사기로 했어요.\n데이터센터 증설에서 냉각이 따로 따질 항목이라는 뜻이에요.\nOpenAI는 Millennium이 다년 계약으로 ChatGPT와 Codex 사용을 넓힌다고 발표했어요.\n도구 배포 뒤 엔지니어 협업까지 계약에 담기는 구조예요.\n통신망, 냉각, 사람까지 AI 예산의 범위가 넓어지고 있어요.\n우리 회사 AI 서버 계획에 냉각·전력 검토가 들어 있나요?",
+ "cases": [
+  {
+   "who": "삼성전자 (SK텔레콤, KT와 협력)",
+   "what": "AI RAN 적용 5G SA 네트워크",
+   "where": "산업 현장",
+   "how": "이동통신사와 협력해 실증",
+   "domain": "클라우드·인프라",
+   "method": "파트너십",
+   "check": "현장 데이터가 통신망을 지날 때 보안 기준은 정했나?",
+   "ref": 1,
+   "source": "삼성전자",
+   "date": "2026-12-09",
+   "link": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ai-%eb%84%a4%ed%8a%b8%ec%9b%8c%ed%81%ac-%ed%99%9c%ec%9a%a9%ed%95%b4-%ed%94%bc%ec%a7%80%ec%bb%ac-ai-%ec%8b%a4%ec%a6%9d"
+  },
+  {
+   "who": "삼성전자",
+   "what": "모덱서스(AI데이터센터 냉각·공조)",
+   "where": "DX 부문 공조 사업",
+   "how": "지분 100% 인수, 145억 달러",
+   "domain": "클라우드·인프라",
+   "method": "인수",
+   "check": "AI 서버 증설 계획에 냉각·전력 용량 검토가 들어 있나?",
+   "ref": 2,
+   "source": "삼성전자",
+   "date": "2026-12-09",
+   "link": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ai%eb%8d%b0%ec%9d%b4%ed%84%b0%ec%84%bc%ed%84%b0-%eb%83%89%ea%b0%81-%ec%84%a0%eb%8f%84%ea%b8%b0%ec%97%85-%e7%be%8e-%eb%aa%a8%eb%8d%b1%ec%84%9c%ec%8a%a4-%ec%9d%b8"
+  },
+  {
+   "who": "Millennium (OpenAI 발표)",
+   "what": "ChatGPT, Codex, OpenAI 전문 인력",
+   "where": "투자·기술·운영 팀",
+   "how": "다년 계약, OpenAI 엔지니어 협업",
+   "domain": "업무 도구",
+   "method": "파트너십",
+   "check": "외부 엔지니어와 함께 다룰 업무를 고르는 기준이 있나?",
+   "ref": 3,
+   "source": "OpenAI",
+   "date": "2026-12-08",
+   "link": "https://openai.com/index/millennium-expands-openai-access"
+  }
+ ],
+ "sources": [
+  {
+   "source": "삼성전자",
+   "kind": "company",
+   "date": "2026-12-09",
+   "title": "삼성전자, AI 네트워크 활용해 피지컬 AI 실증",
+   "link": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ai-%eb%84%a4%ed%8a%b8%ec%9b%8c%ed%81%ac-%ed%99%9c%ec%9a%a9%ed%95%b4-%ed%94%bc%ec%a7%80%ec%bb%ac-ai-%ec%8b%a4%ec%a6%9d",
+   "id": "51f914f7d0",
+   "original": false
+  },
+  {
+   "source": "삼성전자",
+   "kind": "company",
+   "date": "2026-12-09",
+   "title": "삼성전자, AI데이터센터 냉각 선도기업 美 모덱서스 인수… AI 시대 미래 신성장 동력 확보",
+   "link": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ai%eb%8d%b0%ec%9d%b4%ed%84%b0%ec%84%bc%ed%84%b0-%eb%83%89%ea%b0%81-%ec%84%a0%eb%8f%84%ea%b8%b0%ec%97%85-%e7%be%8e-%eb%aa%a8%eb%8d%b1%ec%84%9c%ec%8a%a4-%ec%9d%b8",
+   "id": "a56b27128a",
+   "original": false
+  },
+  {
+   "source": "OpenAI",
+   "kind": "company",
+   "date": "2026-12-08",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "link": "https://openai.com/index/millennium-expands-openai-access",
+   "id": "9d8294588b",
+   "original": true
+  }
+ ],
+ "article": {
+  "title": "AI 도입, 소프트웨어 바깥으로 번져요: 통신망, 냉각, 엔지니어 협업",
+  "lede": "이번 주 공식 발표 3건은 AI 모델보다 그 둘레의 일을 다뤄요. 삼성전자는 통신사와 산업 현장의 AI 기지국 망을 실증했고, 데이터센터 냉각 기업을 사기로 했어요. OpenAI는 투자회사 Millennium과 도구 사용을 넓히는 다년 계약을 알렸어요.",
+  "sections": [
+   {
+    "heading": "인프라 두 건, 업무 도구 한 건",
+    "body": "삼성전자는 9일 발표 두 건을 냈어요. 하나는 이동통신사와 함께한 산업 현장 실증이고, 다른 하나는 미국 냉각·공조 기업 인수예요. OpenAI는 8일 금융 투자회사 Millennium과 맺은 계약을 알렸어요.\n\nIT 영역으로 나누면 두 건은 클라우드·인프라, 한 건은 업무 도구예요. 최근 30일 회사·정부의 공식 AX 발표 가운데 클라우드·인프라는 25건, 업무 도구는 18건이었어요.\n\n세 발표를 함께 읽는 이유는 하나예요. AI를 받치는 설비와 AI를 쓰는 사람 쪽 일이 같은 주에 나란히 나왔기 때문이에요.",
+    "refs": [
+     1,
+     2,
+     3
+    ],
+    "sources": [
+     {
+      "source": "삼성전자",
+      "kind": "company",
+      "date": "2026-12-09",
+      "title": "삼성전자, AI 네트워크 활용해 피지컬 AI 실증",
+      "link": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ai-%eb%84%a4%ed%8a%b8%ec%9b%8c%ed%81%ac-%ed%99%9c%ec%9a%a9%ed%95%b4-%ed%94%bc%ec%a7%80%ec%bb%ac-ai-%ec%8b%a4%ec%a6%9d"
+     },
+     {
+      "source": "삼성전자",
+      "kind": "company",
+      "date": "2026-12-09",
+      "title": "삼성전자, AI데이터센터 냉각 선도기업 美 모덱서스 인수… AI 시대 미래 신성장 동력 확보",
+      "link": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ai%eb%8d%b0%ec%9d%b4%ed%84%b0%ec%84%bc%ed%84%b0-%eb%83%89%ea%b0%81-%ec%84%a0%eb%8f%84%ea%b8%b0%ec%97%85-%e7%be%8e-%eb%aa%a8%eb%8d%b1%ec%84%9c%ec%8a%a4-%ec%9d%b8"
+     },
+     {
+      "source": "OpenAI",
+      "kind": "company",
+      "date": "2026-12-08",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "link": "https://openai.com/index/millennium-expands-openai-access"
+     }
+    ]
+   },
+   {
+    "heading": "삼성전자, 통신사와 현장 AI 기지국 망을 실증했어요",
+    "body": "삼성전자는 SK텔레콤, KT와 함께 산업 현장에 네트워크를 깔고 피지컬 AI 서비스를 실증했다고 9일 밝혔어요. 이 망은 AI RAN 솔루션을 붙인 5G SA(단독모드) 방식이에요. 삼성전자는 실증이 성공적이었다고 설명했어요.\n\n발표에 따르면 AI RAN은 기지국 쪽 무선망에 AI를 더해 망의 성능과 에너지 효율을 끌어올리는 기술이에요. 어느 공장이나 현장에서, 어떤 작업에 피지컬 AI를 썼는지는 발표 요약에 나오지 않아요. 원문은 읽지 못해 제목과 요약만 근거로 삼았어요.\n\n현장에서 움직이는 AI 과제가 애플리케이션만의 일이 아니라는 뜻으로 읽혀요. 장비와 AI가 주고받는 데이터는 통신망을 지나니, 망의 방식과 성능이 과제 설계에 들어와요. 사내 네트워크 조직과 통신사가 프로젝트 초반부터 참여해야 하는 일이에요.\n\n우리 프로젝트에 비추면, 현장 데이터가 외부 통신망을 지날 때의 보안 기준부터 물어야 해요. 망을 통신사와 함께 구축하면 데이터가 어디를 거치고 누가 관리하는지가 달라지기 때문이에요.",
+    "refs": [
+     1
+    ],
+    "case": {
+     "who": "삼성전자 (SK텔레콤, KT와 협력)",
+     "what": "AI RAN 적용 5G SA 네트워크",
+     "where": "산업 현장",
+     "how": "이동통신사와 협력해 실증",
+     "domain": "클라우드·인프라",
+     "method": "파트너십",
+     "check": "현장 데이터가 통신망을 지날 때 보안 기준은 정했나?",
+     "ref": 1
+    },
+    "sources": [
+     {
+      "source": "삼성전자",
+      "kind": "company",
+      "date": "2026-12-09",
+      "title": "삼성전자, AI 네트워크 활용해 피지컬 AI 실증",
+      "link": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ai-%eb%84%a4%ed%8a%b8%ec%9b%8c%ed%81%ac-%ed%99%9c%ec%9a%a9%ed%95%b4-%ed%94%bc%ec%a7%80%ec%bb%ac-ai-%ec%8b%a4%ec%a6%9d"
+     }
+    ]
+   },
+   {
+    "heading": "삼성전자, 미국 냉각 기업 모덱서스를 사기로 했어요",
+    "body": "삼성전자는 미국 공조 기업 모덱서스를 인수한다고 9일 밝혔어요. 같은 날 임시 이사회에서 145억 달러를 들여 이 회사 지분 100%를 모두 사들이는 계약을 승인했어요. 모덱서스는 뉴욕증권거래소에 상장된 회사로, 삼성전자는 이곳을 AI데이터센터 냉각 분야를 이끄는 회사이자 상업용 건물의 공조(HVAC) 전문 회사라고 소개했어요.\n\n이번 인수는 삼성전자 DX 부문의 사업 구조와 이어져요. 삼성전자는 DX 부문이 기존 사업을 고도화하면서 공조를 로봇, 메드텍과 함께 신성장 분야로 정했다고 설명했어요. 인수 뒤 어떤 제품이나 서비스와 묶을지는 발표 요약에 없어요.\n\n데이터센터 증설에서 냉각이 서버와 따로 따져야 할 설계 항목이라는 뜻으로 읽혀요. 전자 기업이 냉각 기업을 사들인 일은 AI 인프라가 칩과 서버를 넘어 건물 설비까지 걸친다는 점을 보여 줘요.\n\n자체 AI 서버를 늘리는 기업이라면 증설 계획에 냉각과 전력 용량 검토가 들어 있는지 확인해야 해요. 서버 대수와 GPU 사양만으로 계획을 세우면 설비 쪽 제약을 늦게 발견할 수 있어서예요.",
+    "refs": [
+     2
+    ],
+    "case": {
+     "who": "삼성전자",
+     "what": "모덱서스(AI데이터센터 냉각·공조)",
+     "where": "DX 부문 공조 사업",
+     "how": "지분 100% 인수, 145억 달러",
+     "domain": "클라우드·인프라",
+     "method": "인수",
+     "check": "AI 서버 증설 계획에 냉각·전력 용량 검토가 들어 있나?",
+     "ref": 2
+    },
+    "sources": [
+     {
+      "source": "삼성전자",
+      "kind": "company",
+      "date": "2026-12-09",
+      "title": "삼성전자, AI데이터센터 냉각 선도기업 美 모덱서스 인수… AI 시대 미래 신성장 동력 확보",
+      "link": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ai%eb%8d%b0%ec%9d%b4%ed%84%b0%ec%84%bc%ed%84%b0-%eb%83%89%ea%b0%81-%ec%84%a0%eb%8f%84%ea%b8%b0%ec%97%85-%e7%be%8e-%eb%aa%a8%eb%8d%b1%ec%84%9c%ec%8a%a4-%ec%9d%b8"
+     }
+    ]
+   },
+   {
+    "heading": "Millennium, ChatGPT와 Codex 사용을 넓혀요",
+    "body": "OpenAI는 글로벌 대체투자 회사 Millennium이 다년 계약으로 ChatGPT, Codex(코딩 AI), OpenAI 전문 인력의 지원을 더 넓게 쓴다고 발표했어요. OpenAI는 금융기관, 은행, 헤지펀드 사이에서 GPT‑6 Astra, GPT‑6.2 Sol 같은 자사 모델 도입이 빨라지고 있다고 설명했어요. 이 평가는 OpenAI의 말이에요.\n\n발표에 따르면 Millennium은 OpenAI 모델을 일찍 들였고, 투자·기술·운영 팀이 OpenAI와 함께 리서치와 분석 같은 복잡한 업무에 모델을 적용해 왔어요. 새 계약에서는 OpenAI의 응용 AI 엔지니어가 Millennium의 기술·사업 리더와 계속 일하며 제품과 모델을 더 쓸 곳을 찾는다고 해요. OpenAI는 이 계약이 JPMorgan Chase 등 금융사와의 협업에 더해진다고 밝혔어요.\n\n도구 라이선스만이 아니라 공급사 엔지니어의 협업까지 계약에 담긴다는 뜻이에요. 업무 도구 도입이 배포에서 끝나지 않고, 어느 업무에 붙일지 고르는 일이 계약 범위로 들어온 사례로 읽혀요. 참고로 Ramp AI Index(미국 기업의 법인카드·송금 기록으로 잰 유료 결제 기준)에서 금융·보험 기업 중 AI 도구에 돈을 내는 비율은 2026년 10월 74.3%였어요.\n\n우리 프로젝트에 비추면, 외부 엔지니어와 함께 다룰 업무를 고르는 기준이 있는지 물어야 해요. 기준이 없으면 협업 시간이 눈에 띄는 과제에만 몰리고, 다년 계약의 비용을 어디에 썼는지 설명하기 어려워지기 때문이에요.",
+    "refs": [
+     3
+    ],
+    "case": {
+     "who": "Millennium (OpenAI 발표)",
+     "what": "ChatGPT, Codex, OpenAI 전문 인력",
+     "where": "투자·기술·운영 팀",
+     "how": "다년 계약, OpenAI 엔지니어 협업",
+     "domain": "업무 도구",
+     "method": "파트너십",
+     "check": "외부 엔지니어와 함께 다룰 업무를 고르는 기준이 있나?",
+     "ref": 3
+    },
+    "sources": [
+     {
+      "source": "OpenAI",
+      "kind": "company",
+      "date": "2026-12-08",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "link": "https://openai.com/index/millennium-expands-openai-access"
+     }
+    ]
+   },
+   {
+    "heading": "공통 흐름: 모델 바깥의 일이 계약과 예산으로 들어와요",
+    "body": "세 발표는 모두 AI 모델 자체보다 그 둘레를 다뤄요. 현장 AI를 위한 통신망, 데이터센터를 식히는 설비, 도구를 업무에 붙이는 엔지니어예요.\n\n이는 AI 도입 예산의 범위가 소프트웨어 구독 밖으로 넓어진다는 신호로 볼 수 있어요. 망 설계, 설비 용량, 외부 인력 협업이 각각 별도의 검토 항목이 돼요.\n\n그래서 AI 과제 하나에도 관여하는 조직이 늘어요. IT 조직뿐 아니라 네트워크, 시설, 현업 리더, 구매 조직이 함께 일정을 짜야 하는 구조예요.",
+    "refs": [
+     1,
+     2,
+     3
+    ],
+    "sources": [
+     {
+      "source": "삼성전자",
+      "kind": "company",
+      "date": "2026-12-09",
+      "title": "삼성전자, AI 네트워크 활용해 피지컬 AI 실증",
+      "link": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ai-%eb%84%a4%ed%8a%b8%ec%9b%8c%ed%81%ac-%ed%99%9c%ec%9a%a9%ed%95%b4-%ed%94%bc%ec%a7%80%ec%bb%ac-ai-%ec%8b%a4%ec%a6%9d"
+     },
+     {
+      "source": "삼성전자",
+      "kind": "company",
+      "date": "2026-12-09",
+      "title": "삼성전자, AI데이터센터 냉각 선도기업 美 모덱서스 인수… AI 시대 미래 신성장 동력 확보",
+      "link": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ai%eb%8d%b0%ec%9d%b4%ed%84%b0%ec%84%bc%ed%84%b0-%eb%83%89%ea%b0%81-%ec%84%a0%eb%8f%84%ea%b8%b0%ec%97%85-%e7%be%8e-%eb%aa%a8%eb%8d%b1%ec%84%9c%ec%8a%a4-%ec%9d%b8"
+     },
+     {
+      "source": "OpenAI",
+      "kind": "company",
+      "date": "2026-12-08",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "link": "https://openai.com/index/millennium-expands-openai-access"
+     }
+    ]
+   },
+   {
+    "heading": "IT 컨설팅 관점",
+    "body": "이번 주 흐름은 클라우드·인프라와 업무 도구 프로젝트의 범위를 다시 그리게 해요. 현장 AI 과제라면 통신망과 데이터 경로가, 자체 AI 서버라면 냉각과 전력이, 업무 도구 도입이라면 공급사 인력과의 협업 방식이 요구사항 정의 단계부터 들어가야 한다는 뜻이에요.\n\n· 현장 장비 데이터가 통신망을 지날 때 보안·관리 책임을 누가 지나요?\n· 기존 사내망과 통신사 망을 어떻게 연동할지 정했나요?\n· AI 서버 증설 계획에 냉각·전력 용량 검토가 들어 있나요?\n· 공급사 엔지니어와 함께 다룰 업무를 고르는 기준이 있나요?\n· 다년 계약의 비용에 라이선스와 인력 지원이 어떻게 나뉘어 있나요?",
+    "refs": [],
+    "sources": []
+   }
+  ],
+  "takeaways": [
+   "삼성전자는 SK텔레콤, KT와 AI RAN을 붙인 5G SA 망으로 산업 현장 피지컬 AI를 실증했다고 밝혔어요.",
+   "삼성전자는 145억 달러를 들여 미국 공조 기업 모덱서스 지분 100%를 사는 계약을 승인했어요.",
+   "OpenAI는 Millennium이 다년 계약으로 ChatGPT, Codex 사용과 엔지니어 협업을 넓힌다고 발표했어요.",
+   "세 발표 모두 모델 바깥의 일, 곧 통신망, 냉각, 사람을 다뤄요.",
+   "AI 과제의 요구사항에 망, 설비, 외부 인력 협업 범위를 함께 넣어야 해요."
+  ],
+  "terms": [
+   {
+    "term": "AI RAN",
+    "def": "기지국과 단말을 잇는 무선접속망에 AI를 붙인 기술이에요. 망의 성능과 에너지 효율을 높이는 데 써요."
+   },
+   {
+    "term": "5G SA",
+    "def": "기존 LTE 망에 기대지 않고 5G 장비만으로 돌아가는 단독모드 방식의 이동통신망이에요."
+   },
+   {
+    "term": "HVAC",
+    "def": "난방, 환기, 냉방을 묶어 부르는 말로, 건물의 공기와 온도를 다루는 공조 설비를 뜻해요."
+   }
+  ],
+  "source": "claude",
+  "tags": {
+   "themes": [
+    "infra",
+    "deal",
+    "adoption"
+   ],
+   "industries": [
+    "telecom",
+    "finance",
+    "tech"
+   ],
+   "companies": [
+    {
+     "id": "samsung",
+     "name": "삼성전자"
+    },
+    {
+     "id": "openai",
+     "name": "OpenAI"
+    }
+   ]
+  }
+ },
+ "series": "news"
+}

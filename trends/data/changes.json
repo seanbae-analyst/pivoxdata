@@ -9934,6 +9934,58 @@
     "src": "Hugging Face 다운로드 상위 · 2026-12-08",
     "viz": []
    }
+  },
+  {
+   "date": "2026-12-09",
+   "key": "hftr:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF:2026-12-09",
+   "subject": "hf:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "kind": "새로 진입",
+   "tier": "small",
+   "score": 12,
+   "topic": "ai",
+   "headline": "트렌딩 상위 5에 새로: ISTA‑DASLab/​Qwen4‑35B‑A3B‑GSQ‑RCO‑GGUF",
+   "card": {
+    "id": "ch-hftr",
+    "k": "오픈 모델",
+    "big": "5위",
+    "bl": "Hugging Face 트렌딩",
+    "title": "트렌딩 상위 5에 새로: ISTA‑DASLab/​Qwen4‑35B‑A3B‑GSQ‑RCO‑GGUF",
+    "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
+    "body": "image‑text‑to‑text · 2026-12-05 공개.",
+    "src": "Hugging Face 트렌딩 · 2026-12-09",
+    "viz": [
+     {
+      "kind": "rank",
+      "items": [
+       {
+        "name": "Qwen4-35B-A3B",
+        "value": 6073,
+        "label": "19만"
+       },
+       {
+        "name": "Qwen4-35B-A3B-GGUF",
+        "value": 2378,
+        "label": "1,966만"
+       },
+       {
+        "name": "Ergo",
+        "value": 1057,
+        "label": "3.5만"
+       },
+       {
+        "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "value": 891.8,
+        "label": "528만"
+       },
+       {
+        "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "value": 856,
+        "label": "160만"
+       }
+      ]
+     }
+    ]
+   }
   }
  ]
 }

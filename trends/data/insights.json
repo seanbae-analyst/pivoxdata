@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-08",
+ "built_at": "2026-12-09",
  "page": "https://data.pivoxquant.com/",
  "topics": [
   {
@@ -313,11 +313,11 @@
     {
      "id": "dom-all",
      "k": "IT 영역 · 한눈에",
-     "big": "120건",
+     "big": "119건",
      "bl": "최근 30일 회사·정부 공식 AX 발표 · 한 발표가 여러 영역에 들 수 있어요",
      "title": "발표가 가장 많은 IT 영역은 AI 에이전트",
      "easy": "",
-     "body": "AI 에이전트 64건 · 클라우드·인프라 29건 · 보안·규제 23건 · 업무 도구 20건 · CRM·고객 11건 · 데이터·분석 8건 · ERP·백오피스 7건",
+     "body": "AI 에이전트 64건 · 클라우드·인프라 25건 · 보안·규제 24건 · 업무 도구 18건 · CRM·고객 11건 · 데이터·분석 8건 · ERP·백오피스 7건",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -330,18 +330,18 @@
         },
         {
          "name": "클라우드·인프라",
-         "value": 29,
-         "label": "29건"
+         "value": 25,
+         "label": "25건"
         },
         {
          "name": "보안·규제",
-         "value": 23,
-         "label": "23건"
+         "value": 24,
+         "label": "24건"
         },
         {
          "name": "업무 도구",
-         "value": 20,
-         "label": "20건"
+         "value": 18,
+         "label": "18건"
         },
         {
          "name": "CRM·고객",
@@ -359,7 +359,7 @@
      "bl": "최근 30일 공식 발표 · 스스로 일하는 AI·업무 자동화 이야기",
      "title": "AI 에이전트, McKinsey 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: SK텔레콤 12/8 — SKT, 국산 NPU ‘리벨서버’ 도입 · 과학기술정보통신부 12/8 — K-문샷 인공지능 신약 임무, 핵심기술·연구역량 결집 본격화 · McKinsey 12/7 — ‘Guardrails before scale’ key to speed in agentic software development",
+     "body": "최근: SK텔레콤 12/9 — SKT, ‘6G 비전 페스트 2026’ 참가, 피지컬 AI의 두뇌가 될 네트워크 선보인다 · SK텔레콤 12/8 — SKT, 국산 NPU ‘리벨서버’ 도입 · 과학기술정보통신부 12/8 — K-문샷 인공지능 신약 임무, 핵심기술·연구역량 결집 본격화",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -367,8 +367,13 @@
        "items": [
         {
          "name": "McKinsey",
-         "value": 10,
-         "label": "10건"
+         "value": 11,
+         "label": "11건"
+        },
+        {
+         "name": "Salesforce",
+         "value": 9,
+         "label": "9건"
         },
         {
          "name": "Databricks",
@@ -376,17 +381,12 @@
          "label": "9건"
         },
         {
-         "name": "Salesforce",
-         "value": 8,
-         "label": "8건"
-        },
-        {
-         "name": "NVIDIA",
-         "value": 8,
-         "label": "8건"
-        },
-        {
          "name": "Amazon",
+         "value": 6,
+         "label": "6건"
+        },
+        {
+         "name": "Snowflake",
          "value": 6,
          "label": "6건"
         }
@@ -397,21 +397,16 @@
     {
      "id": "dom-cloud",
      "k": "IT 영역 · 클라우드·인프라",
-     "big": "29건",
+     "big": "25건",
      "bl": "최근 30일 공식 발표 · 클라우드·데이터센터·칩·주권 AI 이야기",
-     "title": "클라우드·인프라, NVIDIA 발표가 가장 많아요",
+     "title": "클라우드·인프라, McKinsey 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: Salesforce 12/3 — Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business · Databricks 12/3 — A data-driven approach to AI governance · Amazon 12/2 — AWS and Anthropic extend partnership to help even more organizations expand their use of AI",
+     "body": "최근: 삼성전자 12/9 — 삼성전자, AI데이터센터 냉각 선도기업 美 모덱서스 인수… AI 시대 미래 신성장 동력 확보 · Salesforce 12/3 — Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business · Databricks 12/3 — A data-driven approach to AI governance",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
        "kind": "rank",
        "items": [
-        {
-         "name": "NVIDIA",
-         "value": 6,
-         "label": "6건"
-        },
         {
          "name": "McKinsey",
          "value": 5,
@@ -423,51 +418,14 @@
          "label": "4건"
         },
         {
-         "name": "Amazon",
-         "value": 3,
-         "label": "3건"
-        },
-        {
-         "name": "영국 정부",
-         "value": 3,
-         "label": "3건"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "dom-security",
-     "k": "IT 영역 · 보안·규제",
-     "big": "23건",
-     "bl": "최근 30일 공식 발표 · AI 보안·안전·법·규제 이야기",
-     "title": "보안·규제, NVIDIA 발표가 가장 많아요",
-     "easy": "",
-     "body": "최근: SK텔레콤 12/8 — [칼럼] “기술의 대중화에서 편익의 대중화로”… 모두의 AI가 이끌 가치의 전환 · McKinsey 12/7 — ‘Guardrails before scale’ key to speed in agentic software development · Anthropic 12/5 — Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-     "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
-     "viz": [
-      {
-       "kind": "rank",
-       "items": [
-        {
          "name": "NVIDIA",
-         "value": 4,
-         "label": "4건"
+         "value": 3,
+         "label": "3건"
         },
         {
          "name": "영국 정부",
          "value": 3,
          "label": "3건"
-        },
-        {
-         "name": "McKinsey",
-         "value": 2,
-         "label": "2건"
-        },
-        {
-         "name": "Anthropic",
-         "value": 2,
-         "label": "2건"
         },
         {
          "name": "Salesforce",
@@ -479,9 +437,51 @@
      ]
     },
     {
+     "id": "dom-security",
+     "k": "IT 영역 · 보안·규제",
+     "big": "24건",
+     "bl": "최근 30일 공식 발표 · AI 보안·안전·법·규제 이야기",
+     "title": "보안·규제, 과학기술정보통신부 발표가 가장 많아요",
+     "easy": "",
+     "body": "최근: SK텔레콤 12/9 — SKT, ‘6G 비전 페스트 2026’ 참가, 피지컬 AI의 두뇌가 될 네트워크 선보인다 · 과학기술정보통신부 12/9 — ‘정보보호산업이 만드는 모두가 안전한 인공지능 대전환 시대’ ‘2026 정보보호 산업인의 밤’ 기념행사 개최 · SK텔레콤 12/8 — [칼럼] “기술의 대중화에서 편익의 대중화로”… 모두의 AI가 이끌 가치의 전환",
+     "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
+     "viz": [
+      {
+       "kind": "rank",
+       "items": [
+        {
+         "name": "과학기술정보통신부",
+         "value": 3,
+         "label": "3건"
+        },
+        {
+         "name": "영국 정부",
+         "value": 3,
+         "label": "3건"
+        },
+        {
+         "name": "SK텔레콤",
+         "value": 2,
+         "label": "2건"
+        },
+        {
+         "name": "Microsoft",
+         "value": 2,
+         "label": "2건"
+        },
+        {
+         "name": "McKinsey",
+         "value": 2,
+         "label": "2건"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "id": "dom-work",
      "k": "IT 영역 · 업무 도구",
-     "big": "20건",
+     "big": "18건",
      "bl": "최근 30일 공식 발표 · 전 직원이 쓰는 AI 도구·협업 이야기",
      "title": "업무 도구, OpenAI 발표가 가장 많아요",
      "easy": "",
@@ -493,8 +493,8 @@
        "items": [
         {
          "name": "OpenAI",
-         "value": 6,
-         "label": "6건"
+         "value": 5,
+         "label": "5건"
         },
         {
          "name": "McKinsey",
@@ -601,7 +601,7 @@
      "bl": "최근 30일 공식 발표 · 재무·회계·구매·공급망·인사 이야기",
      "title": "ERP·백오피스, SAP 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: SAP 12/1 — How AI Is Reshaping the SAP S/4HANA Journey · McKinsey 12/1 — Agentic supply chain: A new operating model for a volatile world · 과학기술정보통신부 11/20 — 과기정통부, 인공지능 반도체 업계 현안 점검...국제 협력·공급망 대응 모색",
+     "body": "최근: SAP 12/9 — Promocean Puts AI to Work on Procurement with SAP Business AI · SAP 12/1 — How AI Is Reshaping the SAP S/4HANA Journey · McKinsey 12/1 — Agentic supply chain: A new operating model for a volatile world",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -609,8 +609,8 @@
        "items": [
         {
          "name": "SAP",
-         "value": 3,
-         "label": "3건"
+         "value": 4,
+         "label": "4건"
         },
         {
          "name": "McKinsey",
@@ -624,11 +624,6 @@
         },
         {
          "name": "NVIDIA",
-         "value": 1,
-         "label": "1건"
-        },
-        {
-         "name": "OpenAI",
          "value": 1,
          "label": "1건"
         }
@@ -1103,23 +1098,54 @@
    }
   },
   {
-   "key": "hftop:unsloth/Qwen4-35B-A3B-GGUF:2026-12-08",
-   "subject": "hf:unsloth/Qwen4-35B-A3B-GGUF",
+   "key": "hftr:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF:2026-12-09",
+   "subject": "hf:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "kind": "새로 진입",
    "tier": "small",
-   "score": 18,
+   "score": 12,
    "topic": "ai",
-   "headline": "다운로드 상위 20에 새로: unsloth/​Qwen4‑35B‑A3B‑GGUF",
+   "headline": "트렌딩 상위 5에 새로: ISTA‑DASLab/​Qwen4‑35B‑A3B‑GSQ‑RCO‑GGUF",
    "card": {
-    "id": "ch-hftop",
+    "id": "ch-hftr",
     "k": "오픈 모델",
-    "big": "1개",
-    "bl": "다운로드 상위 20에 새로 든 모델",
-    "title": "다운로드 상위 20에 새로: unsloth/​Qwen4‑35B‑A3B‑GGUF",
-    "easy": "많이 내려받는 오픈 AI 모델 상위 20위 안에 새 얼굴이 들어왔어요.",
-    "body": "unsloth/​Qwen4‑35B‑A3B‑GGUF(1,443만).",
-    "src": "Hugging Face 다운로드 상위 · 2026-12-08",
-    "viz": []
+    "big": "5위",
+    "bl": "Hugging Face 트렌딩",
+    "title": "트렌딩 상위 5에 새로: ISTA‑DASLab/​Qwen4‑35B‑A3B‑GSQ‑RCO‑GGUF",
+    "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
+    "body": "image‑text‑to‑text · 2026-12-05 공개.",
+    "src": "Hugging Face 트렌딩 · 2026-12-09",
+    "viz": [
+     {
+      "kind": "rank",
+      "items": [
+       {
+        "name": "Qwen4-35B-A3B",
+        "value": 6073,
+        "label": "19만"
+       },
+       {
+        "name": "Qwen4-35B-A3B-GGUF",
+        "value": 2378,
+        "label": "1,966만"
+       },
+       {
+        "name": "Ergo",
+        "value": 1057,
+        "label": "3.5만"
+       },
+       {
+        "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "value": 891.8,
+        "label": "528만"
+       },
+       {
+        "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "value": 856,
+        "label": "160만"
+       }
+      ]
+     }
+    ]
    }
   }
  ],
@@ -1202,22 +1228,22 @@
   {
    "group": "domain",
    "id": "dom-agents",
-   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 64건 · 발표가 많은 곳: McKinsey 10건, Databricks 9건, Salesforce 8건"
+   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 64건 · 발표가 많은 곳: McKinsey 11건, Salesforce 9건, Databricks 9건"
   },
   {
    "group": "domain",
    "id": "dom-cloud",
-   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 29건 · 발표가 많은 곳: NVIDIA 6건, McKinsey 5건, 과학기술정보통신부 4건"
+   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 25건 · 발표가 많은 곳: McKinsey 5건, 과학기술정보통신부 4건, NVIDIA 3건"
   },
   {
    "group": "domain",
    "id": "dom-security",
-   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 23건 · 발표가 많은 곳: NVIDIA 4건, 영국 정부 3건, McKinsey 2건"
+   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 24건 · 발표가 많은 곳: 과학기술정보통신부 3건, 영국 정부 3건, SK텔레콤 2건"
   },
   {
    "group": "domain",
    "id": "dom-work",
-   "text": "IT 영역 업무 도구(전 직원이 쓰는 AI 도구·협업): 최근 30일 회사·정부 공식 AX 발표 20건 · 발표가 많은 곳: OpenAI 6건, McKinsey 3건, Databricks 3건"
+   "text": "IT 영역 업무 도구(전 직원이 쓰는 AI 도구·협업): 최근 30일 회사·정부 공식 AX 발표 18건 · 발표가 많은 곳: OpenAI 5건, McKinsey 3건, Databricks 3건"
   },
   {
    "group": "domain",
@@ -1232,7 +1258,7 @@
   {
    "group": "domain",
    "id": "dom-erp",
-   "text": "IT 영역 ERP·백오피스(재무·회계·구매·공급망·인사): 최근 30일 회사·정부 공식 AX 발표 7건 · 발표가 많은 곳: SAP 3건, McKinsey 1건, 과학기술정보통신부 1건"
+   "text": "IT 영역 ERP·백오피스(재무·회계·구매·공급망·인사): 최근 30일 회사·정부 공식 AX 발표 7건 · 발표가 많은 곳: SAP 4건, McKinsey 1건, 과학기술정보통신부 1건"
   }
  ],
  "news": [
@@ -1317,17 +1343,32 @@
    "method": "정책·규제"
   },
   {
-   "id": "b0a964a4a4",
-   "src": "msit",
-   "source": "과학기술정보통신부",
-   "kind": "government",
-   "date": "2026-11-25",
-   "title": "초격차 독자 에너지 기술 확보를 위한 국가연구소 개소(성균관대)",
-   "summary": "- 세계적 수준의 대학 연구소 육성을 위한 국가연구소(NRL 2.0) 사업 ’26년 선정 대학 - - 인공지능・인공지능 전환 시대 국가에너지주권을 실현하는 세계적 지능화 에너지 연구 거점 구축 목표 -",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188004",
-   "score": 4,
+   "id": "51f914f7d0",
+   "src": "samsung",
+   "source": "삼성전자",
+   "kind": "company",
+   "date": "2026-12-09",
+   "title": "삼성전자, AI 네트워크 활용해 피지컬 AI 실증",
+   "summary": "삼성전자가 국내 이동통신사들과 협력해 산업 현장에서 피지컬 AI 서비스를 실증했다. 삼성전자는 SK텔레콤, KT와 협력해 AI RAN(Radio Access Network, 기지국) 솔루션을 적용한 5G SA(Standalone, 단독모드) 기반 네트워크를 산업 현장에 구축하고, 피지컬 AI를 성공적으로 실증했다고 9일 밝혔다. * AI RAN : 무선접속망에 AI를 접목해 네트워크 성능과 에너지 효율을 높이는 차세대 네트워크 기술 * 5G SA : 기존 […]",
+   "link": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ai-%eb%84%a4%ed%8a%b8%ec%9b%8c%ed%81%ac-%ed%99%9c%ec%9a%a9%ed%95%b4-%ed%94%bc%ec%a7%80%ec%bb%ac-ai-%ec%8b%a4%ec%a6%9d",
+   "score": 3,
    "domains": [],
-   "method": "연구·보고서"
+   "method": "파트너십"
+  },
+  {
+   "id": "a56b27128a",
+   "src": "samsung",
+   "source": "삼성전자",
+   "kind": "company",
+   "date": "2026-12-09",
+   "title": "삼성전자, AI데이터센터 냉각 선도기업 美 모덱서스 인수… AI 시대 미래 신성장 동력 확보",
+   "summary": "삼성전자는 AI데이터센터 냉각 선도기업이자 상업용 냉난방 공조(HVAC) 전문기업인 미국 ‘모덱서스 솔루션스'(Modexus Solutions, 이하 모덱서스)를 인수하기로 했다. 삼성전자는 9일 임시 이사회를 열어 뉴욕증권거래소 상장사인 모덱서스의 지분 100%를 145억 달러에 인수하는 계약을 승인했다. 삼성전자 DX 부문은 기존 사업 영역을 고도화하고 로봇, 메드텍과 함께 공조를 신성장 사업분야로 정해 지속 성장 가능한 사업구조 구축에 나서고 있다. AI 시대를 맞아 […]",
+   "link": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ai%eb%8d%b0%ec%9d%b4%ed%84%b0%ec%84%bc%ed%84%b0-%eb%83%89%ea%b0%81-%ec%84%a0%eb%8f%84%ea%b8%b0%ec%97%85-%e7%be%8e-%eb%aa%a8%eb%8d%b1%ec%84%9c%ec%8a%a4-%ec%9d%b8",
+   "score": 3,
+   "domains": [
+    "클라우드·인프라"
+   ],
+   "method": "인수"
   },
   {
    "id": "0e721902f6",
@@ -1343,6 +1384,19 @@
     "AI 에이전트"
    ],
    "method": "기존 시스템에 내장"
+  },
+  {
+   "id": "9d8294588b",
+   "src": "openai",
+   "source": "OpenAI",
+   "kind": "company",
+   "date": "2026-12-08",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+   "link": "https://openai.com/index/millennium-expands-openai-access",
+   "score": 3,
+   "domains": [],
+   "method": "투자"
   },
   {
    "id": "1422c37a01",
@@ -1619,6 +1673,60 @@
     "AI 에이전트"
    ],
    "method": "연구·보고서"
+  },
+  {
+   "id": "40cda2d3ab",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-09",
+   "title": "한국, 경제협력개발기구와 함께 국제 인공지능 컴퓨트 정책 협력 이끈다",
+   "summary": "- 한국‧영국의 지원으로 경제협력개발기구 인공지능 컴퓨트 협력사업의 첫 정책 대화 개최 - 한국의 인공지능 정책 방향과 경험을 공유하고 회원국을 위한 인공지능 컴퓨트 정책 도구 개발에 주도적으로 참여 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188070",
+   "score": 1,
+   "domains": [],
+   "method": "정책·규제"
+  },
+  {
+   "id": "ead3d648f7",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-09",
+   "title": "‘정보보호산업이 만드는 모두가 안전한 인공지능 대전환 시대’ ‘2026 정보보호 산업인의 밤’ 기념행사 개최",
+   "summary": "- “정보보호산업이 만드는 모두가 안전한 인공지능 대전환 시대” 주제로 산학연 관계자 200명 참여 - - 정보보호 산업발전 유공자에 표창·상장 수여 등 민관학 협력 의지 다져 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188066",
+   "score": 1,
+   "domains": [
+    "보안·규제"
+   ],
+   "method": "파트너십"
+  },
+  {
+   "id": "0fa4e4fcf9",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-08",
+   "title": "[관계부처 합동] 한국이 제시하는 글로벌 과학기술의 미래, ｢2026 K-S&T 글로벌 포럼｣ 개최",
+   "summary": "- ’24년 첫발 이후 3회차 개최, 과학기술 국제협력의 대표 소통의 장으로 자리매김 - - 과학기술 국제협력·외교 전략, 다자 연구 협력, 인공지능 기반 과학기술 발전 등 논의 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188064",
+   "score": 1,
+   "domains": [],
+   "method": "파트너십"
+  },
+  {
+   "id": "1405d73732",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-08",
+   "title": "배경훈 부총리, 「6G Vision Fest 2026」에서 한국 통신산업 재도약 미래상 제시 - 인공지능 기지국에서 저궤도 위성까지... 민관 생태계 협력 통해 6세대 이동통신 승부 건다 -",
+   "summary": "-「6G Leaders Summit」개회 기념사를 통해 대한민국의 코드 분할 다중접속 ‧엘티이‧5세대 이동통신 세계 최초 상용화의 경험과 저력을 바탕으로 인공지능 시대 민관 협력을 통한 6세대 이동통신 세계 시장 선도 의지 표명 - - 국가 6세대 이동통신 연구개발 중간 성과와 국내 주요 기업의 6세대 이동통신‧ 인공지능‧저궤도 위성 등 차세대 네트워크 기술 시연 참관 및 산학연 격려 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188063",
+   "score": 1,
+   "domains": [],
+   "method": "파트너십"
   },
   {
    "id": "1a6cae73fd",
