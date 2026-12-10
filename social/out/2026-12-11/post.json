@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-11",
+ "images": [
+  "01.png",
+  "02.png",
+  "03.png",
+  "04.png",
+  "05.png",
+  "06.png",
+  "07.png",
+  "08.png",
+  "09.png",
+  "10.png"
+ ],
+ "image_base": "https://data.pivoxquant.com/social/out/2026-12-11/",
+ "caption": "2026년 11월, AI 도구에 돈을 내는 미국 기업은 57.8%예요. 1년 새 +13.5%p 늘었어요.\n업종별로는 제조가 1년 새 +19.1%p로 가장 많이 늘었어요.\n회사 규모별로는 대기업 66.9%, 중견기업 64.1%, 중소기업 52.5%예요.\n가장 많은 기업이 돈을 내는 AI는 Anthropic(45.5%)이고, OpenAI는 40.6%예요.\n최근 30일 공식 AX 발표에서는 AI 에이전트가 64건으로 가장 많았고, ERP·백오피스와 데이터·분석은 7건씩이에요.\n도입 프로젝트에서 확인할 점 네 가지를 정리했어요.\n\n자세한 풀이: data.pivoxquant.com/briefs/2026-12-11\n출처: Ramp AI Index (Ramp Economics Lab) · FRED, 세인트루이스 연방준비은행 — 미국 기업 결제 데이터\n\n#AX #AI전환 #기업AI #IT컨설팅 #디지털전환 #인공지능 #AI트렌드",
+ "caption_source": "claude",
+ "caption_via": "Claude Code",
+ "story": {
+  "format": "monthly",
+  "format_name": "월간 AX 리포트",
+  "source": "claude",
+  "slides": 10
+ },
+ "caption_note": null,
+ "mode": "event",
+ "event": {
+  "key": "ax:month:2026-11",
+  "kind": "AX 월간",
+  "headline": "AI 도구에 돈을 내는 미국 기업, 1년 새 +13.5%p"
+ },
+ "insights": [
+  "ax-all",
+  "ax-vendor",
+  "ax-industry",
+  "ax-industry-up",
+  "ax-size"
+ ],
+ "checked": {
+  "numbers_allowed": 109,
+  "problems": []
+ }
+}

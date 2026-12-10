@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-09",
+ "built_at": "2026-12-10",
  "page": "https://data.pivoxquant.com/",
  "topics": [
   {
@@ -9,60 +9,60 @@
     {
      "id": "ax-all",
      "k": "AX · 기업 도입률",
-     "big": "56.8%",
-     "bl": "AI 도구에 돈을 내는 미국 기업 · 2026년 10월",
-     "title": "AI 도구에 돈을 내는 미국 기업, 1년 새 +13.3%p",
-     "easy": "미국 기업 100곳 중 57곳이 AI 도구를 유료로 쓰고 있어요. 1년 전엔 44곳이었어요.",
-     "body": "지난달보다 +1.0%p, 1년 전보다 +13.3%p. Ramp 고객사의 법인카드·송금 기록이라 무료 도구나 개인 결제는 빠져 있어요.",
-     "src": "Ramp AI Index (FRED) · 미국 기업 7만여 곳의 결제 기록 · 2023년 1월–2026년 10월",
+     "big": "57.8%",
+     "bl": "AI 도구에 돈을 내는 미국 기업 · 2026년 11월",
+     "title": "AI 도구에 돈을 내는 미국 기업, 1년 새 +13.5%p",
+     "easy": "미국 기업 100곳 중 58곳이 AI 도구를 유료로 쓰고 있어요. 1년 전엔 44곳이었어요.",
+     "body": "지난달보다 +1.0%p, 1년 전보다 +13.5%p. Ramp 고객사의 법인카드·송금 기록이라 무료 도구나 개인 결제는 빠져 있어요.",
+     "src": "Ramp AI Index (FRED) · 미국 기업 7만여 곳의 결제 기록 · 2023년 7월–2026년 11월",
      "viz": [
       {
        "kind": "series",
        "values": [
-        0.281,
-        0.2935,
-        0.3031,
-        0.3056,
-        0.311,
-        0.3071,
-        0.3106,
-        0.313,
-        0.3177,
-        0.3199,
-        0.3284,
-        0.3345,
-        0.341,
-        0.3444,
-        0.3549,
-        0.3658,
-        0.3741,
-        0.3892,
-        0.4021,
-        0.4112,
-        0.4247,
-        0.4343,
-        0.4372,
-        0.4354,
-        0.4435,
-        0.4442,
-        0.4544,
-        0.4767,
-        0.5008,
-        0.5193,
-        0.5318,
-        0.5392,
-        0.5477,
-        0.5517,
-        0.5583,
-        0.568
+        0.293,
+        0.3025,
+        0.305,
+        0.3102,
+        0.3063,
+        0.31,
+        0.3124,
+        0.3171,
+        0.3192,
+        0.3278,
+        0.3339,
+        0.3405,
+        0.3438,
+        0.3544,
+        0.3653,
+        0.3735,
+        0.3886,
+        0.4017,
+        0.4108,
+        0.4241,
+        0.4338,
+        0.4366,
+        0.4349,
+        0.443,
+        0.4436,
+        0.4538,
+        0.4762,
+        0.5003,
+        0.5187,
+        0.5312,
+        0.5386,
+        0.5471,
+        0.5512,
+        0.5576,
+        0.5674,
+        0.5776
        ]
       },
       {
        "kind": "versus",
-       "from": 0.4354,
-       "to": 0.568,
-       "fromText": "43.5%",
-       "toText": "56.8%",
+       "from": 0.44299999999999995,
+       "to": 0.5776,
+       "fromText": "44.3%",
+       "toText": "57.8%",
        "fromLabel": "1년 전",
        "toLabel": "지금"
       }
@@ -71,39 +71,39 @@
     {
      "id": "ax-vendor",
      "k": "AX · 기업이 고르는 AI",
-     "big": "44.8%",
+     "big": "45.5%",
      "bl": "Anthropic에 돈을 내는 미국 기업",
      "title": "기업이 가장 많이 돈을 내는 AI는 Anthropic",
-     "easy": "미국 기업 100곳 중 45곳이 Anthropic, 41곳이 OpenAI에 돈을 내요(둘 다 쓰는 회사도 있어요). 1년 전엔 Anthropic 17곳이었어요.",
-     "body": "Anthropic 44.8%(1년 전 16.6%) · OpenAI 40.6%(1년 전 40.6%) · xAI 6.3%(1년 전 2.0%). 개발자들이 내려받는 AI 회사 SDK(자바스크립트)에서도 1위는 Anthropic예요.",
-     "src": "Ramp AI Index (FRED) · 미국 기업 7만여 곳의 결제 기록 · 2023년 1월–2026년 10월",
+     "easy": "미국 기업 100곳 중 46곳이 Anthropic, 41곳이 OpenAI에 돈을 내요(둘 다 쓰는 회사도 있어요). 1년 전엔 Anthropic 17곳이었어요.",
+     "body": "Anthropic 45.5%(1년 전 17.1%) · OpenAI 40.6%(1년 전 41.0%) · xAI 8.2%(1년 전 2.0%). 개발자들이 내려받는 AI 회사 SDK(자바스크립트)에서도 1위는 Anthropic예요.",
+     "src": "Ramp AI Index (FRED) · 미국 기업 7만여 곳의 결제 기록 · 2023년 7월–2026년 11월",
      "viz": [
       {
        "kind": "rank",
        "items": [
         {
          "name": "Anthropic",
-         "value": 44.78,
-         "label": "44.8%"
+         "value": 45.55,
+         "label": "45.5%"
         },
         {
          "name": "OpenAI",
-         "value": 40.56,
+         "value": 40.64,
          "label": "40.6%"
         },
         {
          "name": "xAI",
-         "value": 6.27,
-         "label": "6.3%"
+         "value": 8.23,
+         "label": "8.2%"
         }
        ]
       },
       {
        "kind": "versus",
-       "from": 0.16570000000000001,
-       "to": 0.44780000000000003,
-       "fromText": "16.6%",
-       "toText": "44.8%",
+       "from": 0.1711,
+       "to": 0.45549999999999996,
+       "fromText": "17.1%",
+       "toText": "45.5%",
        "fromLabel": "1년 전 Anthropic",
        "toLabel": "지금 Anthropic"
       }
@@ -112,92 +112,92 @@
     {
      "id": "ax-industry",
      "k": "AX · 업종별",
-     "big": "80.1%",
+     "big": "80.9%",
      "bl": "IT·기술 기업의 AI 도입률",
      "title": "업종별 AI 도입 1위는 IT·기술",
-     "easy": "IT·기술 기업은 100곳 중 80곳이 AI에 돈을 내요. 가장 낮은 곳(숙박·외식)은 100곳 중 35곳이에요.",
-     "body": "IT·기술 80.1% · 금융·보험 74.3% · 제조 62.8% · 소매 49.9% · 건설 45.0% · 의료·복지 43.7% · 숙박·외식 35.0%.",
-     "src": "Ramp AI Index (FRED) · 미국 기업 7만여 곳의 결제 기록 · 2023년 1월–2026년 10월",
+     "easy": "IT·기술 기업은 100곳 중 81곳이 AI에 돈을 내요. 가장 낮은 곳(숙박·외식)은 100곳 중 36곳이에요.",
+     "body": "IT·기술 80.9% · 금융·보험 75.0% · 제조 64.0% · 소매 52.0% · 건설 46.4% · 의료·복지 44.1% · 숙박·외식 36.2%.",
+     "src": "Ramp AI Index (FRED) · 미국 기업 7만여 곳의 결제 기록 · 2023년 7월–2026년 11월",
      "viz": [
       {
        "kind": "rank",
        "items": [
         {
          "name": "IT·기술",
-         "value": 80.11,
-         "label": "80.1%"
+         "value": 80.9,
+         "label": "80.9%"
         },
         {
          "name": "금융·보험",
-         "value": 74.26,
-         "label": "74.3%"
+         "value": 75.04,
+         "label": "75.0%"
         },
         {
          "name": "제조",
-         "value": 62.82,
-         "label": "62.8%"
+         "value": 64.04,
+         "label": "64.0%"
         },
         {
          "name": "소매",
-         "value": 49.86,
-         "label": "49.9%"
+         "value": 51.97,
+         "label": "52.0%"
         },
         {
          "name": "건설",
-         "value": 45.01,
-         "label": "45.0%"
+         "value": 46.38,
+         "label": "46.4%"
         },
         {
          "name": "의료·복지",
-         "value": 43.7,
-         "label": "43.7%"
+         "value": 44.15,
+         "label": "44.1%"
         },
         {
          "name": "숙박·외식",
-         "value": 34.96,
-         "label": "35.0%"
+         "value": 36.18,
+         "label": "36.2%"
         }
        ]
       },
       {
        "kind": "series",
        "values": [
-        0.5332,
-        0.5436,
-        0.5544,
-        0.5624,
-        0.5757,
-        0.5776,
-        0.5808,
-        0.5837,
-        0.5962,
-        0.5993,
-        0.6094,
-        0.617,
-        0.6267,
-        0.6261,
-        0.6356,
-        0.6463,
-        0.6639,
-        0.6658,
-        0.6761,
-        0.6877,
-        0.701,
-        0.705,
-        0.713,
-        0.7131,
-        0.7165,
-        0.7136,
-        0.7299,
-        0.7512,
-        0.7661,
-        0.7811,
-        0.7807,
-        0.7864,
-        0.7956,
-        0.8,
+        0.5435,
+        0.553,
+        0.5611,
+        0.5742,
+        0.5765,
+        0.5799,
+        0.5826,
+        0.595,
+        0.5981,
+        0.608,
+        0.6164,
+        0.6256,
+        0.625,
+        0.6348,
+        0.6458,
+        0.6632,
+        0.6645,
+        0.6756,
+        0.6869,
+        0.7006,
+        0.7045,
+        0.7123,
+        0.7127,
+        0.7158,
+        0.7128,
+        0.7293,
+        0.7505,
+        0.7659,
+        0.7809,
+        0.7803,
+        0.7861,
+        0.7948,
         0.7995,
-        0.8011
+        0.7992,
+        0.8007,
+        0.809
        ]
       }
      ]
@@ -205,19 +205,19 @@
     {
      "id": "ax-industry-up",
      "k": "AX · 가장 빨리 바뀌는 업종",
-     "big": "+19.6%p",
+     "big": "+19.1%p",
      "bl": "제조 기업의 AI 도입률, 1년 새",
      "title": "1년 새 AI 도입이 가장 많이 늘어난 업종은 제조",
-     "easy": "제조 기업 중 AI에 돈을 내는 곳이 1년 전 100곳 중 43곳에서 지금 63곳으로 늘었어요.",
-     "body": "1년 새 늘어난 폭: 제조 +19.6%p · 건설 +15.8%p · 금융·보험 +15.8%p · 소매 +15.1%p · 의료·복지 +14.1%p · 숙박·외식 +11.5%p · IT·기술 +8.8%p.",
-     "src": "Ramp AI Index (FRED) · 미국 기업 7만여 곳의 결제 기록 · 2023년 1월–2026년 10월",
+     "easy": "제조 기업 중 AI에 돈을 내는 곳이 1년 전 100곳 중 45곳에서 지금 64곳으로 늘었어요.",
+     "body": "1년 새 늘어난 폭: 제조 +19.1%p · 금융·보험 +16.6%p · 건설 +16.3%p · 소매 +16.1%p · 의료·복지 +13.3%p · 숙박·외식 +12.0%p · IT·기술 +9.3%p.",
+     "src": "Ramp AI Index (FRED) · 미국 기업 7만여 곳의 결제 기록 · 2023년 7월–2026년 11월",
      "viz": [
       {
        "kind": "versus",
-       "from": 0.4321,
-       "to": 0.6282,
-       "fromText": "43.2%",
-       "toText": "62.8%",
+       "from": 0.4493,
+       "to": 0.6404000000000001,
+       "fromText": "44.9%",
+       "toText": "64.0%",
        "fromLabel": "1년 전",
        "toLabel": "지금"
       },
@@ -226,38 +226,38 @@
        "items": [
         {
          "name": "제조",
-         "value": 19.61,
-         "label": "+19.6%p"
-        },
-        {
-         "name": "건설",
-         "value": 15.82,
-         "label": "+15.8%p"
+         "value": 19.11,
+         "label": "+19.1%p"
         },
         {
          "name": "금융·보험",
-         "value": 15.8,
-         "label": "+15.8%p"
+         "value": 16.64,
+         "label": "+16.6%p"
+        },
+        {
+         "name": "건설",
+         "value": 16.25,
+         "label": "+16.3%p"
         },
         {
          "name": "소매",
-         "value": 15.06,
-         "label": "+15.1%p"
+         "value": 16.06,
+         "label": "+16.1%p"
         },
         {
          "name": "의료·복지",
-         "value": 14.05,
-         "label": "+14.1%p"
+         "value": 13.29,
+         "label": "+13.3%p"
         },
         {
          "name": "숙박·외식",
-         "value": 11.5,
-         "label": "+11.5%p"
+         "value": 12.03,
+         "label": "+12.0%p"
         },
         {
          "name": "IT·기술",
-         "value": 8.8,
-         "label": "+8.8%p"
+         "value": 9.32,
+         "label": "+9.3%p"
         }
        ]
       }
@@ -266,39 +266,39 @@
     {
      "id": "ax-size",
      "k": "AX · 회사 규모별",
-     "big": "66.7%",
+     "big": "66.9%",
      "bl": "대기업의 AI 도입률",
      "title": "회사가 클수록 AI를 더 많이 써요",
-     "easy": "회사가 클수록 AI를 더 많이 써요. 1년 새 가장 많이 늘어난 쪽은 중견기업, +15.8%p.",
-     "body": "대기업 66.7%(1년 전 51.8%) · 중견기업 63.2%(1년 전 47.4%) · 중소기업 51.2%(1년 전 38.3%). Ramp 고객사의 법인카드·송금 기록이라 무료 도구나 개인 결제는 빠져 있어요.",
-     "src": "Ramp AI Index (FRED) · 미국 기업 7만여 곳의 결제 기록 · 2023년 1월–2026년 10월",
+     "easy": "회사가 클수록 AI를 더 많이 써요. 1년 새 가장 많이 늘어난 쪽은 중견기업, +16.1%p.",
+     "body": "대기업 66.9%(1년 전 52.7%) · 중견기업 64.1%(1년 전 48.1%) · 중소기업 52.5%(1년 전 39.0%). Ramp 고객사의 법인카드·송금 기록이라 무료 도구나 개인 결제는 빠져 있어요.",
+     "src": "Ramp AI Index (FRED) · 미국 기업 7만여 곳의 결제 기록 · 2023년 7월–2026년 11월",
      "viz": [
       {
        "kind": "rank",
        "items": [
         {
          "name": "대기업",
-         "value": 66.71,
-         "label": "66.7%"
+         "value": 66.91,
+         "label": "66.9%"
         },
         {
          "name": "중견기업",
-         "value": 63.21,
-         "label": "63.2%"
+         "value": 64.12,
+         "label": "64.1%"
         },
         {
          "name": "중소기업",
-         "value": 51.23,
-         "label": "51.2%"
+         "value": 52.46,
+         "label": "52.5%"
         }
        ]
       },
       {
        "kind": "versus",
-       "from": 0.47369999999999995,
-       "to": 0.6321,
-       "fromText": "47.4%",
-       "toText": "63.2%",
+       "from": 0.4807,
+       "to": 0.6412,
+       "fromText": "48.1%",
+       "toText": "64.1%",
        "fromLabel": "1년 전 중견기업",
        "toLabel": "지금 중견기업"
       }
@@ -313,11 +313,11 @@
     {
      "id": "dom-all",
      "k": "IT 영역 · 한눈에",
-     "big": "119건",
+     "big": "116건",
      "bl": "최근 30일 회사·정부 공식 AX 발표 · 한 발표가 여러 영역에 들 수 있어요",
      "title": "발표가 가장 많은 IT 영역은 AI 에이전트",
      "easy": "",
-     "body": "AI 에이전트 64건 · 클라우드·인프라 25건 · 보안·규제 24건 · 업무 도구 18건 · CRM·고객 11건 · 데이터·분석 8건 · ERP·백오피스 7건",
+     "body": "AI 에이전트 64건 · 클라우드·인프라 27건 · 보안·규제 24건 · 업무 도구 16건 · CRM·고객 11건 · ERP·백오피스 7건 · 데이터·분석 7건",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -330,8 +330,8 @@
         },
         {
          "name": "클라우드·인프라",
-         "value": 25,
-         "label": "25건"
+         "value": 27,
+         "label": "27건"
         },
         {
          "name": "보안·규제",
@@ -340,8 +340,8 @@
         },
         {
          "name": "업무 도구",
-         "value": 18,
-         "label": "18건"
+         "value": 16,
+         "label": "16건"
         },
         {
          "name": "CRM·고객",
@@ -359,7 +359,7 @@
      "bl": "최근 30일 공식 발표 · 스스로 일하는 AI·업무 자동화 이야기",
      "title": "AI 에이전트, McKinsey 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: SK텔레콤 12/9 — SKT, ‘6G 비전 페스트 2026’ 참가, 피지컬 AI의 두뇌가 될 네트워크 선보인다 · SK텔레콤 12/8 — SKT, 국산 NPU ‘리벨서버’ 도입 · 과학기술정보통신부 12/8 — K-문샷 인공지능 신약 임무, 핵심기술·연구역량 결집 본격화",
+     "body": "최근: McKinsey 12/10 — The future of marketing: Unlocking enterprise growth with AI · Capgemini 12/10 — Operational excellence in the era of AI · Google Cloud 12/9 — Bringing the Gemini agent to businesses everywhere",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -397,11 +397,11 @@
     {
      "id": "dom-cloud",
      "k": "IT 영역 · 클라우드·인프라",
-     "big": "25건",
+     "big": "27건",
      "bl": "최근 30일 공식 발표 · 클라우드·데이터센터·칩·주권 AI 이야기",
      "title": "클라우드·인프라, McKinsey 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: 삼성전자 12/9 — 삼성전자, AI데이터센터 냉각 선도기업 美 모덱서스 인수… AI 시대 미래 신성장 동력 확보 · Salesforce 12/3 — Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business · Databricks 12/3 — A data-driven approach to AI governance",
+     "body": "최근: SK텔레콤 12/10 — “AI 인프라가 국가 경쟁력 좌우” – 폴 타이어 슈나이더 일렉트릭 AI 에코시스템 부사장 인터뷰 · Capgemini 12/10 — Operational excellence in the era of AI · McKinsey 12/9 — The next phase of AI infrastructure",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -409,13 +409,18 @@
        "items": [
         {
          "name": "McKinsey",
-         "value": 5,
-         "label": "5건"
+         "value": 6,
+         "label": "6건"
         },
         {
          "name": "과학기술정보통신부",
          "value": 4,
          "label": "4건"
+        },
+        {
+         "name": "Salesforce",
+         "value": 3,
+         "label": "3건"
         },
         {
          "name": "NVIDIA",
@@ -426,11 +431,6 @@
          "name": "영국 정부",
          "value": 3,
          "label": "3건"
-        },
-        {
-         "name": "Salesforce",
-         "value": 2,
-         "label": "2건"
         }
        ]
       }
@@ -443,7 +443,7 @@
      "bl": "최근 30일 공식 발표 · AI 보안·안전·법·규제 이야기",
      "title": "보안·규제, 과학기술정보통신부 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: SK텔레콤 12/9 — SKT, ‘6G 비전 페스트 2026’ 참가, 피지컬 AI의 두뇌가 될 네트워크 선보인다 · 과학기술정보통신부 12/9 — ‘정보보호산업이 만드는 모두가 안전한 인공지능 대전환 시대’ ‘2026 정보보호 산업인의 밤’ 기념행사 개최 · SK텔레콤 12/8 — [칼럼] “기술의 대중화에서 편익의 대중화로”… 모두의 AI가 이끌 가치의 전환",
+     "body": "최근: SK텔레콤 12/9 — SKT, ‘6G 비전 페스트 2026’ 참가, 피지컬 AI의 두뇌가 될 네트워크 선보인다 · Salesforce 12/9 — Google Cloud and Salesforce Launch Geminiforce so Sellers Can Prep, Pitch, and Follow Up Without Switching Apps · 과학기술정보통신부 12/9 — ‘정보보호산업이 만드는 모두가 안전한 인공지능 대전환 시대’ ‘2026 정보보호 산업인의 밤’ 기념행사 개최",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -465,12 +465,12 @@
          "label": "2건"
         },
         {
-         "name": "Microsoft",
+         "name": "Salesforce",
          "value": 2,
          "label": "2건"
         },
         {
-         "name": "McKinsey",
+         "name": "Microsoft",
          "value": 2,
          "label": "2건"
         }
@@ -481,7 +481,7 @@
     {
      "id": "dom-work",
      "k": "IT 영역 · 업무 도구",
-     "big": "18건",
+     "big": "16건",
      "bl": "최근 30일 공식 발표 · 전 직원이 쓰는 AI 도구·협업 이야기",
      "title": "업무 도구, OpenAI 발표가 가장 많아요",
      "easy": "",
@@ -507,14 +507,14 @@
          "label": "3건"
         },
         {
-         "name": "Google Cloud",
+         "name": "Salesforce",
          "value": 2,
          "label": "2건"
         },
         {
-         "name": "Salesforce",
-         "value": 2,
-         "label": "2건"
+         "name": "과학기술정보통신부",
+         "value": 1,
+         "label": "1건"
         }
        ]
       }
@@ -525,63 +525,31 @@
      "k": "IT 영역 · CRM·고객",
      "big": "11건",
      "bl": "최근 30일 공식 발표 · 영업·마케팅·고객 상담 이야기",
-     "title": "CRM·고객, Salesforce 발표가 가장 많아요",
+     "title": "CRM·고객, Capgemini 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: Capgemini 12/4 — Agentic AI in retail: How retailers can find opportunity in uncertainty · Salesforce 12/4 — Don’t Vibe Code Your CRM — Vibe Code With It · Capgemini 12/4 — The preference advantage: First-party data, personalization and loyalty in the agentic era",
+     "body": "최근: McKinsey 12/10 — The future of marketing: Unlocking enterprise growth with AI · Capgemini 12/4 — Agentic AI in retail: How retailers can find opportunity in uncertainty · Salesforce 12/4 — Don’t Vibe Code Your CRM — Vibe Code With It",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
        "kind": "rank",
        "items": [
-        {
-         "name": "Salesforce",
-         "value": 4,
-         "label": "4건"
-        },
         {
          "name": "Capgemini",
          "value": 3,
          "label": "3건"
         },
         {
-         "name": "OpenAI",
+         "name": "Salesforce",
+         "value": 3,
+         "label": "3건"
+        },
+        {
+         "name": "McKinsey",
          "value": 2,
          "label": "2건"
         },
         {
-         "name": "McKinsey",
-         "value": 1,
-         "label": "1건"
-        },
-        {
-         "name": "Snowflake",
-         "value": 1,
-         "label": "1건"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "dom-data",
-     "k": "IT 영역 · 데이터·분석",
-     "big": "8건",
-     "bl": "최근 30일 공식 발표 · 데이터 플랫폼·분석·거버넌스 이야기",
-     "title": "데이터·분석, Databricks 발표가 가장 많아요",
-     "easy": "",
-     "body": "최근: Databricks 12/1 — Aurasell runs millisecond AI sales agents with Lakehouse//RT · Salesforce 11/30 — Informatica from Salesforce Expands Collaboration with AWS to Accelerate Enterprise AI Workflows · Databricks 11/24 — Data Modeling Best Practices for an Agentic CDP, Part 1: The Data Foundation",
-     "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
-     "viz": [
-      {
-       "kind": "rank",
-       "items": [
-        {
-         "name": "Databricks",
-         "value": 5,
-         "label": "5건"
-        },
-        {
-         "name": "Salesforce",
+         "name": "OpenAI",
          "value": 2,
          "label": "2건"
         },
@@ -601,7 +569,7 @@
      "bl": "최근 30일 공식 발표 · 재무·회계·구매·공급망·인사 이야기",
      "title": "ERP·백오피스, SAP 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: SAP 12/9 — Promocean Puts AI to Work on Procurement with SAP Business AI · SAP 12/1 — How AI Is Reshaping the SAP S/4HANA Journey · McKinsey 12/1 — Agentic supply chain: A new operating model for a volatile world",
+     "body": "최근: Capgemini 12/10 — Operational excellence in the era of AI · SAP 12/9 — Promocean Puts AI to Work on Procurement with SAP Business AI · SAP 12/1 — How AI Is Reshaping the SAP S/4HANA Journey",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -609,8 +577,13 @@
        "items": [
         {
          "name": "SAP",
-         "value": 4,
-         "label": "4건"
+         "value": 3,
+         "label": "3건"
+        },
+        {
+         "name": "Capgemini",
+         "value": 1,
+         "label": "1건"
         },
         {
          "name": "McKinsey",
@@ -630,11 +603,114 @@
        ]
       }
      ]
+    },
+    {
+     "id": "dom-data",
+     "k": "IT 영역 · 데이터·분석",
+     "big": "7건",
+     "bl": "최근 30일 공식 발표 · 데이터 플랫폼·분석·거버넌스 이야기",
+     "title": "데이터·분석, Databricks 발표가 가장 많아요",
+     "easy": "",
+     "body": "최근: Databricks 12/1 — Aurasell runs millisecond AI sales agents with Lakehouse//RT · Salesforce 11/30 — Informatica from Salesforce Expands Collaboration with AWS to Accelerate Enterprise AI Workflows · Databricks 11/24 — Data Modeling Best Practices for an Agentic CDP, Part 1: The Data Foundation",
+     "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
+     "viz": [
+      {
+       "kind": "rank",
+       "items": [
+        {
+         "name": "Databricks",
+         "value": 4,
+         "label": "4건"
+        },
+        {
+         "name": "Salesforce",
+         "value": 2,
+         "label": "2건"
+        },
+        {
+         "name": "Snowflake",
+         "value": 1,
+         "label": "1건"
+        }
+       ]
+      }
+     ]
     }
    ]
   }
  ],
  "events": [
+  {
+   "key": "ax:month:2026-11",
+   "subject": "ax:month:2026-11",
+   "kind": "AX 월간",
+   "tier": "big",
+   "score": 110,
+   "topic": "ax",
+   "headline": "AI 도구에 돈을 내는 미국 기업, 1년 새 +13.5%p",
+   "card": {
+    "id": "ax-all",
+    "k": "빅 케이스 · AX 월간 · 2026년 11월",
+    "big": "57.8%",
+    "bl": "AI 도구에 돈을 내는 미국 기업 · 2026년 11월",
+    "title": "AI 도구에 돈을 내는 미국 기업, 1년 새 +13.5%p",
+    "easy": "미국 기업 100곳 중 58곳이 AI 도구를 유료로 쓰고 있어요. 1년 전엔 44곳이었어요.",
+    "body": "지난달보다 +1.0%p, 1년 전보다 +13.5%p. Ramp 고객사의 법인카드·송금 기록이라 무료 도구나 개인 결제는 빠져 있어요.",
+    "src": "Ramp AI Index (FRED) · 미국 기업 7만여 곳의 결제 기록 · 2023년 7월–2026년 11월",
+    "viz": [
+     {
+      "kind": "series",
+      "values": [
+       0.293,
+       0.3025,
+       0.305,
+       0.3102,
+       0.3063,
+       0.31,
+       0.3124,
+       0.3171,
+       0.3192,
+       0.3278,
+       0.3339,
+       0.3405,
+       0.3438,
+       0.3544,
+       0.3653,
+       0.3735,
+       0.3886,
+       0.4017,
+       0.4108,
+       0.4241,
+       0.4338,
+       0.4366,
+       0.4349,
+       0.443,
+       0.4436,
+       0.4538,
+       0.4762,
+       0.5003,
+       0.5187,
+       0.5312,
+       0.5386,
+       0.5471,
+       0.5512,
+       0.5576,
+       0.5674,
+       0.5776
+      ]
+     },
+     {
+      "kind": "versus",
+      "from": 0.44299999999999995,
+      "to": 0.5776,
+      "fromText": "44.3%",
+      "toText": "57.8%",
+      "fromLabel": "1년 전",
+      "toLabel": "지금"
+     }
+    ]
+   }
+  },
   {
    "key": "surge:PyPI:fastmcp:2026-11-30",
    "subject": "pkg:fastmcp",
@@ -1098,50 +1174,50 @@
    }
   },
   {
-   "key": "hftr:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF:2026-12-09",
-   "subject": "hf:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "key": "hftr:baidu/Unlimited-SVG:2026-12-10",
+   "subject": "hf:baidu/Unlimited-SVG",
    "kind": "새로 진입",
    "tier": "small",
    "score": 12,
    "topic": "ai",
-   "headline": "트렌딩 상위 5에 새로: ISTA‑DASLab/​Qwen4‑35B‑A3B‑GSQ‑RCO‑GGUF",
+   "headline": "트렌딩 상위 5에 새로: baidu/​Unlimited‑SVG",
    "card": {
     "id": "ch-hftr",
     "k": "오픈 모델",
     "big": "5위",
     "bl": "Hugging Face 트렌딩",
-    "title": "트렌딩 상위 5에 새로: ISTA‑DASLab/​Qwen4‑35B‑A3B‑GSQ‑RCO‑GGUF",
+    "title": "트렌딩 상위 5에 새로: baidu/​Unlimited‑SVG",
     "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
-    "body": "image‑text‑to‑text · 2026-12-05 공개.",
-    "src": "Hugging Face 트렌딩 · 2026-12-09",
+    "body": "image‑text‑to‑text · 2026-11-25 공개.",
+    "src": "Hugging Face 트렌딩 · 2026-12-10",
     "viz": [
      {
       "kind": "rank",
       "items": [
        {
         "name": "Qwen4-35B-A3B",
-        "value": 6073,
-        "label": "19만"
+        "value": 6321,
+        "label": "21만"
        },
        {
         "name": "Qwen4-35B-A3B-GGUF",
-        "value": 2378,
-        "label": "1,966만"
-       },
-       {
-        "name": "Ergo",
-        "value": 1057,
-        "label": "3.5만"
+        "value": 2478,
+        "label": "2,205만"
        },
        {
         "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-        "value": 891.8,
-        "label": "528만"
+        "value": 1015.7,
+        "label": "612만"
        },
        {
         "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "value": 856,
-        "label": "160만"
+        "value": 946,
+        "label": "224만"
+       },
+       {
+        "name": "Unlimited-SVG",
+        "value": 753,
+        "label": "3.5만"
        }
       ]
      }
@@ -1153,72 +1229,72 @@
   {
    "group": "ax",
    "id": "ax-RAMPAIALL",
-   "text": "AI 도구에 돈을 내는 미국 기업 비율(전체): 2026년 10월 56.8% · 지난달 55.8% · 1년 전(2025년 10월) 43.5% · 1년 새 +13.3%p · 처음 잰 2023년 1월 7.5%"
+   "text": "AI 도구에 돈을 내는 미국 기업 비율(전체): 2026년 11월 57.8% · 지난달 56.7% · 1년 전(2025년 11월) 44.3% · 1년 새 +13.5%p · 처음 잰 2023년 7월 24.5%"
   },
   {
    "group": "ax",
    "id": "ax-RAMPAIANTHROPIC",
-   "text": "미국 기업 중 Anthropic에 돈을 내는 비율: 2026년 10월 44.8% · 지난달 43.7% · 1년 전(2025년 10월) 16.6% · 1년 새 +28.2%p · 처음 잰 2023년 1월 0.2%"
+   "text": "미국 기업 중 Anthropic에 돈을 내는 비율: 2026년 11월 45.5% · 지난달 44.7% · 1년 전(2025년 11월) 17.1% · 1년 새 +28.4%p · 처음 잰 2023년 7월 0.1%"
   },
   {
    "group": "ax",
    "id": "ax-RAMPAIOPENAI",
-   "text": "미국 기업 중 OpenAI에 돈을 내는 비율: 2026년 10월 40.6% · 지난달 40.6% · 1년 전(2025년 10월) 40.6% · 1년 새 −0.0%p · 처음 잰 2023년 1월 2.1%"
+   "text": "미국 기업 중 OpenAI에 돈을 내는 비율: 2026년 11월 40.6% · 지난달 40.5% · 1년 전(2025년 11월) 41.0% · 1년 새 −0.4%p · 처음 잰 2023년 7월 24.4%"
   },
   {
    "group": "ax",
    "id": "ax-RAMPAIXAI",
-   "text": "미국 기업 중 xAI에 돈을 내는 비율: 2026년 10월 6.3% · 지난달 4.1% · 1년 전(2025년 10월) 2.0% · 1년 새 +4.3%p · 처음 잰 2023년 1월 0.8%"
+   "text": "미국 기업 중 xAI에 돈을 내는 비율: 2026년 11월 8.2% · 지난달 6.3% · 1년 전(2025년 11월) 2.0% · 1년 새 +6.3%p · 처음 잰 2023년 7월 0.0%"
   },
   {
    "group": "ax",
    "id": "ax-RAMPAIENTERPRISE",
-   "text": "대기업 기업 중 AI 도구에 돈을 내는 비율: 2026년 10월 66.7% · 지난달 65.6% · 1년 전(2025년 10월) 51.8% · 1년 새 +14.9%p · 처음 잰 2023년 1월 7.3%"
+   "text": "대기업 기업 중 AI 도구에 돈을 내는 비율: 2026년 11월 66.9% · 지난달 66.7% · 1년 전(2025년 11월) 52.7% · 1년 새 +14.2%p · 처음 잰 2023년 7월 26.9%"
   },
   {
    "group": "ax",
    "id": "ax-RAMPAIMIDMARKET",
-   "text": "중견기업 기업 중 AI 도구에 돈을 내는 비율: 2026년 10월 63.2% · 지난달 62.5% · 1년 전(2025년 10월) 47.4% · 1년 새 +15.8%p · 처음 잰 2023년 1월 13.4%"
+   "text": "중견기업 기업 중 AI 도구에 돈을 내는 비율: 2026년 11월 64.1% · 지난달 63.2% · 1년 전(2025년 11월) 48.1% · 1년 새 +16.1%p · 처음 잰 2023년 7월 24.6%"
   },
   {
    "group": "ax",
    "id": "ax-RAMPAISMB",
-   "text": "중소기업 기업 중 AI 도구에 돈을 내는 비율: 2026년 10월 51.2% · 지난달 50.0% · 1년 전(2025년 10월) 38.3% · 1년 새 +13.0%p · 처음 잰 2023년 1월 7.7%"
+   "text": "중소기업 기업 중 AI 도구에 돈을 내는 비율: 2026년 11월 52.5% · 지난달 51.2% · 1년 전(2025년 11월) 39.0% · 1년 새 +13.4%p · 처음 잰 2023년 7월 23.6%"
   },
   {
    "group": "ax",
    "id": "ax-RAMPAITECH",
-   "text": "IT·기술 기업 중 AI 도구에 돈을 내는 비율: 2026년 10월 80.1% · 지난달 80.0% · 1년 전(2025년 10월) 71.3% · 1년 새 +8.8%p · 처음 잰 2023년 1월 15.4%"
+   "text": "IT·기술 기업 중 AI 도구에 돈을 내는 비율: 2026년 11월 80.9% · 지난달 80.1% · 1년 전(2025년 11월) 71.6% · 1년 새 +9.3%p · 처음 잰 2023년 7월 47.2%"
   },
   {
    "group": "ax",
    "id": "ax-RAMPAIFINANCE",
-   "text": "금융·보험 기업 중 AI 도구에 돈을 내는 비율: 2026년 10월 74.3% · 지난달 73.9% · 1년 전(2025년 10월) 58.5% · 1년 새 +15.8%p · 처음 잰 2023년 1월 8.7%"
+   "text": "금융·보험 기업 중 AI 도구에 돈을 내는 비율: 2026년 11월 75.0% · 지난달 74.3% · 1년 전(2025년 11월) 58.4% · 1년 새 +16.6%p · 처음 잰 2023년 7월 34.8%"
   },
   {
    "group": "ax",
    "id": "ax-RAMPAIMANUFACTURING",
-   "text": "제조 기업 중 AI 도구에 돈을 내는 비율: 2026년 10월 62.8% · 지난달 60.9% · 1년 전(2025년 10월) 43.2% · 1년 새 +19.6%p · 처음 잰 2023년 1월 4.3%"
+   "text": "제조 기업 중 AI 도구에 돈을 내는 비율: 2026년 11월 64.0% · 지난달 62.8% · 1년 전(2025년 11월) 44.9% · 1년 새 +19.1%p · 처음 잰 2023년 7월 17.0%"
   },
   {
    "group": "ax",
    "id": "ax-RAMPAIRETAIL",
-   "text": "소매 기업 중 AI 도구에 돈을 내는 비율: 2026년 10월 49.9% · 지난달 49.9% · 1년 전(2025년 10월) 34.8% · 1년 새 +15.1%p · 처음 잰 2023년 1월 5.3%"
+   "text": "소매 기업 중 AI 도구에 돈을 내는 비율: 2026년 11월 52.0% · 지난달 49.9% · 1년 전(2025년 11월) 35.9% · 1년 새 +16.1%p · 처음 잰 2023년 7월 14.9%"
   },
   {
    "group": "ax",
    "id": "ax-RAMPAICONSTRUCTION",
-   "text": "건설 기업 중 AI 도구에 돈을 내는 비율: 2026년 10월 45.0% · 지난달 43.1% · 1년 전(2025년 10월) 29.2% · 1년 새 +15.8%p · 처음 잰 2023년 1월 1.3%"
+   "text": "건설 기업 중 AI 도구에 돈을 내는 비율: 2026년 11월 46.4% · 지난달 45.0% · 1년 전(2025년 11월) 30.1% · 1년 새 +16.3%p · 처음 잰 2023년 7월 6.6%"
   },
   {
    "group": "ax",
    "id": "ax-RAMPAIHEALTHCARE",
-   "text": "의료·복지 기업 중 AI 도구에 돈을 내는 비율: 2026년 10월 43.7% · 지난달 42.5% · 1년 전(2025년 10월) 29.6% · 1년 새 +14.1%p · 처음 잰 2023년 1월 3.9%"
+   "text": "의료·복지 기업 중 AI 도구에 돈을 내는 비율: 2026년 11월 44.1% · 지난달 43.6% · 1년 전(2025년 11월) 30.9% · 1년 새 +13.3%p · 처음 잰 2023년 7월 13.8%"
   },
   {
    "group": "ax",
    "id": "ax-RAMPAIHOSPITALITY",
-   "text": "숙박·외식 기업 중 AI 도구에 돈을 내는 비율: 2026년 10월 35.0% · 지난달 33.0% · 1년 전(2025년 10월) 23.5% · 1년 새 +11.5%p · 처음 잰 2023년 1월 1.7%"
+   "text": "숙박·외식 기업 중 AI 도구에 돈을 내는 비율: 2026년 11월 36.2% · 지난달 34.9% · 1년 전(2025년 11월) 24.1% · 1년 새 +12.0%p · 처음 잰 2023년 7월 7.1%"
   },
   {
    "group": "ax",
@@ -1233,7 +1309,7 @@
   {
    "group": "domain",
    "id": "dom-cloud",
-   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 25건 · 발표가 많은 곳: McKinsey 5건, 과학기술정보통신부 4건, NVIDIA 3건"
+   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 27건 · 발표가 많은 곳: McKinsey 6건, 과학기술정보통신부 4건, Salesforce 3건"
   },
   {
    "group": "domain",
@@ -1243,22 +1319,22 @@
   {
    "group": "domain",
    "id": "dom-work",
-   "text": "IT 영역 업무 도구(전 직원이 쓰는 AI 도구·협업): 최근 30일 회사·정부 공식 AX 발표 18건 · 발표가 많은 곳: OpenAI 5건, McKinsey 3건, Databricks 3건"
+   "text": "IT 영역 업무 도구(전 직원이 쓰는 AI 도구·협업): 최근 30일 회사·정부 공식 AX 발표 16건 · 발표가 많은 곳: OpenAI 5건, McKinsey 3건, Databricks 3건"
   },
   {
    "group": "domain",
    "id": "dom-crm",
-   "text": "IT 영역 CRM·고객(영업·마케팅·고객 상담): 최근 30일 회사·정부 공식 AX 발표 11건 · 발표가 많은 곳: Salesforce 4건, Capgemini 3건, OpenAI 2건"
-  },
-  {
-   "group": "domain",
-   "id": "dom-data",
-   "text": "IT 영역 데이터·분석(데이터 플랫폼·분석·거버넌스): 최근 30일 회사·정부 공식 AX 발표 8건 · 발표가 많은 곳: Databricks 5건, Salesforce 2건, Snowflake 1건"
+   "text": "IT 영역 CRM·고객(영업·마케팅·고객 상담): 최근 30일 회사·정부 공식 AX 발표 11건 · 발표가 많은 곳: Capgemini 3건, Salesforce 3건, McKinsey 2건"
   },
   {
    "group": "domain",
    "id": "dom-erp",
-   "text": "IT 영역 ERP·백오피스(재무·회계·구매·공급망·인사): 최근 30일 회사·정부 공식 AX 발표 7건 · 발표가 많은 곳: SAP 4건, McKinsey 1건, 과학기술정보통신부 1건"
+   "text": "IT 영역 ERP·백오피스(재무·회계·구매·공급망·인사): 최근 30일 회사·정부 공식 AX 발표 7건 · 발표가 많은 곳: SAP 3건, Capgemini 1건, McKinsey 1건"
+  },
+  {
+   "group": "domain",
+   "id": "dom-data",
+   "text": "IT 영역 데이터·분석(데이터 플랫폼·분석·거버넌스): 최근 30일 회사·정부 공식 AX 발표 7건 · 발표가 많은 곳: Databricks 4건, Salesforce 2건, Snowflake 1건"
   }
  ],
  "news": [
@@ -1343,6 +1419,34 @@
    "method": "정책·규제"
   },
   {
+   "id": "5387eb6bdb",
+   "src": "skt",
+   "source": "SK텔레콤",
+   "kind": "company",
+   "date": "2026-12-10",
+   "title": "“AI 인프라가 국가 경쟁력 좌우” – 폴 타이어 슈나이더 일렉트릭 AI 에코시스템 부사장 인터뷰",
+   "summary": "AI 산업이 빠르게 성장하면서 이를 뒷받침하는 AI 데이터센터 구축의 중요성도 커지고 있다. SK텔레콤은 AI DC 사업 경쟁력 강화를 위해 글로벌 에너지 관리 및 데이터센터 인프라 기업 슈나이더 일렉트릭과 협력하고 있다.",
+   "link": "https://news.sktelecom.com/233811",
+   "score": 3,
+   "domains": [
+    "클라우드·인프라"
+   ],
+   "method": "인프라 확장"
+  },
+  {
+   "id": "db43a89ef0",
+   "src": "mckinsey",
+   "source": "McKinsey",
+   "kind": "research",
+   "date": "2026-12-10",
+   "title": "Why OpenAI’s chief economist is bullish on humans",
+   "summary": "Ronnie Chatterji explains why some AI projects succeed and others fail—and why human judgment is vital to converting AI investment into growth.",
+   "link": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/why-openais-chief-economist-is-bullish-on-humans",
+   "score": 3,
+   "domains": [],
+   "method": "투자"
+  },
+  {
    "id": "51f914f7d0",
    "src": "samsung",
    "source": "삼성전자",
@@ -1351,6 +1455,19 @@
    "title": "삼성전자, AI 네트워크 활용해 피지컬 AI 실증",
    "summary": "삼성전자가 국내 이동통신사들과 협력해 산업 현장에서 피지컬 AI 서비스를 실증했다. 삼성전자는 SK텔레콤, KT와 협력해 AI RAN(Radio Access Network, 기지국) 솔루션을 적용한 5G SA(Standalone, 단독모드) 기반 네트워크를 산업 현장에 구축하고, 피지컬 AI를 성공적으로 실증했다고 9일 밝혔다. * AI RAN : 무선접속망에 AI를 접목해 네트워크 성능과 에너지 효율을 높이는 차세대 네트워크 기술 * 5G SA : 기존 […]",
    "link": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ai-%eb%84%a4%ed%8a%b8%ec%9b%8c%ed%81%ac-%ed%99%9c%ec%9a%a9%ed%95%b4-%ed%94%bc%ec%a7%80%ec%bb%ac-ai-%ec%8b%a4%ec%a6%9d",
+   "score": 3,
+   "domains": [],
+   "method": "파트너십"
+  },
+  {
+   "id": "550e879ddd",
+   "src": "openai",
+   "source": "OpenAI",
+   "kind": "company",
+   "date": "2026-12-09",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
    "score": 3,
    "domains": [],
    "method": "파트너십"
@@ -1369,6 +1486,23 @@
     "클라우드·인프라"
    ],
    "method": "인수"
+  },
+  {
+   "id": "e7e4a3dc91",
+   "src": "salesforce",
+   "source": "Salesforce",
+   "kind": "company",
+   "date": "2026-12-09",
+   "title": "Google Cloud and Salesforce Launch Geminiforce so Sellers Can Prep, Pitch, and Follow Up Without Switching Apps",
+   "summary": "Expanded partnership enables sellers to work with Salesforce from the Gemini agent, improves bidirectional integrations between Slack and Gemini, and brings Tableau visualizations into Gemini, while preserving the security and governance settings of each platform",
+   "link": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+   "score": 3,
+   "domains": [
+    "클라우드·인프라",
+    "보안·규제",
+    "AI 에이전트"
+   ],
+   "method": "파트너십"
   },
   {
    "id": "0e721902f6",
@@ -1675,6 +1809,32 @@
    "method": "연구·보고서"
   },
   {
+   "id": "387a0bb182",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-10",
+   "title": "과기정통부, 제조 인공지능 혁신의 거점이 될 ‘경남 이노베이션아카데미’ 신설",
+   "summary": "- ｢경남 이노베이션아카데미｣ 개소식 12월 10일(목) 개최 - - 한국형 인공지능･소프트웨어 혁신교육 ‘코디세이’를 통해 제조･물리적 인공지능 혁신 이끌 실전형 인공지능 전환 융합인재 양성 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188080",
+   "score": 1,
+   "domains": [],
+   "method": "정책·규제"
+  },
+  {
+   "id": "b739424ec1",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-10",
+   "title": "지역이 그리는 인공지능 전환, 5극3특 균형성장 이끈다",
+   "summary": "- 2026년 지역 인공지능 전환 사업 통합 성과보고회 및 연수회 개최 -- 2027년 1단계 4개 권역 인공지능 전환 연구개발 본격화 및 2단계 3개 권역 사업기획 고도화 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188077",
+   "score": 1,
+   "domains": [],
+   "method": "연구·보고서"
+  },
+  {
    "id": "40cda2d3ab",
    "src": "msit",
    "source": "과학기술정보통신부",
@@ -1683,6 +1843,32 @@
    "title": "한국, 경제협력개발기구와 함께 국제 인공지능 컴퓨트 정책 협력 이끈다",
    "summary": "- 한국‧영국의 지원으로 경제협력개발기구 인공지능 컴퓨트 협력사업의 첫 정책 대화 개최 - 한국의 인공지능 정책 방향과 경험을 공유하고 회원국을 위한 인공지능 컴퓨트 정책 도구 개발에 주도적으로 참여 -",
    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188070",
+   "score": 1,
+   "domains": [],
+   "method": "정책·규제"
+  },
+  {
+   "id": "7ac7363a03",
+   "src": "nist",
+   "source": "미국 NIST",
+   "kind": "government",
+   "date": "2026-12-09",
+   "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+   "summary": "NIST has released a draft of its SI Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0.",
+   "link": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+   "score": 1,
+   "domains": [],
+   "method": "연구·보고서"
+  },
+  {
+   "id": "94b2cf7dfd",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-09",
+   "title": "인공지능과 함께 일하는 시대, 노동의 권리와 책임을 묻다 제3회 ｢인공지능 쟁점 공론화 시민토론회｣ 개최",
+   "summary": "- 100명의 시민토론단이 참여하는 제3회 ｢인공지능 쟁점 공론화 시민토론회｣ 개최 -- ‘인공지능과 노동의 미래’를 주제로 채용 관련 인공지능 의사결정의 활용 범위와 노동자의 경험·지식을 인공지능이 학습하는 경우 권리 보호 필요성과 방식 논의 -- 인공지능 기술과 노동의 공존을 위한 정부·기업·노동자 등 각 주체의 역할과 사회적 과제 모색 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188071",
    "score": 1,
    "domains": [],
    "method": "정책·규제"
@@ -1927,34 +2113,6 @@
    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188024",
    "score": 1,
    "domains": [],
-   "method": "정책·규제"
-  },
-  {
-   "id": "bbe0ff27e1",
-   "src": "msit",
-   "source": "과학기술정보통신부",
-   "kind": "government",
-   "date": "2026-11-26",
-   "title": "인공지능 시대, 우리 사회가 마주한 쟁점을 논하는｢인공지능 사회정책포럼｣ 공개 발표회 개최",
-   "summary": "- 지난 4월 인공지능 사회정책포럼 출범 이후 논의 결과를 국민과 공유 - - 각계 전문가 종합토론으로 인공지능 사회정책 대응 방향과 과제 논의 -",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188012",
-   "score": 1,
-   "domains": [],
-   "method": "정책·규제"
-  },
-  {
-   "id": "fbaa49ac5e",
-   "src": "msit",
-   "source": "과학기술정보통신부",
-   "kind": "government",
-   "date": "2026-11-26",
-   "title": "‘인공지능의 모든 순간에 사이버보안, 대한민국 인공지능 보안 역량을 하나로’ 2026 인공지능 해킹 방어대회(ACDC) 개최",
-   "summary": "인공지능 모델을 활용한 실전형 해킹 방어대회 및 국민 참여형 대회 운영 -사이버보안 특화 인공지능 모델 개발 방향 제시, 국내외 전문가 정책·기술 교류 - 2026년 정보보호 지원사업 주요 성과 발표 및 산업·인재 협력 확대 -",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188013",
-   "score": 1,
-   "domains": [
-    "보안·규제"
-   ],
    "method": "정책·규제"
   }
  ]
