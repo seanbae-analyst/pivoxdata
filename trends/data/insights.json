@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-11",
+ "built_at": "2026-12-12",
  "page": "https://data.pivoxquant.com/",
  "topics": [
   {
@@ -313,11 +313,11 @@
     {
      "id": "dom-all",
      "k": "IT 영역 · 한눈에",
-     "big": "113건",
+     "big": "109건",
      "bl": "최근 30일 회사·정부 공식 AX 발표 · 한 발표가 여러 영역에 들 수 있어요",
      "title": "발표가 가장 많은 IT 영역은 AI 에이전트",
      "easy": "",
-     "body": "AI 에이전트 61건 · 클라우드·인프라 26건 · 보안·규제 24건 · 업무 도구 15건 · CRM·고객 13건 · ERP·백오피스 7건 · 데이터·분석 7건",
+     "body": "AI 에이전트 59건 · 클라우드·인프라 26건 · 보안·규제 21건 · 업무 도구 14건 · CRM·고객 12건 · ERP·백오피스 7건 · 데이터·분석 7건",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -325,8 +325,8 @@
        "items": [
         {
          "name": "AI 에이전트",
-         "value": 61,
-         "label": "61건"
+         "value": 59,
+         "label": "59건"
         },
         {
          "name": "클라우드·인프라",
@@ -335,18 +335,18 @@
         },
         {
          "name": "보안·규제",
-         "value": 24,
-         "label": "24건"
+         "value": 21,
+         "label": "21건"
         },
         {
          "name": "업무 도구",
-         "value": 15,
-         "label": "15건"
+         "value": 14,
+         "label": "14건"
         },
         {
          "name": "CRM·고객",
-         "value": 13,
-         "label": "13건"
+         "value": 12,
+         "label": "12건"
         }
        ]
       }
@@ -355,11 +355,11 @@
     {
      "id": "dom-agents",
      "k": "IT 영역 · AI 에이전트",
-     "big": "61건",
+     "big": "59건",
      "bl": "최근 30일 공식 발표 · 스스로 일하는 AI·업무 자동화 이야기",
      "title": "AI 에이전트, McKinsey 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: Databricks 12/11 — Instructed-Retriever-2: frontier-quality search across enterprise data · Capgemini 12/11 — When every shopper has an advocate: The overlooked opportunity in agentic commerce · McKinsey 12/10 — The future of marketing: Unlocking enterprise growth with AI",
+     "body": "최근: Databricks 12/11 — Instructed-Retriever-2: frontier-quality search across enterprise data · McKinsey 12/11 — Scaling agentic AI across the healthcare revenue cycle · Capgemini 12/11 — When every shopper has an advocate: The overlooked opportunity in agentic commerce",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -367,13 +367,8 @@
        "items": [
         {
          "name": "McKinsey",
-         "value": 11,
-         "label": "11건"
-        },
-        {
-         "name": "Databricks",
-         "value": 8,
-         "label": "8건"
+         "value": 12,
+         "label": "12건"
         },
         {
          "name": "Salesforce",
@@ -384,6 +379,11 @@
          "name": "Snowflake",
          "value": 6,
          "label": "6건"
+        },
+        {
+         "name": "Databricks",
+         "value": 5,
+         "label": "5건"
         },
         {
          "name": "NVIDIA",
@@ -401,7 +401,7 @@
      "bl": "최근 30일 공식 발표 · 클라우드·데이터센터·칩·주권 AI 이야기",
      "title": "클라우드·인프라, McKinsey 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: SK텔레콤 12/10 — “AI 인프라가 국가 경쟁력 좌우” – 폴 타이어 슈나이더 일렉트릭 AI 에코시스템 부사장 인터뷰 · Capgemini 12/10 — Operational excellence in the era of AI · McKinsey 12/9 — The next phase of AI infrastructure",
+     "body": "최근: McKinsey 12/11 — AI’s next power play: Perspectives on the future of AI infrastructure · SK텔레콤 12/10 — “AI 인프라가 국가 경쟁력 좌우” – 폴 타이어 슈나이더 일렉트릭 AI 에코시스템 부사장 인터뷰 · Capgemini 12/10 — Operational excellence in the era of AI",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -409,8 +409,8 @@
        "items": [
         {
          "name": "McKinsey",
-         "value": 6,
-         "label": "6건"
+         "value": 7,
+         "label": "7건"
         },
         {
          "name": "과학기술정보통신부",
@@ -439,9 +439,9 @@
     {
      "id": "dom-security",
      "k": "IT 영역 · 보안·규제",
-     "big": "24건",
+     "big": "21건",
      "bl": "최근 30일 공식 발표 · AI 보안·안전·법·규제 이야기",
-     "title": "보안·규제, 과학기술정보통신부 발표가 가장 많아요",
+     "title": "보안·규제, SK텔레콤 발표가 가장 많아요",
      "easy": "",
      "body": "최근: SK텔레콤 12/9 — SKT, ‘6G 비전 페스트 2026’ 참가, 피지컬 AI의 두뇌가 될 네트워크 선보인다 · Salesforce 12/9 — Google Cloud and Salesforce Launch Geminiforce so Sellers Can Prep, Pitch, and Follow Up Without Switching Apps · 과학기술정보통신부 12/9 — ‘정보보호산업이 만드는 모두가 안전한 인공지능 대전환 시대’ ‘2026 정보보호 산업인의 밤’ 기념행사 개최",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
@@ -449,16 +449,6 @@
       {
        "kind": "rank",
        "items": [
-        {
-         "name": "과학기술정보통신부",
-         "value": 3,
-         "label": "3건"
-        },
-        {
-         "name": "영국 정부",
-         "value": 3,
-         "label": "3건"
-        },
         {
          "name": "SK텔레콤",
          "value": 2,
@@ -470,7 +460,17 @@
          "label": "2건"
         },
         {
+         "name": "과학기술정보통신부",
+         "value": 2,
+         "label": "2건"
+        },
+        {
          "name": "Microsoft",
+         "value": 2,
+         "label": "2건"
+        },
+        {
+         "name": "McKinsey",
          "value": 2,
          "label": "2건"
         }
@@ -481,7 +481,7 @@
     {
      "id": "dom-work",
      "k": "IT 영역 · 업무 도구",
-     "big": "15건",
+     "big": "14건",
      "bl": "최근 30일 공식 발표 · 전 직원이 쓰는 AI 도구·협업 이야기",
      "title": "업무 도구, OpenAI 발표가 가장 많아요",
      "easy": "",
@@ -523,7 +523,7 @@
     {
      "id": "dom-crm",
      "k": "IT 영역 · CRM·고객",
-     "big": "13건",
+     "big": "12건",
      "bl": "최근 30일 공식 발표 · 영업·마케팅·고객 상담 이야기",
      "title": "CRM·고객, Capgemini 발표가 가장 많아요",
      "easy": "",
@@ -552,11 +552,6 @@
          "name": "OpenAI",
          "value": 2,
          "label": "2건"
-        },
-        {
-         "name": "Snowflake",
-         "value": 1,
-         "label": "1건"
         }
        ]
       }
@@ -611,7 +606,7 @@
      "bl": "최근 30일 공식 발표 · 데이터 플랫폼·분석·거버넌스 이야기",
      "title": "데이터·분석, Databricks 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: Databricks 12/1 — Aurasell runs millisecond AI sales agents with Lakehouse//RT · Salesforce 11/30 — Informatica from Salesforce Expands Collaboration with AWS to Accelerate Enterprise AI Workflows · Databricks 11/24 — Data Modeling Best Practices for an Agentic CDP, Part 1: The Data Foundation",
+     "body": "최근: Snowflake 12/11 — Cut Enterprise AI Agent Costs Without Moving Data | Snowflake · Databricks 12/1 — Aurasell runs millisecond AI sales agents with Lakehouse//RT · Salesforce 11/30 — Informatica from Salesforce Expands Collaboration with AWS to Accelerate Enterprise AI Workflows",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -619,18 +614,18 @@
        "items": [
         {
          "name": "Databricks",
-         "value": 4,
-         "label": "4건"
+         "value": 3,
+         "label": "3건"
+        },
+        {
+         "name": "Snowflake",
+         "value": 2,
+         "label": "2건"
         },
         {
          "name": "Salesforce",
          "value": 2,
          "label": "2건"
-        },
-        {
-         "name": "Snowflake",
-         "value": 1,
-         "label": "1건"
         }
        ]
       }
@@ -1101,6 +1096,77 @@
      }
     ]
    }
+  },
+  {
+   "key": "hftop:Comfy-Org/Z-Image-Turbo:2026-12-12",
+   "subject": "hf:Comfy-Org/Z-Image-Turbo",
+   "kind": "새로 진입",
+   "tier": "small",
+   "score": 18,
+   "topic": "ai",
+   "headline": "다운로드 상위 20에 새로: Comfy‑Org/​Z‑Image‑Turbo",
+   "card": {
+    "id": "ch-hftop",
+    "k": "오픈 모델",
+    "big": "1개",
+    "bl": "다운로드 상위 20에 새로 든 모델",
+    "title": "다운로드 상위 20에 새로: Comfy‑Org/​Z‑Image‑Turbo",
+    "easy": "많이 내려받는 오픈 AI 모델 상위 20위 안에 새 얼굴이 들어왔어요.",
+    "body": "Comfy‑Org/​Z‑Image‑Turbo(1,418만).",
+    "src": "Hugging Face 다운로드 상위 · 2026-12-12",
+    "viz": []
+   }
+  },
+  {
+   "key": "hftr:ideogram-ai/Ideogram-4.6-dev:2026-12-12",
+   "subject": "hf:ideogram-ai/Ideogram-4.6-dev",
+   "kind": "새로 진입",
+   "tier": "small",
+   "score": 12,
+   "topic": "ai",
+   "headline": "트렌딩 상위 5에 새로: ideogram‑ai/​Ideogram‑4.6‑dev",
+   "card": {
+    "id": "ch-hftr",
+    "k": "오픈 모델",
+    "big": "5위",
+    "bl": "Hugging Face 트렌딩",
+    "title": "트렌딩 상위 5에 새로: ideogram‑ai/​Ideogram‑4.6‑dev",
+    "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
+    "body": "image‑to‑image · 2026-12-01 공개.",
+    "src": "Hugging Face 트렌딩 · 2026-12-12",
+    "viz": [
+     {
+      "kind": "rank",
+      "items": [
+       {
+        "name": "Qwen4-35B-A3B",
+        "value": 2574,
+        "label": "27만"
+       },
+       {
+        "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "value": 1309,
+        "label": "362만"
+       },
+       {
+        "name": "Qwen4-35B-A3B-GGUF",
+        "value": 1236,
+        "label": "2,628만"
+       },
+       {
+        "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "value": 1129.1,
+        "label": "880만"
+       },
+       {
+        "name": "Ideogram-4.6-dev",
+        "value": 675,
+        "label": "5,285"
+       }
+      ]
+     }
+    ]
+   }
   }
  ],
  "facts": [
@@ -1182,27 +1248,27 @@
   {
    "group": "domain",
    "id": "dom-agents",
-   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 61건 · 발표가 많은 곳: McKinsey 11건, Databricks 8건, Salesforce 8건"
+   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 59건 · 발표가 많은 곳: McKinsey 12건, Salesforce 8건, Snowflake 6건"
   },
   {
    "group": "domain",
    "id": "dom-cloud",
-   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 26건 · 발표가 많은 곳: McKinsey 6건, 과학기술정보통신부 4건, Salesforce 3건"
+   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 26건 · 발표가 많은 곳: McKinsey 7건, 과학기술정보통신부 4건, Salesforce 3건"
   },
   {
    "group": "domain",
    "id": "dom-security",
-   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 24건 · 발표가 많은 곳: 과학기술정보통신부 3건, 영국 정부 3건, SK텔레콤 2건"
+   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 21건 · 발표가 많은 곳: SK텔레콤 2건, Salesforce 2건, 과학기술정보통신부 2건"
   },
   {
    "group": "domain",
    "id": "dom-work",
-   "text": "IT 영역 업무 도구(전 직원이 쓰는 AI 도구·협업): 최근 30일 회사·정부 공식 AX 발표 15건 · 발표가 많은 곳: OpenAI 5건, McKinsey 4건, Salesforce 2건"
+   "text": "IT 영역 업무 도구(전 직원이 쓰는 AI 도구·협업): 최근 30일 회사·정부 공식 AX 발표 14건 · 발표가 많은 곳: OpenAI 5건, McKinsey 4건, Salesforce 2건"
   },
   {
    "group": "domain",
    "id": "dom-crm",
-   "text": "IT 영역 CRM·고객(영업·마케팅·고객 상담): 최근 30일 회사·정부 공식 AX 발표 13건 · 발표가 많은 곳: Capgemini 4건, McKinsey 3건, Salesforce 3건"
+   "text": "IT 영역 CRM·고객(영업·마케팅·고객 상담): 최근 30일 회사·정부 공식 AX 발표 12건 · 발표가 많은 곳: Capgemini 4건, McKinsey 3건, Salesforce 3건"
   },
   {
    "group": "domain",
@@ -1212,7 +1278,7 @@
   {
    "group": "domain",
    "id": "dom-data",
-   "text": "IT 영역 데이터·분석(데이터 플랫폼·분석·거버넌스): 최근 30일 회사·정부 공식 AX 발표 7건 · 발표가 많은 곳: Databricks 4건, Salesforce 2건, Snowflake 1건"
+   "text": "IT 영역 데이터·분석(데이터 플랫폼·분석·거버넌스): 최근 30일 회사·정부 공식 AX 발표 7건 · 발표가 많은 곳: Databricks 3건, Snowflake 2건, Salesforce 2건"
   }
  ],
  "news": [
@@ -1280,6 +1346,21 @@
    "score": 4,
    "domains": [],
    "method": "파트너십"
+  },
+  {
+   "id": "2742f96807",
+   "src": "mckinsey",
+   "source": "McKinsey",
+   "kind": "research",
+   "date": "2026-12-11",
+   "title": "Scaling agentic AI across the healthcare revenue cycle",
+   "summary": "Most health systems now use AI in the revenue cycle, but few have seen tangible results. Success stems from partnering across functions and building agentic systems for orchestration, intelligence, and quality control.",
+   "link": "https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle",
+   "score": 3,
+   "domains": [
+    "AI 에이전트"
+   ],
+   "method": "연구·보고서"
   },
   {
    "id": "5387eb6bdb",
