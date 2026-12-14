@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-13",
+ "built_at": "2026-12-14",
  "page": "https://data.pivoxquant.com/",
  "topics": [
   {
@@ -313,11 +313,11 @@
     {
      "id": "dom-all",
      "k": "IT 영역 · 한눈에",
-     "big": "109건",
+     "big": "110건",
      "bl": "최근 30일 회사·정부 공식 AX 발표 · 한 발표가 여러 영역에 들 수 있어요",
      "title": "발표가 가장 많은 IT 영역은 AI 에이전트",
      "easy": "",
-     "body": "AI 에이전트 59건 · 클라우드·인프라 26건 · 보안·규제 21건 · 업무 도구 14건 · CRM·고객 12건 · ERP·백오피스 7건 · 데이터·분석 7건",
+     "body": "AI 에이전트 59건 · 클라우드·인프라 27건 · 보안·규제 22건 · 업무 도구 14건 · CRM·고객 12건 · ERP·백오피스 7건 · 데이터·분석 7건",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -330,13 +330,13 @@
         },
         {
          "name": "클라우드·인프라",
-         "value": 26,
-         "label": "26건"
+         "value": 27,
+         "label": "27건"
         },
         {
          "name": "보안·규제",
-         "value": 21,
-         "label": "21건"
+         "value": 22,
+         "label": "22건"
         },
         {
          "name": "업무 도구",
@@ -397,11 +397,11 @@
     {
      "id": "dom-cloud",
      "k": "IT 영역 · 클라우드·인프라",
-     "big": "26건",
+     "big": "27건",
      "bl": "최근 30일 공식 발표 · 클라우드·데이터센터·칩·주권 AI 이야기",
      "title": "클라우드·인프라, McKinsey 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: McKinsey 12/11 — AI’s next power play: Perspectives on the future of AI infrastructure · SK텔레콤 12/10 — “AI 인프라가 국가 경쟁력 좌우” – 폴 타이어 슈나이더 일렉트릭 AI 에코시스템 부사장 인터뷰 · Capgemini 12/10 — Operational excellence in the era of AI",
+     "body": "최근: 과학기술정보통신부 12/14 — 데이터와 클라우드로 여는 인공지능 혁신의 미래「2026 클라우드·데이터 진흥주간」 개막 · McKinsey 12/11 — AI’s next power play: Perspectives on the future of AI infrastructure · SK텔레콤 12/10 — “AI 인프라가 국가 경쟁력 좌우” – 폴 타이어 슈나이더 일렉트릭 AI 에코시스템 부사장 인터뷰",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -414,8 +414,8 @@
         },
         {
          "name": "과학기술정보통신부",
-         "value": 4,
-         "label": "4건"
+         "value": 5,
+         "label": "5건"
         },
         {
          "name": "Salesforce",
@@ -439,16 +439,21 @@
     {
      "id": "dom-security",
      "k": "IT 영역 · 보안·규제",
-     "big": "21건",
+     "big": "22건",
      "bl": "최근 30일 공식 발표 · AI 보안·안전·법·규제 이야기",
-     "title": "보안·규제, SK텔레콤 발표가 가장 많아요",
+     "title": "보안·규제, 과학기술정보통신부 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: SK텔레콤 12/9 — SKT, ‘6G 비전 페스트 2026’ 참가, 피지컬 AI의 두뇌가 될 네트워크 선보인다 · Salesforce 12/9 — Google Cloud and Salesforce Launch Geminiforce so Sellers Can Prep, Pitch, and Follow Up Without Switching Apps · 과학기술정보통신부 12/9 — ‘정보보호산업이 만드는 모두가 안전한 인공지능 대전환 시대’ ‘2026 정보보호 산업인의 밤’ 기념행사 개최",
+     "body": "최근: 과학기술정보통신부 12/11 — 감염병 위험 관리, 인공지능으로 더 똑똑하게 가상 모형으로 더 안전하게! · SK텔레콤 12/9 — SKT, ‘6G 비전 페스트 2026’ 참가, 피지컬 AI의 두뇌가 될 네트워크 선보인다 · Salesforce 12/9 — Google Cloud and Salesforce Launch Geminiforce so Sellers Can Prep, Pitch, and Follow Up Without Switching Apps",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
        "kind": "rank",
        "items": [
+        {
+         "name": "과학기술정보통신부",
+         "value": 3,
+         "label": "3건"
+        },
         {
          "name": "SK텔레콤",
          "value": 2,
@@ -456,11 +461,6 @@
         },
         {
          "name": "Salesforce",
-         "value": 2,
-         "label": "2건"
-        },
-        {
-         "name": "과학기술정보통신부",
          "value": 2,
          "label": "2건"
         },
@@ -604,21 +604,21 @@
      "k": "IT 영역 · 데이터·분석",
      "big": "7건",
      "bl": "최근 30일 공식 발표 · 데이터 플랫폼·분석·거버넌스 이야기",
-     "title": "데이터·분석, Databricks 발표가 가장 많아요",
+     "title": "데이터·분석, Snowflake 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: Snowflake 12/11 — Cut Enterprise AI Agent Costs Without Moving Data | Snowflake · Databricks 12/1 — Aurasell runs millisecond AI sales agents with Lakehouse//RT · Salesforce 11/30 — Informatica from Salesforce Expands Collaboration with AWS to Accelerate Enterprise AI Workflows",
+     "body": "최근: 과학기술정보통신부 12/14 — 데이터와 클라우드로 여는 인공지능 혁신의 미래「2026 클라우드·데이터 진흥주간」 개막 · Snowflake 12/11 — Cut Enterprise AI Agent Costs Without Moving Data | Snowflake · Databricks 12/1 — Aurasell runs millisecond AI sales agents with Lakehouse//RT",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
        "kind": "rank",
        "items": [
         {
-         "name": "Databricks",
-         "value": 3,
-         "label": "3건"
+         "name": "Snowflake",
+         "value": 2,
+         "label": "2건"
         },
         {
-         "name": "Snowflake",
+         "name": "Databricks",
          "value": 2,
          "label": "2건"
         },
@@ -626,6 +626,11 @@
          "name": "Salesforce",
          "value": 2,
          "label": "2건"
+        },
+        {
+         "name": "과학기술정보통신부",
+         "value": 1,
+         "label": "1건"
         }
        ]
       }
@@ -636,82 +641,26 @@
  ],
  "events": [
   {
-   "key": "surge:PyPI:fastmcp:2026-11-30",
-   "subject": "pkg:fastmcp",
-   "kind": "급증",
-   "tier": "big",
-   "score": 97.4,
-   "topic": "ai",
-   "headline": "지난주 FastMCP 다운로드가 평소의 2.3배",
-   "card": {
-    "id": "ev-surge-fastmcp",
-    "k": "PyPI 다운로드",
-    "big": "2.3배",
-    "bl": "지난주 다운로드 · 평소와 비교",
-    "title": "지난주 FastMCP 다운로드가 평소의 2.3배",
-    "easy": "평소 한 주보다 2.3배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
-    "body": "평일 하루 516만회, 직전 12주 평소는 223만회. 같은 주 대조군은 평소의 1.19배, AI 패키지 전반은 1.15배였습니다.",
-    "src": "PyPI 평일 다운로드 · 8월 24일 주–11월 30일 주",
-    "viz": [
-     {
-      "kind": "series",
-      "values": [
-       1577192,
-       1838757,
-       1957934,
-       1999130,
-       1912593,
-       2189290,
-       2193118,
-       2225541,
-       2306476,
-       2236825,
-       2345686,
-       2576616,
-       2941017,
-       4035588,
-       5158093
-      ],
-      "formats": [
-       "columns",
-       "area",
-       "line"
-      ]
-     },
-     {
-      "kind": "versus",
-      "from": 2231183,
-      "to": 5158093,
-      "fromText": "223만",
-      "toText": "516만",
-      "fromLabel": "직전 12주 평소",
-      "toLabel": "지난주"
-     }
-    ]
-   }
-  },
-  {
-   "key": "surge:npm:@qwen-code/qwen-code:2026-11-30",
+   "key": "surge:npm:@qwen-code/qwen-code:2026-12-07",
    "subject": "pkg:@qwen-code/qwen-code",
    "kind": "급증",
    "tier": "big",
-   "score": 82.9,
+   "score": 119.7,
    "topic": "ai",
-   "headline": "지난주 Qwen Code 다운로드가 평소의 2.0배",
+   "headline": "지난주 Qwen Code 다운로드가 평소의 2.8배",
    "card": {
     "id": "ev-surge-@qwen-code/qwen-code",
     "k": "npm 다운로드",
-    "big": "2.0배",
+    "big": "2.8배",
     "bl": "지난주 다운로드 · 평소와 비교",
-    "title": "지난주 Qwen Code 다운로드가 평소의 2.0배",
-    "easy": "평소 한 주보다 2.0배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
-    "body": "평일 하루 3.0만회, 직전 12주 평소는 1.5만회. 같은 주 대조군은 평소의 1.23배였습니다.",
-    "src": "npm 평일 다운로드 · 6월 8일 주–11월 30일 주",
+    "title": "지난주 Qwen Code 다운로드가 평소의 2.8배",
+    "easy": "평소 한 주보다 2.8배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
+    "body": "평일 하루 4.9만회, 직전 12주 평소는 1.7만회. 같은 주 대조군은 평소의 1.18배였습니다.",
+    "src": "npm 평일 다운로드 · 6월 15일 주–12월 7일 주",
     "viz": [
      {
       "kind": "series",
       "values": [
-       24191,
        14995,
        11401,
        33208,
@@ -736,7 +685,8 @@
        25103,
        21138,
        21742,
-       30189
+       30189,
+       48629
       ],
       "formats": [
        "columns",
@@ -746,10 +696,10 @@
      },
      {
       "kind": "versus",
-      "from": 14763,
-      "to": 30189,
-      "fromText": "1.5만",
-      "toText": "3.0만",
+      "from": 17155.5,
+      "to": 48629,
+      "fromText": "1.7만",
+      "toText": "4.9만",
       "fromLabel": "직전 12주 평소",
       "toLabel": "지난주"
      }
@@ -757,185 +707,210 @@
    }
   },
   {
-   "key": "ath:npm:@google/genai:2026-11-30",
-   "subject": "pkg:@google/genai",
-   "kind": "최고치",
+   "key": "surge:PyPI:fastmcp:2026-12-07",
+   "subject": "pkg:fastmcp",
+   "kind": "급증",
    "tier": "big",
-   "score": 54.2,
+   "score": 108.1,
    "topic": "ai",
-   "headline": "Google GenAI 주간 다운로드가 역대 최고",
+   "headline": "지난주 FastMCP 다운로드가 평소의 2.4배",
    "card": {
-    "id": "ev-ath-@google/genai",
-    "k": "npm 최고치",
-    "big": "615만",
-    "bl": "평일 하루 다운로드, 지난주",
-    "title": "Google GenAI 주간 다운로드가 역대 최고",
-    "easy": "기록이 시작된 뒤 가장 많이 내려받은 주예요. 이전 최고보다 +14% 많아요.",
-    "body": "이전 최고(11월 16일 주)보다 +14% 많습니다. 4주 성장 +12.0%, 대조군 +7.9%.",
-    "src": "npm 평일 다운로드 · 2024년 12월 9일 주–2026년 11월 30일 주",
+    "id": "ev-surge-fastmcp",
+    "k": "PyPI 다운로드",
+    "big": "2.4배",
+    "bl": "지난주 다운로드 · 평소와 비교",
+    "title": "지난주 FastMCP 다운로드가 평소의 2.4배",
+    "easy": "평소 한 주보다 2.4배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
+    "body": "평일 하루 553만회, 직전 12주 평소는 227만회. 같은 주 대조군은 평소의 1.13배, AI 패키지 전반은 1.12배였습니다.",
+    "src": "PyPI 평일 다운로드 · 8월 24일 주–12월 7일 주",
     "viz": [
      {
       "kind": "series",
       "values": [
-       null,
-       null,
-       null,
-       null,
-       null,
-       null,
-       null,
-       null,
-       null,
-       null,
-       null,
-       null,
-       null,
-       163.5,
-       431,
-       2554,
-       5674,
-       8624,
-       12921,
-       19149,
-       19625,
-       24993,
-       28715,
-       36028,
-       43726,
-       47518,
-       58391,
-       62916,
-       110886,
-       130591,
-       121982,
-       122916,
-       140428,
-       149779,
-       168526,
-       162021,
-       185504,
-       182945,
-       205577,
-       288940,
-       303097,
-       282774,
-       236569,
-       259101,
-       351276,
-       282641,
-       281519,
-       297050,
-       294792,
-       339474,
-       332989,
-       380895,
-       416431,
-       441386,
-       292954,
-       309716,
-       526190,
-       549713,
-       572567,
-       720946,
-       739447,
-       827683,
-       774691,
-       1238915,
-       1329218,
-       1519897,
-       1526094,
-       1437610,
-       1472883,
-       1500994,
-       1662024,
-       1599448,
-       1842290,
-       1677291,
-       1749169,
-       1892756,
-       2147130,
-       1969804,
-       2466495,
-       2451531,
-       2482111,
-       2404159,
-       2378296,
-       2585567,
-       2667914,
-       2764375,
-       2744970,
-       3076834,
-       3288564,
-       3567029,
-       3861508.5,
-       4093540,
-       4022374,
-       4205180,
-       4664850,
-       4551587,
-       4429141,
-       4864536,
-       4666085,
-       5370130,
-       4840736,
-       5379648,
-       5289437,
-       6145706
+       1577192,
+       1838757,
+       1957934,
+       1999130,
+       1912593,
+       2189290,
+       2193118,
+       2225541,
+       2306476,
+       2236825,
+       2345686,
+       2576616,
+       2941017,
+       4035588,
+       5158093,
+       5526086
       ],
       "formats": [
-       "line",
+       "columns",
        "area",
-       "columns"
+       "line"
       ]
      },
      {
       "kind": "versus",
-      "from": 5379648,
-      "to": 6145706,
-      "fromText": "538만",
-      "toText": "615만",
-      "fromLabel": "이전 최고",
+      "from": 2271650.5,
+      "to": 5526086,
+      "fromText": "227만",
+      "toText": "553만",
+      "fromLabel": "직전 12주 평소",
       "toLabel": "지난주"
      }
     ]
    }
   },
   {
-   "key": "surge:PyPI:faster-whisper:2026-11-30",
-   "subject": "pkg:faster-whisper",
+   "key": "surge:PyPI:sglang:2026-12-07",
+   "subject": "pkg:sglang",
+   "kind": "급증",
+   "tier": "big",
+   "score": 102.5,
+   "topic": "ai",
+   "headline": "지난주 SGLang 다운로드가 평소의 2.3배",
+   "card": {
+    "id": "ev-surge-sglang",
+    "k": "PyPI 다운로드",
+    "big": "2.3배",
+    "bl": "지난주 다운로드 · 평소와 비교",
+    "title": "지난주 SGLang 다운로드가 평소의 2.3배",
+    "easy": "평소 한 주보다 2.3배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
+    "body": "평일 하루 5.5만회, 직전 12주 평소는 2.4만회. 같은 주 대조군은 평소의 1.13배, AI 패키지 전반은 1.12배였습니다.",
+    "src": "PyPI 평일 다운로드 · 8월 24일 주–12월 7일 주",
+    "viz": [
+     {
+      "kind": "series",
+      "values": [
+       18954,
+       132276,
+       143758,
+       32725,
+       12872,
+       79605,
+       41576,
+       25066,
+       76646,
+       77878,
+       11728,
+       20882,
+       12265,
+       22745,
+       12523,
+       55134
+      ],
+      "formats": [
+       "columns",
+       "area",
+       "line"
+      ]
+     },
+     {
+      "kind": "versus",
+      "from": 23905.5,
+      "to": 55134,
+      "fromText": "2.4만",
+      "toText": "5.5만",
+      "fromLabel": "직전 12주 평소",
+      "toLabel": "지난주"
+     }
+    ]
+   }
+  },
+  {
+   "key": "surge:PyPI:unsloth:2026-12-07",
+   "subject": "pkg:unsloth",
+   "kind": "급증",
+   "tier": "big",
+   "score": 72.3,
+   "topic": "ai",
+   "headline": "지난주 Unsloth 다운로드가 평소의 1.6배",
+   "card": {
+    "id": "ev-surge-unsloth",
+    "k": "PyPI 다운로드",
+    "big": "1.6배",
+    "bl": "지난주 다운로드 · 평소와 비교",
+    "title": "지난주 Unsloth 다운로드가 평소의 1.6배",
+    "easy": "평소 한 주보다 1.6배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
+    "body": "평일 하루 4.3만회, 직전 12주 평소는 2.7만회. 같은 주 대조군은 평소의 1.13배였습니다.",
+    "src": "PyPI 평일 다운로드 · 8월 24일 주–12월 7일 주",
+    "viz": [
+     {
+      "kind": "series",
+      "values": [
+       35998,
+       31043,
+       35776,
+       33644,
+       33029,
+       28654,
+       26692,
+       28595,
+       26331,
+       25673,
+       25187,
+       24207,
+       26135,
+       34093,
+       25232,
+       43107
+      ],
+      "formats": [
+       "columns",
+       "area",
+       "line"
+      ]
+     },
+     {
+      "kind": "versus",
+      "from": 26511.5,
+      "to": 43107,
+      "fromText": "2.7만",
+      "toText": "4.3만",
+      "fromLabel": "직전 12주 평소",
+      "toLabel": "지난주"
+     }
+    ]
+   }
+  },
+  {
+   "key": "surge:PyPI:vllm:2026-12-07",
+   "subject": "pkg:vllm",
    "kind": "증가",
    "tier": "small",
-   "score": 69.8,
+   "score": 63,
    "topic": "ai",
-   "headline": "지난주 faster‑whisper 다운로드가 평소의 1.7배",
+   "headline": "지난주 vLLM 다운로드가 평소의 1.4배",
    "card": {
-    "id": "ev-surge-faster-whisper",
+    "id": "ev-surge-vllm",
     "k": "PyPI 다운로드",
-    "big": "1.7배",
+    "big": "1.4배",
     "bl": "지난주 다운로드 · 평소와 비교",
-    "title": "지난주 faster‑whisper 다운로드가 평소의 1.7배",
-    "easy": "평소 한 주보다 1.7배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
-    "body": "평일 하루 98만회, 직전 12주 평소는 59만회. 같은 주 대조군은 평소의 1.19배였습니다.",
-    "src": "PyPI 평일 다운로드 · 8월 24일 주–11월 30일 주",
+    "title": "지난주 vLLM 다운로드가 평소의 1.4배",
+    "easy": "평소 한 주보다 1.4배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
+    "body": "평일 하루 11만회, 직전 12주 평소는 8.0만회. 같은 주 대조군은 평소의 1.13배, AI 패키지 전반은 1.12배였습니다.",
+    "src": "PyPI 평일 다운로드 · 8월 24일 주–12월 7일 주",
     "viz": [
      {
       "kind": "series",
       "values": [
-       237656,
-       285645,
-       294361,
-       304896,
-       356143,
-       419208,
-       491489,
-       567273,
-       609978,
-       677380,
-       713288,
-       769306,
-       857445,
-       873838,
-       975836
+       73289,
+       87519,
+       67557,
+       57255,
+       64644,
+       76128,
+       65867,
+       62169,
+       75588,
+       106402,
+       104657,
+       84103,
+       100343,
+       112384,
+       101329,
+       113572
       ],
       "formats": [
        "columns",
@@ -945,10 +920,10 @@
      },
      {
       "kind": "versus",
-      "from": 588625.5,
-      "to": 975836,
-      "fromText": "59만",
-      "toText": "98만",
+      "from": 80115.5,
+      "to": 113572,
+      "fromText": "8.0만",
+      "toText": "11만",
       "fromLabel": "직전 12주 평소",
       "toLabel": "지난주"
      }
@@ -956,56 +931,108 @@
    }
   },
   {
-   "key": "ath:PyPI:llama-cpp-python:2026-11-30",
-   "subject": "pkg:llama-cpp-python",
-   "kind": "최고치",
+   "key": "surge:PyPI:mcp:2026-12-07",
+   "subject": "pkg:mcp",
+   "kind": "증가",
    "tier": "small",
-   "score": 42.2,
+   "score": 60.5,
    "topic": "ai",
-   "headline": "llama.cpp 주간 다운로드가 역대 최고",
+   "headline": "지난주 MCP SDK 다운로드가 평소의 1.4배",
    "card": {
-    "id": "ev-ath-llama-cpp-python",
-    "k": "PyPI 최고치",
-    "big": "2.3만",
-    "bl": "평일 하루 다운로드, 지난주",
-    "title": "llama.cpp 주간 다운로드가 역대 최고",
-    "easy": "기록이 시작된 뒤 가장 많이 내려받은 주예요. 이전 최고보다 +2% 많아요.",
-    "body": "이전 최고(8월 24일 주)보다 +2% 많습니다. 4주 성장 +13.0%, 대조군 +3.4%.",
-    "src": "PyPI 평일 다운로드 · 8월 24일 주–11월 30일 주",
+    "id": "ev-surge-mcp",
+    "k": "PyPI 다운로드",
+    "big": "1.4배",
+    "bl": "지난주 다운로드 · 평소와 비교",
+    "title": "지난주 MCP SDK 다운로드가 평소의 1.4배",
+    "easy": "평소 한 주보다 1.4배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
+    "body": "평일 하루 1,529만회, 직전 12주 평소는 1,123만회. 같은 주 대조군은 평소의 1.13배, AI 패키지 전반은 1.12배였습니다.",
+    "src": "PyPI 평일 다운로드 · 8월 24일 주–12월 7일 주",
     "viz": [
      {
       "kind": "series",
       "values": [
-       22878,
-       21287,
-       16627,
-       16087,
-       17031,
-       21266,
-       21469,
-       19241,
-       18721,
-       19956,
-       19766,
-       20584,
-       21934,
-       21904,
-       23380
+       7617613,
+       7383417,
+       8403937,
+       8551797,
+       8615880,
+       9409012,
+       9595894,
+       10236590,
+       11075782,
+       11383942,
+       12905527,
+       12255068,
+       12672640,
+       12834065,
+       14959516,
+       15285269
       ],
       "formats": [
-       "line",
+       "columns",
        "area",
-       "columns"
+       "line"
       ]
      },
      {
       "kind": "versus",
-      "from": 22878,
-      "to": 23380,
-      "fromText": "2.3만",
-      "toText": "2.3만",
-      "fromLabel": "이전 최고",
+      "from": 11229862,
+      "to": 15285269,
+      "fromText": "1,123만",
+      "toText": "1,529만",
+      "fromLabel": "직전 12주 평소",
       "toLabel": "지난주"
+     }
+    ]
+   }
+  },
+  {
+   "key": "hftr:deepseek-ai/DeepSeek-V4.1-Flash-1214:2026-12-14",
+   "subject": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "kind": "새로 진입",
+   "tier": "small",
+   "score": 12,
+   "topic": "ai",
+   "headline": "트렌딩 상위 5에 새로: deepseek‑ai/​DeepSeek‑V4.1‑Flash‑1214",
+   "card": {
+    "id": "ch-hftr",
+    "k": "오픈 모델",
+    "big": "2위",
+    "bl": "Hugging Face 트렌딩",
+    "title": "트렌딩 상위 5에 새로: deepseek‑ai/​DeepSeek‑V4.1‑Flash‑1214",
+    "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
+    "body": "image‑text‑to‑text · 2026-12-12 공개.",
+    "src": "Hugging Face 트렌딩 · 2026-12-14",
+    "viz": [
+     {
+      "kind": "rank",
+      "items": [
+       {
+        "name": "Qwen4-35B-A3B",
+        "value": 2012,
+        "label": "31만"
+       },
+       {
+        "name": "DeepSeek-V4.1-Flash-1214",
+        "value": 1181,
+        "label": "0"
+       },
+       {
+        "name": "Qwen4-35B-A3B-GGUF",
+        "value": 962,
+        "label": "3,044만"
+       },
+       {
+        "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "value": 945.7,
+        "label": "1,115만"
+       },
+       {
+        "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "value": 940,
+        "label": "450만"
+       }
+      ]
      }
     ]
    }
@@ -1095,12 +1122,12 @@
   {
    "group": "domain",
    "id": "dom-cloud",
-   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 26건 · 발표가 많은 곳: McKinsey 7건, 과학기술정보통신부 4건, Salesforce 3건"
+   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 27건 · 발표가 많은 곳: McKinsey 7건, 과학기술정보통신부 5건, Salesforce 3건"
   },
   {
    "group": "domain",
    "id": "dom-security",
-   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 21건 · 발표가 많은 곳: SK텔레콤 2건, Salesforce 2건, 과학기술정보통신부 2건"
+   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 22건 · 발표가 많은 곳: 과학기술정보통신부 3건, SK텔레콤 2건, Salesforce 2건"
   },
   {
    "group": "domain",
@@ -1120,7 +1147,7 @@
   {
    "group": "domain",
    "id": "dom-data",
-   "text": "IT 영역 데이터·분석(데이터 플랫폼·분석·거버넌스): 최근 30일 회사·정부 공식 AX 발표 7건 · 발표가 많은 곳: Databricks 3건, Snowflake 2건, Salesforce 2건"
+   "text": "IT 영역 데이터·분석(데이터 플랫폼·분석·거버넌스): 최근 30일 회사·정부 공식 AX 발표 7건 · 발표가 많은 곳: Snowflake 2건, Databricks 2건, Salesforce 2건"
   }
  ],
  "news": [
@@ -1536,50 +1563,6 @@
    "method": "연구·보고서"
   },
   {
-   "id": "35b6939132",
-   "src": "google-ai",
-   "source": "Google",
-   "kind": "company",
-   "date": "2026-11-30",
-   "title": "We're rolling out a new model training control for Search Services History.",
-   "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-   "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-   "score": 3,
-   "domains": [],
-   "method": "전사 배포"
-  },
-  {
-   "id": "52367d54b6",
-   "src": "salesforce",
-   "source": "Salesforce",
-   "kind": "company",
-   "date": "2026-11-30",
-   "title": "Informatica from Salesforce Expands Collaboration with AWS to Accelerate Enterprise AI Workflows",
-   "summary": "New innovations embed headless data governance, automated pipelines, and trusted enterprise context directly into Amazon Bedrock AgentCore, AWS Quick, and Kiro; Informatica recognized with multiple 2026 AWS Partner Awards",
-   "link": "https://www.salesforce.com/news/stories/informatica-aws-enterprise-ai-workflows/",
-   "score": 3,
-   "domains": [
-    "데이터·분석",
-    "AI 에이전트"
-   ],
-   "method": "파트너십"
-  },
-  {
-   "id": "ceb03c168b",
-   "src": "mckinsey",
-   "source": "McKinsey",
-   "kind": "research",
-   "date": "2026-11-30",
-   "title": "How cash optimization can make AI pay for itself",
-   "summary": "Manufacturers don’t have to choose between protecting the balance sheet and investing in AI. The technology itself can help free up cash—and fund the next wave of AI and automation.",
-   "link": "https://www.mckinsey.com/industries/industrials/our-insights/how-cash-optimization-can-make-ai-pay-for-itself",
-   "score": 3,
-   "domains": [
-    "AI 에이전트"
-   ],
-   "method": "투자"
-  },
-  {
    "id": "834a4de925",
    "src": "amazon",
    "source": "Amazon",
@@ -1593,6 +1576,63 @@
     "AI 에이전트"
    ],
    "method": "연구·보고서"
+  },
+  {
+   "id": "19ed253800",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-14",
+   "title": "데이터와 클라우드로 여는 인공지능 혁신의 미래「2026 클라우드·데이터 진흥주간」 개막",
+   "summary": "- 데이터·클라우드가 만드는 인공지능, 인공지능이 이끄는 혁신을 주제로 3일간 진행 - - 클라우드·데이터 산업 성과 공유, 기술·산업 동향 조망 및 유공자 포상 등 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188091",
+   "score": 1,
+   "domains": [
+    "클라우드·인프라",
+    "데이터·분석"
+   ],
+   "method": "정책·규제"
+  },
+  {
+   "id": "7d1a26ac6e",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-14",
+   "title": "국민 아이디어, 과학관 인공지능이 되다",
+   "summary": "- 국립중앙과학관, 대화형 ‘인공지능 전시 해설사(사이언스톡 인공지능)’ 시범 운영 - - 「AI Hack Camp 2026」 수상작이 실제 과학관 서비스로, 국민의 아이디어가 현장으로 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188097",
+   "score": 1,
+   "domains": [],
+   "method": "시범 도입"
+  },
+  {
+   "id": "d163476d62",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-14",
+   "title": "대한민국, 아시아‧태평양 전기통신협의체(APT) 총회 부의장 진출, 아태지역 정보통신 주도력 강화",
+   "summary": "- 2011년 제주 총회 의장 진출 이후 15년 만에 총회 의장단 재진출 - 우리나라 인공지능‧디지털 정책 공유 및 아태지역 정보통신 협력 강화 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188094",
+   "score": 1,
+   "domains": [],
+   "method": "정책·규제"
+  },
+  {
+   "id": "3a49355bfc",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-11",
+   "title": "감염병 위험 관리, 인공지능으로 더 똑똑하게 가상 모형으로 더 안전하게!",
+   "summary": "- 류제명 제2차관, 인공지능·가상 모형 기반 감염병 관리시스템 실증 현장 방문 -- 인공지능으로 공기 중 바이러스와 환자 위험도를 분석하고 가상 모형으로 병실 공조를 최적 설계 - - 실험실의 기술을 현장에 적용 … 국민 체감 인공지능 전환 가속화 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188087",
+   "score": 1,
+   "domains": [
+    "보안·규제"
+   ],
+   "method": "시범 도입"
   },
   {
    "id": "387a0bb182",
