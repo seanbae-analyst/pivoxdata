@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-14",
+ "built_at": "2026-12-15",
  "page": "https://data.pivoxquant.com/",
  "topics": [
   {
@@ -313,11 +313,11 @@
     {
      "id": "dom-all",
      "k": "IT 영역 · 한눈에",
-     "big": "110건",
+     "big": "116건",
      "bl": "최근 30일 회사·정부 공식 AX 발표 · 한 발표가 여러 영역에 들 수 있어요",
      "title": "발표가 가장 많은 IT 영역은 AI 에이전트",
      "easy": "",
-     "body": "AI 에이전트 59건 · 클라우드·인프라 27건 · 보안·규제 22건 · 업무 도구 14건 · CRM·고객 12건 · ERP·백오피스 7건 · 데이터·분석 7건",
+     "body": "AI 에이전트 62건 · 클라우드·인프라 27건 · 보안·규제 22건 · 업무 도구 15건 · CRM·고객 13건 · 데이터·분석 9건 · ERP·백오피스 7건",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -325,8 +325,8 @@
        "items": [
         {
          "name": "AI 에이전트",
-         "value": 59,
-         "label": "59건"
+         "value": 62,
+         "label": "62건"
         },
         {
          "name": "클라우드·인프라",
@@ -340,13 +340,13 @@
         },
         {
          "name": "업무 도구",
-         "value": 14,
-         "label": "14건"
+         "value": 15,
+         "label": "15건"
         },
         {
          "name": "CRM·고객",
-         "value": 12,
-         "label": "12건"
+         "value": 13,
+         "label": "13건"
         }
        ]
       }
@@ -355,11 +355,11 @@
     {
      "id": "dom-agents",
      "k": "IT 영역 · AI 에이전트",
-     "big": "59건",
+     "big": "62건",
      "bl": "최근 30일 공식 발표 · 스스로 일하는 AI·업무 자동화 이야기",
      "title": "AI 에이전트, McKinsey 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: Databricks 12/11 — Instructed-Retriever-2: frontier-quality search across enterprise data · McKinsey 12/11 — Scaling agentic AI across the healthcare revenue cycle · Capgemini 12/11 — When every shopper has an advocate: The overlooked opportunity in agentic commerce",
+     "body": "최근: OpenAI 12/14 — Is insurance the answer? · McKinsey 12/14 — State of Customer Care 2027: Leaders pull ahead in race to agentic value · OpenAI 12/14 — Ollive AI keeps agents in check with the Decisions API and Codex",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -367,8 +367,8 @@
        "items": [
         {
          "name": "McKinsey",
-         "value": 12,
-         "label": "12건"
+         "value": 13,
+         "label": "13건"
         },
         {
          "name": "Salesforce",
@@ -381,12 +381,12 @@
          "label": "6건"
         },
         {
-         "name": "Databricks",
+         "name": "OpenAI",
          "value": 5,
          "label": "5건"
         },
         {
-         "name": "NVIDIA",
+         "name": "Databricks",
          "value": 5,
          "label": "5건"
         }
@@ -481,25 +481,25 @@
     {
      "id": "dom-work",
      "k": "IT 영역 · 업무 도구",
-     "big": "14건",
+     "big": "15건",
      "bl": "최근 30일 공식 발표 · 전 직원이 쓰는 AI 도구·협업 이야기",
-     "title": "업무 도구, OpenAI 발표가 가장 많아요",
+     "title": "업무 도구, McKinsey 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: McKinsey 12/11 — The more AI can do, the more purpose matters · OpenAI 12/4 — Sierra completes 3 months of work in 2 days with Codex · OpenAI 12/4 — Expanding AI access for California’s public servants",
+     "body": "최근: McKinsey 12/14 — State of Customer Care 2027: Leaders pull ahead in race to agentic value · McKinsey 12/11 — The more AI can do, the more purpose matters · OpenAI 12/4 — Sierra completes 3 months of work in 2 days with Codex",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
        "kind": "rank",
        "items": [
         {
-         "name": "OpenAI",
+         "name": "McKinsey",
          "value": 5,
          "label": "5건"
         },
         {
-         "name": "McKinsey",
-         "value": 4,
-         "label": "4건"
+         "name": "OpenAI",
+         "value": 5,
+         "label": "5건"
         },
         {
          "name": "Salesforce",
@@ -523,16 +523,21 @@
     {
      "id": "dom-crm",
      "k": "IT 영역 · CRM·고객",
-     "big": "12건",
+     "big": "13건",
      "bl": "최근 30일 공식 발표 · 영업·마케팅·고객 상담 이야기",
-     "title": "CRM·고객, Capgemini 발표가 가장 많아요",
+     "title": "CRM·고객, Salesforce 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: Capgemini 12/11 — When every shopper has an advocate: The overlooked opportunity in agentic commerce · McKinsey 12/11 — How AI Labs at Salesforce is putting AI to work across the enterprise · McKinsey 12/10 — The future of marketing: Unlocking enterprise growth with AI",
+     "body": "최근: Salesforce 12/14 — Salesforce and SharkNinja Pilot Real-Time AI Video and Voice Guidance on Agentforce · Capgemini 12/11 — When every shopper has an advocate: The overlooked opportunity in agentic commerce · McKinsey 12/11 — How AI Labs at Salesforce is putting AI to work across the enterprise",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
        "kind": "rank",
        "items": [
+        {
+         "name": "Salesforce",
+         "value": 4,
+         "label": "4건"
+        },
         {
          "name": "Capgemini",
          "value": 4,
@@ -544,14 +549,46 @@
          "label": "3건"
         },
         {
-         "name": "Salesforce",
+         "name": "OpenAI",
+         "value": 2,
+         "label": "2건"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dom-data",
+     "k": "IT 영역 · 데이터·분석",
+     "big": "9건",
+     "bl": "최근 30일 공식 발표 · 데이터 플랫폼·분석·거버넌스 이야기",
+     "title": "데이터·분석, Snowflake 발표가 가장 많아요",
+     "easy": "",
+     "body": "최근: 과학기술정보통신부 12/14 — 데이터와 클라우드로 여는 인공지능 혁신의 미래「2026 클라우드·데이터 진흥주간」 개막 · Snowflake 12/14 — AI in Travel: Data, Not Models, Drives ROI | Snowflake · Databricks 12/14 — Real-time speed, real-world results: What’s new in Lakehouse//RT",
+     "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
+     "viz": [
+      {
+       "kind": "rank",
+       "items": [
+        {
+         "name": "Snowflake",
          "value": 3,
          "label": "3건"
         },
         {
-         "name": "OpenAI",
+         "name": "Databricks",
+         "value": 3,
+         "label": "3건"
+        },
+        {
+         "name": "Salesforce",
          "value": 2,
          "label": "2건"
+        },
+        {
+         "name": "과학기술정보통신부",
+         "value": 1,
+         "label": "1건"
         }
        ]
       }
@@ -592,43 +629,6 @@
         },
         {
          "name": "NVIDIA",
-         "value": 1,
-         "label": "1건"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "dom-data",
-     "k": "IT 영역 · 데이터·분석",
-     "big": "7건",
-     "bl": "최근 30일 공식 발표 · 데이터 플랫폼·분석·거버넌스 이야기",
-     "title": "데이터·분석, Snowflake 발표가 가장 많아요",
-     "easy": "",
-     "body": "최근: 과학기술정보통신부 12/14 — 데이터와 클라우드로 여는 인공지능 혁신의 미래「2026 클라우드·데이터 진흥주간」 개막 · Snowflake 12/11 — Cut Enterprise AI Agent Costs Without Moving Data | Snowflake · Databricks 12/1 — Aurasell runs millisecond AI sales agents with Lakehouse//RT",
-     "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
-     "viz": [
-      {
-       "kind": "rank",
-       "items": [
-        {
-         "name": "Snowflake",
-         "value": 2,
-         "label": "2건"
-        },
-        {
-         "name": "Databricks",
-         "value": 2,
-         "label": "2건"
-        },
-        {
-         "name": "Salesforce",
-         "value": 2,
-         "label": "2건"
-        },
-        {
-         "name": "과학기술정보통신부",
          "value": 1,
          "label": "1건"
         }
@@ -985,57 +985,6 @@
      }
     ]
    }
-  },
-  {
-   "key": "hftr:deepseek-ai/DeepSeek-V4.1-Flash-1214:2026-12-14",
-   "subject": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "kind": "새로 진입",
-   "tier": "small",
-   "score": 12,
-   "topic": "ai",
-   "headline": "트렌딩 상위 5에 새로: deepseek‑ai/​DeepSeek‑V4.1‑Flash‑1214",
-   "card": {
-    "id": "ch-hftr",
-    "k": "오픈 모델",
-    "big": "2위",
-    "bl": "Hugging Face 트렌딩",
-    "title": "트렌딩 상위 5에 새로: deepseek‑ai/​DeepSeek‑V4.1‑Flash‑1214",
-    "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
-    "body": "image‑text‑to‑text · 2026-12-12 공개.",
-    "src": "Hugging Face 트렌딩 · 2026-12-14",
-    "viz": [
-     {
-      "kind": "rank",
-      "items": [
-       {
-        "name": "Qwen4-35B-A3B",
-        "value": 2012,
-        "label": "31만"
-       },
-       {
-        "name": "DeepSeek-V4.1-Flash-1214",
-        "value": 1181,
-        "label": "0"
-       },
-       {
-        "name": "Qwen4-35B-A3B-GGUF",
-        "value": 962,
-        "label": "3,044만"
-       },
-       {
-        "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-        "value": 945.7,
-        "label": "1,115만"
-       },
-       {
-        "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "value": 940,
-        "label": "450만"
-       }
-      ]
-     }
-    ]
-   }
   }
  ],
  "facts": [
@@ -1117,7 +1066,7 @@
   {
    "group": "domain",
    "id": "dom-agents",
-   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 59건 · 발표가 많은 곳: McKinsey 12건, Salesforce 8건, Snowflake 6건"
+   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 62건 · 발표가 많은 곳: McKinsey 13건, Salesforce 8건, Snowflake 6건"
   },
   {
    "group": "domain",
@@ -1132,22 +1081,22 @@
   {
    "group": "domain",
    "id": "dom-work",
-   "text": "IT 영역 업무 도구(전 직원이 쓰는 AI 도구·협업): 최근 30일 회사·정부 공식 AX 발표 14건 · 발표가 많은 곳: OpenAI 5건, McKinsey 4건, Salesforce 2건"
+   "text": "IT 영역 업무 도구(전 직원이 쓰는 AI 도구·협업): 최근 30일 회사·정부 공식 AX 발표 15건 · 발표가 많은 곳: McKinsey 5건, OpenAI 5건, Salesforce 2건"
   },
   {
    "group": "domain",
    "id": "dom-crm",
-   "text": "IT 영역 CRM·고객(영업·마케팅·고객 상담): 최근 30일 회사·정부 공식 AX 발표 12건 · 발표가 많은 곳: Capgemini 4건, McKinsey 3건, Salesforce 3건"
+   "text": "IT 영역 CRM·고객(영업·마케팅·고객 상담): 최근 30일 회사·정부 공식 AX 발표 13건 · 발표가 많은 곳: Salesforce 4건, Capgemini 4건, McKinsey 3건"
+  },
+  {
+   "group": "domain",
+   "id": "dom-data",
+   "text": "IT 영역 데이터·분석(데이터 플랫폼·분석·거버넌스): 최근 30일 회사·정부 공식 AX 발표 9건 · 발표가 많은 곳: Snowflake 3건, Databricks 3건, Salesforce 2건"
   },
   {
    "group": "domain",
    "id": "dom-erp",
    "text": "IT 영역 ERP·백오피스(재무·회계·구매·공급망·인사): 최근 30일 회사·정부 공식 AX 발표 7건 · 발표가 많은 곳: SAP 3건, Capgemini 1건, McKinsey 1건"
-  },
-  {
-   "group": "domain",
-   "id": "dom-data",
-   "text": "IT 영역 데이터·분석(데이터 플랫폼·분석·거버넌스): 최근 30일 회사·정부 공식 AX 발표 7건 · 발표가 많은 곳: Snowflake 2건, Databricks 2건, Salesforce 2건"
   }
  ],
  "news": [
@@ -1215,6 +1164,34 @@
    "score": 4,
    "domains": [],
    "method": "파트너십"
+  },
+  {
+   "id": "59193dd92f",
+   "src": "salesforce",
+   "source": "Salesforce",
+   "kind": "company",
+   "date": "2026-12-14",
+   "title": "Salesforce and SharkNinja Pilot Real-Time AI Video and Voice Guidance on Agentforce",
+   "summary": "New pilot brings live video and voice guidance to SharkNinja’s mobile support assistant, helping customers set up their AutoBarista step by step using just their smartphone camera.",
+   "link": "https://www.salesforce.com/news/stories/sharkninja-agentforce-live-video-voice-guidance/",
+   "score": 3,
+   "domains": [
+    "CRM·고객"
+   ],
+   "method": "정책·규제"
+  },
+  {
+   "id": "ef287b396f",
+   "src": "nvidia",
+   "source": "NVIDIA",
+   "kind": "company",
+   "date": "2026-12-14",
+   "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+   "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]",
+   "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+   "score": 3,
+   "domains": [],
+   "method": "연구·보고서"
   },
   {
    "id": "2742f96807",
@@ -1491,73 +1468,17 @@
    "method": "기존 시스템에 내장"
   },
   {
-   "id": "574d73863e",
-   "src": "openai",
-   "source": "OpenAI",
-   "kind": "company",
-   "date": "2026-12-01",
-   "title": "OpenAI and AWS expand partnership at re:Invent",
-   "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-   "link": "https://openai.com/index/openai-aws-reinvent-2026",
-   "score": 3,
-   "domains": [
-    "보안·규제"
-   ],
-   "method": "파트너십"
-  },
-  {
-   "id": "5bb4e6ec63",
-   "src": "nvidia",
-   "source": "NVIDIA",
-   "kind": "company",
-   "date": "2026-12-01",
-   "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-   "summary": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]",
-   "link": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
-   "score": 3,
-   "domains": [
-    "보안·규제"
-   ],
-   "method": "파트너십"
-  },
-  {
-   "id": "b252e7c46f",
-   "src": "databricks",
-   "source": "Databricks",
-   "kind": "company",
-   "date": "2026-12-01",
-   "title": "Databricks wins five 2026 AWS Partner of the Year awards",
-   "summary": "Databricks, the Data and AI company, has been named a winner in five categories of...",
-   "link": "https://www.databricks.com/blog/databricks-wins-five-2026-aws-partner-year-awards",
-   "score": 3,
-   "domains": [],
-   "method": null
-  },
-  {
-   "id": "cdd9eee7cf",
-   "src": "amazon",
-   "source": "Amazon",
-   "kind": "company",
-   "date": "2026-12-01",
-   "title": "AWS and OpenAI partner to help enterprises secure, build, and scale AI",
-   "summary": "Collaboration between AWS and OpenAI will help customers move AI into production faster and more securely.",
-   "link": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai?utm_source=rss",
-   "score": 3,
-   "domains": [],
-   "method": "파트너십"
-  },
-  {
-   "id": "f81d90d3c9",
+   "id": "bcd216e45f",
    "src": "mckinsey",
    "source": "McKinsey",
    "kind": "research",
-   "date": "2026-12-01",
-   "title": "Agentic supply chain: A new operating model for a volatile world",
-   "summary": "Resilience doesn’t mean redundancy everywhere. Leaders can keep core operations lean, make structural moves to target the biggest risks, and use AI agents to act before shortages hit.",
-   "link": "https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world",
-   "score": 3,
+   "date": "2026-12-14",
+   "title": "State of Customer Care 2027: Leaders pull ahead in race to agentic value",
+   "summary": "McKinsey’s sixth State of Customer Care survey finds frontrunner companies are turning customer care AI into stronger economics, new ways of working, and better outcomes for customers.",
+   "link": "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
+   "score": 2,
    "domains": [
-    "ERP·백오피스",
+    "업무 도구",
     "AI 에이전트"
    ],
    "method": "연구·보고서"
@@ -1898,32 +1819,6 @@
    "title": "[관계부처 합동] 모두가 인공지능의 혜택을 누리고 있는가? 제2회 ｢인공지능 쟁점 공론화 시민토론회｣ 개최",
    "summary": "- 국가인공지능전략위, 과기정통부, 12월 3일 제2회 ｢인공지능 쟁점 공론화 시민토론회｣ 개최 - - 100명의 시민토론단과 민간 전문가, 관계기관 등이 함께 우리 사회의 인공지능 혜택 격차와 공정한 확산 방안을 논의 -",
    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188039",
-   "score": 1,
-   "domains": [],
-   "method": "정책·규제"
-  },
-  {
-   "id": "66a86a588d",
-   "src": "msit",
-   "source": "과학기술정보통신부",
-   "kind": "government",
-   "date": "2026-12-01",
-   "title": "인공지능 시대, 단순한 지식 전달을 넘어 혁신으로··· 미래 과학자를 길러내는 과학교사 30명 선정",
-   "summary": "",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188028",
-   "score": 1,
-   "domains": [],
-   "method": "정책·규제"
-  },
-  {
-   "id": "67ea536f47",
-   "src": "msit",
-   "source": "과학기술정보통신부",
-   "kind": "government",
-   "date": "2026-12-01",
-   "title": "인공지능의 핵심, 소프트웨어 대도약을 견인한 소프트웨어 산업 유공자 포상 수여",
-   "summary": "- 「2026 소프트웨어 주간」, ‘제27회 소프트웨어 산업인의 날’ 기념식 개최 - - 이 대통령, “소프트웨어는 인공지능 서비스를 구현하는 핵심 기반... 기술 사업화와 해외 진출, 핵심 인재 양성을 체계적으로 지원해 나갈 것\" -",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188025",
    "score": 1,
    "domains": [],
    "method": "정책·규제"
