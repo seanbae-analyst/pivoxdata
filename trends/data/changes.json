@@ -10587,6 +10587,204 @@
      }
     ]
    }
+  },
+  {
+   "date": "2026-12-16",
+   "key": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "subject": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "kind": "새 1위",
+   "tier": "big",
+   "score": 45,
+   "topic": "ai",
+   "headline": "Hugging Face 트렌딩 1위가 바뀌었습니다: deepseek‑ai/​DeepSeek‑V4.1‑Flash‑1214",
+   "card": {
+    "id": "ev-hf-trending",
+    "k": "빅 케이스 · 오픈 모델",
+    "big": "♥ 2,880",
+    "bl": "좋아요",
+    "title": "Hugging Face 트렌딩 1위가 바뀌었습니다: deepseek‑ai/​DeepSeek‑V4.1‑Flash‑1214",
+    "easy": "지금 가장 주목받는 오픈 AI 모델이 바뀌었어요.",
+    "body": "image‑text‑to‑text · 2026-12-12 공개. 직전 1위는 Qwen/​Qwen4‑35B‑A3B.",
+    "src": "Hugging Face 트렌딩 · 2026-12-16",
+    "viz": [
+     {
+      "kind": "rank",
+      "items": [
+       {
+        "name": "DeepSeek-V4.1-Flash-1214",
+        "value": 2493,
+        "label": "2.2만"
+       },
+       {
+        "name": "Qwen4-35B-A3B",
+        "value": 1758,
+        "label": "33만"
+       },
+       {
+        "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "value": 877.1,
+        "label": "1,212만"
+       },
+       {
+        "name": "Ideogram-4.6-dev",
+        "value": 862,
+        "label": "7,989"
+       },
+       {
+        "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "value": 789,
+        "label": "477만"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "key": "filing:orcl:2026Q4",
+   "subject": "filing:orcl",
+   "kind": "공시",
+   "tier": "small",
+   "score": 30,
+   "topic": "ai",
+   "headline": "Oracle, 2026년 4분기 설비투자 공시 — 1년 전보다 +156%",
+   "card": {
+    "id": "ch-filing-orcl",
+    "k": "자본",
+    "big": "$30.8B",
+    "bl": "Oracle 설비투자 · 2026년 4분기",
+    "title": "Oracle, 2026년 4분기 설비투자 공시 — 1년 전보다 +156%",
+    "easy": "Oracle 공시가 나왔어요 — 서버·칩·데이터센터 같은 설비에 석 달 동안 쓴 돈이에요.",
+    "body": "1년 전 같은 분기 $12.0B.",
+    "src": "SEC 공시 · Oracle",
+    "viz": [
+     {
+      "kind": "series",
+      "values": [
+       443000000,
+       413000000,
+       386000000,
+       349000000,
+       396000000,
+       433000000,
+       436000000,
+       568000000,
+       414000000,
+       717000000,
+       1062000000,
+       925000000,
+       1101000000,
+       1423000000,
+       1719000000,
+       2435000000,
+       2628000000,
+       1913000000,
+       1314000000,
+       1080000000,
+       1674000000,
+       2798000000,
+       2303000000,
+       3970000000,
+       5862000000,
+       9080000000,
+       8502000000,
+       12033000000,
+       18635000000,
+       16493000000,
+       28499000000,
+       30825000000
+      ],
+      "formats": [
+       "columns",
+       "area",
+       "line"
+      ]
+     },
+     {
+      "kind": "versus",
+      "from": 12033000000,
+      "to": 30825000000,
+      "fromText": "$12.0B",
+      "toText": "$30.8B",
+      "fromLabel": "2025년 4분기",
+      "toLabel": "2026년 4분기"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "key": "hftop:Comfy-Org/Wan-2.2:2026-12-16",
+   "subject": "hf:Comfy-Org/Wan-2.2",
+   "kind": "새로 진입",
+   "tier": "small",
+   "score": 18,
+   "topic": "ai",
+   "headline": "다운로드 상위 20에 새로: Comfy‑Org/​Wan‑2.2",
+   "card": {
+    "id": "ch-hftop",
+    "k": "오픈 모델",
+    "big": "1개",
+    "bl": "다운로드 상위 20에 새로 든 모델",
+    "title": "다운로드 상위 20에 새로: Comfy‑Org/​Wan‑2.2",
+    "easy": "많이 내려받는 오픈 AI 모델 상위 20위 안에 새 얼굴이 들어왔어요.",
+    "body": "Comfy‑Org/​Wan‑2.2(1,498만).",
+    "src": "Hugging Face 다운로드 상위 · 2026-12-16",
+    "viz": []
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "key": "hftr:ideogram-ai/Ideogram-4.6-dev:2026-12-16",
+   "subject": "hf:ideogram-ai/Ideogram-4.6-dev",
+   "kind": "새로 진입",
+   "tier": "small",
+   "score": 12,
+   "topic": "ai",
+   "headline": "트렌딩 상위 5에 새로: ideogram‑ai/​Ideogram‑4.6‑dev",
+   "card": {
+    "id": "ch-hftr",
+    "k": "오픈 모델",
+    "big": "4위",
+    "bl": "Hugging Face 트렌딩",
+    "title": "트렌딩 상위 5에 새로: ideogram‑ai/​Ideogram‑4.6‑dev",
+    "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
+    "body": "image‑to‑image · 2026-12-01 공개.",
+    "src": "Hugging Face 트렌딩 · 2026-12-16",
+    "viz": [
+     {
+      "kind": "rank",
+      "items": [
+       {
+        "name": "DeepSeek-V4.1-Flash-1214",
+        "value": 2493,
+        "label": "2.2만"
+       },
+       {
+        "name": "Qwen4-35B-A3B",
+        "value": 1758,
+        "label": "33만"
+       },
+       {
+        "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "value": 877.1,
+        "label": "1,212만"
+       },
+       {
+        "name": "Ideogram-4.6-dev",
+        "value": 862,
+        "label": "7,989"
+       },
+       {
+        "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "value": 789,
+        "label": "477만"
+       }
+      ]
+     }
+    ]
+   }
   }
  ]
 }
