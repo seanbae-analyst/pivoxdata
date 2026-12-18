@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17",
+ "built_at": "2026-12-18",
  "page": "https://data.pivoxquant.com/",
  "topics": [
   {
@@ -313,11 +313,11 @@
     {
      "id": "dom-all",
      "k": "IT 영역 · 한눈에",
-     "big": "108건",
+     "big": "113건",
      "bl": "최근 30일 회사·정부 공식 AX 발표 · 한 발표가 여러 영역에 들 수 있어요",
      "title": "발표가 가장 많은 IT 영역은 AI 에이전트",
      "easy": "",
-     "body": "AI 에이전트 59건 · 클라우드·인프라 25건 · 보안·규제 24건 · CRM·고객 12건 · 업무 도구 11건 · 데이터·분석 10건 · ERP·백오피스 6건",
+     "body": "AI 에이전트 64건 · 보안·규제 26건 · 클라우드·인프라 25건 · CRM·고객 11건 · 데이터·분석 11건 · 업무 도구 10건 · ERP·백오피스 6건",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -325,8 +325,13 @@
        "items": [
         {
          "name": "AI 에이전트",
-         "value": 59,
-         "label": "59건"
+         "value": 64,
+         "label": "64건"
+        },
+        {
+         "name": "보안·규제",
+         "value": 26,
+         "label": "26건"
         },
         {
          "name": "클라우드·인프라",
@@ -334,17 +339,12 @@
          "label": "25건"
         },
         {
-         "name": "보안·규제",
-         "value": 24,
-         "label": "24건"
-        },
-        {
          "name": "CRM·고객",
-         "value": 12,
-         "label": "12건"
+         "value": 11,
+         "label": "11건"
         },
         {
-         "name": "업무 도구",
+         "name": "데이터·분석",
          "value": 11,
          "label": "11건"
         }
@@ -355,11 +355,11 @@
     {
      "id": "dom-agents",
      "k": "IT 영역 · AI 에이전트",
-     "big": "59건",
+     "big": "64건",
      "bl": "최근 30일 공식 발표 · 스스로 일하는 AI·업무 자동화 이야기",
      "title": "AI 에이전트, McKinsey 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: 과학기술정보통신부 12/17 — ‘26년 디지털플랫폼 정책 포럼 및 자율기구 최종보고회 개최 · McKinsey 12/16 — Agents need master data management, and it needs them · Salesforce 12/16 — Agents at Work, at Home, and the Human Premium: Salesforce Leaders’ 2027 Predictions",
+     "body": "최근: 과학기술정보통신부 12/18 — 과기정통부, 「에이전틱 AI 커넥트 2026」 개최 · 과학기술정보통신부 12/18 — [관계부처 합동] 특허검색의 새로운 시대, 이제 인공지능에게 물어보세요 · Snowflake 12/17 — Ericsson and Snowflake: Unlock the Value of Telecom Data",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -367,8 +367,8 @@
        "items": [
         {
          "name": "McKinsey",
-         "value": 13,
-         "label": "13건"
+         "value": 14,
+         "label": "14건"
         },
         {
          "name": "Salesforce",
@@ -376,61 +376,19 @@
          "label": "10건"
         },
         {
-         "name": "OpenAI",
-         "value": 5,
-         "label": "5건"
-        },
-        {
-         "name": "Databricks",
-         "value": 5,
-         "label": "5건"
-        },
-        {
-         "name": "Snowflake",
-         "value": 5,
-         "label": "5건"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "dom-cloud",
-     "k": "IT 영역 · 클라우드·인프라",
-     "big": "25건",
-     "bl": "최근 30일 공식 발표 · 클라우드·데이터센터·칩·주권 AI 이야기",
-     "title": "클라우드·인프라, 과학기술정보통신부 발표가 가장 많아요",
-     "easy": "",
-     "body": "최근: 과학기술정보통신부 12/17 — 국민의 안전, 국산 인공지능 반도체가 24시간 지킨다 「국산 신경망 처리 장치 기반 인공지능 폐쇄회로 텔레비전 전환 성과보고회」 개최 · Snowflake 12/16 — Snowflake and Core42 Explore Sovereign Data Solutions in the UAE · Salesforce 12/16 — Salesforce Expands Marketing Cloud to Help CMOs Win with Humans and AI",
-     "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
-     "viz": [
-      {
-       "kind": "rank",
-       "items": [
-        {
          "name": "과학기술정보통신부",
          "value": 6,
          "label": "6건"
         },
         {
-         "name": "McKinsey",
+         "name": "Snowflake",
          "value": 6,
          "label": "6건"
         },
         {
-         "name": "Salesforce",
-         "value": 3,
-         "label": "3건"
-        },
-        {
-         "name": "Amazon",
-         "value": 2,
-         "label": "2건"
-        },
-        {
-         "name": "Snowflake",
-         "value": 1,
-         "label": "1건"
+         "name": "OpenAI",
+         "value": 5,
+         "label": "5건"
         }
        ]
       }
@@ -439,11 +397,11 @@
     {
      "id": "dom-security",
      "k": "IT 영역 · 보안·규제",
-     "big": "24건",
+     "big": "26건",
      "bl": "최근 30일 공식 발표 · AI 보안·안전·법·규제 이야기",
      "title": "보안·규제, 과학기술정보통신부 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: 과학기술정보통신부 12/17 — ‘26년 디지털플랫폼 정책 포럼 및 자율기구 최종보고회 개최 · 과학기술정보통신부 12/17 — 국민의 안전, 국산 인공지능 반도체가 24시간 지킨다 「국산 신경망 처리 장치 기반 인공지능 폐쇄회로 텔레비전 전환 성과보고회」 개최 · Snowflake 12/16 — Snowflake and Core42 Explore Sovereign Data Solutions in the UAE",
+     "body": "최근: 과학기술정보통신부 12/18 — 인공지능 기본법 제도개선 방안 공청회 개최 · 과학기술정보통신부 12/18 — 인공지능 학습을 통해 지자체의 재난‧안전 역량을 높이고, 도시정비사업 등 주민총회에 온라인으로 참여한다. · 과학기술정보통신부 12/18 — [관계부처 합동] 인공지능 시대에 맞춰 국가 사이버보안·개인정보 보호체계를 상시 예방, 능동 방어 중심으로 전환",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -451,8 +409,8 @@
        "items": [
         {
          "name": "과학기술정보통신부",
-         "value": 5,
-         "label": "5건"
+         "value": 8,
+         "label": "8건"
         },
         {
          "name": "SK텔레콤",
@@ -479,9 +437,51 @@
      ]
     },
     {
+     "id": "dom-cloud",
+     "k": "IT 영역 · 클라우드·인프라",
+     "big": "25건",
+     "bl": "최근 30일 공식 발표 · 클라우드·데이터센터·칩·주권 AI 이야기",
+     "title": "클라우드·인프라, McKinsey 발표가 가장 많아요",
+     "easy": "",
+     "body": "최근: McKinsey 12/17 — Beyond backup: The new economics of battery storage at AI data centers · 과학기술정보통신부 12/17 — 국민의 안전, 국산 인공지능 반도체가 24시간 지킨다 「국산 신경망 처리 장치 기반 인공지능 폐쇄회로 텔레비전 전환 성과보고회」 개최 · Snowflake 12/16 — Snowflake and Core42 Explore Sovereign Data Solutions in the UAE",
+     "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
+     "viz": [
+      {
+       "kind": "rank",
+       "items": [
+        {
+         "name": "McKinsey",
+         "value": 6,
+         "label": "6건"
+        },
+        {
+         "name": "과학기술정보통신부",
+         "value": 6,
+         "label": "6건"
+        },
+        {
+         "name": "Salesforce",
+         "value": 3,
+         "label": "3건"
+        },
+        {
+         "name": "Amazon",
+         "value": 2,
+         "label": "2건"
+        },
+        {
+         "name": "Snowflake",
+         "value": 1,
+         "label": "1건"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "id": "dom-crm",
      "k": "IT 영역 · CRM·고객",
-     "big": "12건",
+     "big": "11건",
      "bl": "최근 30일 공식 발표 · 영업·마케팅·고객 상담 이야기",
      "title": "CRM·고객, Salesforce 발표가 가장 많아요",
      "easy": "",
@@ -498,8 +498,8 @@
         },
         {
          "name": "Capgemini",
-         "value": 4,
-         "label": "4건"
+         "value": 3,
+         "label": "3건"
         },
         {
          "name": "McKinsey",
@@ -508,48 +508,6 @@
         },
         {
          "name": "OpenAI",
-         "value": 1,
-         "label": "1건"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "dom-work",
-     "k": "IT 영역 · 업무 도구",
-     "big": "11건",
-     "bl": "최근 30일 공식 발표 · 전 직원이 쓰는 AI 도구·협업 이야기",
-     "title": "업무 도구, McKinsey 발표가 가장 많아요",
-     "easy": "",
-     "body": "최근: McKinsey 12/14 — State of Customer Care 2027: Leaders pull ahead in race to agentic value · McKinsey 12/11 — The more AI can do, the more purpose matters · OpenAI 12/4 — Sierra completes 3 months of work in 2 days with Codex",
-     "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
-     "viz": [
-      {
-       "kind": "rank",
-       "items": [
-        {
-         "name": "McKinsey",
-         "value": 5,
-         "label": "5건"
-        },
-        {
-         "name": "OpenAI",
-         "value": 3,
-         "label": "3건"
-        },
-        {
-         "name": "과학기술정보통신부",
-         "value": 1,
-         "label": "1건"
-        },
-        {
-         "name": "Amazon",
-         "value": 1,
-         "label": "1건"
-        },
-        {
-         "name": "Google Cloud",
          "value": 1,
          "label": "1건"
         }
@@ -560,11 +518,11 @@
     {
      "id": "dom-data",
      "k": "IT 영역 · 데이터·분석",
-     "big": "10건",
+     "big": "11건",
      "bl": "최근 30일 공식 발표 · 데이터 플랫폼·분석·거버넌스 이야기",
      "title": "데이터·분석, Snowflake 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: McKinsey 12/16 — Agents need master data management, and it needs them · Snowflake 12/16 — Snowflake and Core42 Explore Sovereign Data Solutions in the UAE · 과학기술정보통신부 12/14 — 데이터와 클라우드로 여는 인공지능 혁신의 미래「2026 클라우드·데이터 진흥주간」 개막",
+     "body": "최근: Snowflake 12/17 — Ericsson and Snowflake: Unlock the Value of Telecom Data · McKinsey 12/16 — Agents need master data management, and it needs them · Snowflake 12/16 — Snowflake and Core42 Explore Sovereign Data Solutions in the UAE",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -572,8 +530,8 @@
        "items": [
         {
          "name": "Snowflake",
-         "value": 4,
-         "label": "4건"
+         "value": 5,
+         "label": "5건"
         },
         {
          "name": "Databricks",
@@ -592,6 +550,48 @@
         },
         {
          "name": "Salesforce",
+         "value": 1,
+         "label": "1건"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dom-work",
+     "k": "IT 영역 · 업무 도구",
+     "big": "10건",
+     "bl": "최근 30일 공식 발표 · 전 직원이 쓰는 AI 도구·협업 이야기",
+     "title": "업무 도구, McKinsey 발표가 가장 많아요",
+     "easy": "",
+     "body": "최근: McKinsey 12/14 — State of Customer Care 2027: Leaders pull ahead in race to agentic value · McKinsey 12/11 — The more AI can do, the more purpose matters · OpenAI 12/4 — Sierra completes 3 months of work in 2 days with Codex",
+     "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
+     "viz": [
+      {
+       "kind": "rank",
+       "items": [
+        {
+         "name": "McKinsey",
+         "value": 5,
+         "label": "5건"
+        },
+        {
+         "name": "OpenAI",
+         "value": 2,
+         "label": "2건"
+        },
+        {
+         "name": "과학기술정보통신부",
+         "value": 1,
+         "label": "1건"
+        },
+        {
+         "name": "Amazon",
+         "value": 1,
+         "label": "1건"
+        },
+        {
+         "name": "Google Cloud",
          "value": 1,
          "label": "1건"
         }
@@ -987,50 +987,70 @@
    }
   },
   {
-   "key": "hftr:ACE-Music/ACE-Music-V1-Flash:2026-12-17",
-   "subject": "hf:ACE-Music/ACE-Music-V1-Flash",
+   "key": "hftop:Alibaba-NLP/gte-multilingual-base:2026-12-18",
+   "subject": "hf:Alibaba-NLP/gte-multilingual-base",
+   "kind": "새로 진입",
+   "tier": "small",
+   "score": 18,
+   "topic": "ai",
+   "headline": "다운로드 상위 20에 새로: Alibaba‑NLP/​gte‑multilingual‑base",
+   "card": {
+    "id": "ch-hftop",
+    "k": "오픈 모델",
+    "big": "1개",
+    "bl": "다운로드 상위 20에 새로 든 모델",
+    "title": "다운로드 상위 20에 새로: Alibaba‑NLP/​gte‑multilingual‑base",
+    "easy": "많이 내려받는 오픈 AI 모델 상위 20위 안에 새 얼굴이 들어왔어요.",
+    "body": "Alibaba‑NLP/​gte‑multilingual‑base(1,487만).",
+    "src": "Hugging Face 다운로드 상위 · 2026-12-18",
+    "viz": []
+   }
+  },
+  {
+   "key": "hftr:mistralai/NemoChonk-Nano-95B-A7B-Preview:2026-12-18",
+   "subject": "hf:mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "kind": "새로 진입",
    "tier": "small",
    "score": 12,
    "topic": "ai",
-   "headline": "트렌딩 상위 5에 새로: ACE‑Music/​ACE‑Music‑V1‑Flash",
+   "headline": "트렌딩 상위 5에 새로: mistralai/​NemoChonk‑Nano‑95B‑A7B‑Preview",
    "card": {
     "id": "ch-hftr",
     "k": "오픈 모델",
-    "big": "4위",
+    "big": "3위",
     "bl": "Hugging Face 트렌딩",
-    "title": "트렌딩 상위 5에 새로: ACE‑Music/​ACE‑Music‑V1‑Flash",
+    "title": "트렌딩 상위 5에 새로: mistralai/​NemoChonk‑Nano‑95B‑A7B‑Preview",
     "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
-    "body": "text‑to‑audio · 2026-12-11 공개.",
-    "src": "Hugging Face 트렌딩 · 2026-12-17",
+    "body": "2026-12-16 공개.",
+    "src": "Hugging Face 트렌딩 · 2026-12-18",
     "viz": [
      {
       "kind": "rank",
       "items": [
        {
         "name": "DeepSeek-V4.1-Flash-1214",
-        "value": 2831,
-        "label": "4.5만"
+        "value": 3024,
+        "label": "6.7만"
        },
        {
         "name": "Qwen4-35B-A3B",
-        "value": 1565,
-        "label": "36만"
+        "value": 1429,
+        "label": "38만"
        },
        {
-        "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-        "value": 824.6,
-        "label": "1,302만"
+        "name": "NemoChonk-Nano-95B-A7B-Preview",
+        "value": 934,
+        "label": "0"
        },
        {
         "name": "ACE-Music-V1-Flash",
-        "value": 750,
-        "label": "7,849"
+        "value": 816,
+        "label": "9,008"
        },
        {
         "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "value": 728,
-        "label": "504만"
+        "value": 704,
+        "label": "548만"
        }
       ]
      }
@@ -1117,32 +1137,32 @@
   {
    "group": "domain",
    "id": "dom-agents",
-   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 59건 · 발표가 많은 곳: McKinsey 13건, Salesforce 10건, OpenAI 5건"
-  },
-  {
-   "group": "domain",
-   "id": "dom-cloud",
-   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 25건 · 발표가 많은 곳: 과학기술정보통신부 6건, McKinsey 6건, Salesforce 3건"
+   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 64건 · 발표가 많은 곳: McKinsey 14건, Salesforce 10건, 과학기술정보통신부 6건"
   },
   {
    "group": "domain",
    "id": "dom-security",
-   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 24건 · 발표가 많은 곳: 과학기술정보통신부 5건, SK텔레콤 2건, Salesforce 2건"
+   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 26건 · 발표가 많은 곳: 과학기술정보통신부 8건, SK텔레콤 2건, Salesforce 2건"
+  },
+  {
+   "group": "domain",
+   "id": "dom-cloud",
+   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 25건 · 발표가 많은 곳: McKinsey 6건, 과학기술정보통신부 6건, Salesforce 3건"
   },
   {
    "group": "domain",
    "id": "dom-crm",
-   "text": "IT 영역 CRM·고객(영업·마케팅·고객 상담): 최근 30일 회사·정부 공식 AX 발표 12건 · 발표가 많은 곳: Salesforce 4건, Capgemini 4건, McKinsey 3건"
-  },
-  {
-   "group": "domain",
-   "id": "dom-work",
-   "text": "IT 영역 업무 도구(전 직원이 쓰는 AI 도구·협업): 최근 30일 회사·정부 공식 AX 발표 11건 · 발표가 많은 곳: McKinsey 5건, OpenAI 3건, 과학기술정보통신부 1건"
+   "text": "IT 영역 CRM·고객(영업·마케팅·고객 상담): 최근 30일 회사·정부 공식 AX 발표 11건 · 발표가 많은 곳: Salesforce 4건, Capgemini 3건, McKinsey 3건"
   },
   {
    "group": "domain",
    "id": "dom-data",
-   "text": "IT 영역 데이터·분석(데이터 플랫폼·분석·거버넌스): 최근 30일 회사·정부 공식 AX 발표 10건 · 발표가 많은 곳: Snowflake 4건, Databricks 3건, McKinsey 1건"
+   "text": "IT 영역 데이터·분석(데이터 플랫폼·분석·거버넌스): 최근 30일 회사·정부 공식 AX 발표 11건 · 발표가 많은 곳: Snowflake 5건, Databricks 3건, McKinsey 1건"
+  },
+  {
+   "group": "domain",
+   "id": "dom-work",
+   "text": "IT 영역 업무 도구(전 직원이 쓰는 AI 도구·협업): 최근 30일 회사·정부 공식 AX 발표 10건 · 발표가 많은 곳: McKinsey 5건, OpenAI 2건, 과학기술정보통신부 1건"
   },
   {
    "group": "domain",
@@ -1167,6 +1187,64 @@
     "보안·규제"
    ],
    "method": "파트너십"
+  },
+  {
+   "id": "f196f33c44",
+   "src": "mckinsey",
+   "source": "McKinsey",
+   "kind": "research",
+   "date": "2026-12-17",
+   "title": "From muscle to momentum: The velocity premium in synergy realization",
+   "summary": "Ambition sets the ceiling on synergy value, but speed determines how much of it is reached. Our latest research shows what the fastest acquirers do differently, and where AI can help.",
+   "link": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/from-muscle-to-momentum-the-velocity-premium-in-synergy-realization",
+   "score": 5,
+   "domains": [],
+   "method": "인수"
+  },
+  {
+   "id": "602265bf7d",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-18",
+   "title": "인공지능 기본법 제도개선 방안 공청회 개최",
+   "summary": "- 학계·산업계·시민사회 전문가 49인이 참여한 “AI기본법 제도개선 연구반”, 49차례 논의 거쳐 단일안 마련 - - ▴병원·은행·채용기업 등 ‘운용자’ 고지 의무 신설, ▴기업은 역할에 맞는 의무만 부담, ▴딥페이크 표시 강화, ▴고성능 AI 중대사고 보고 의무 신설, ▴중소기업 이행 지원 강화 등 합리적인 제도 정비‧개선 방안 도출 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188116",
+   "score": 4,
+   "domains": [
+    "보안·규제"
+   ],
+   "method": "정책·규제"
+  },
+  {
+   "id": "9791a86d30",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-18",
+   "title": "인공지능 학습을 통해 지자체의 재난‧안전 역량을 높이고, 도시정비사업 등 주민총회에 온라인으로 참여한다.",
+   "summary": "- 과기정통부, 제3차 정보통신기술 규제 유예제도 신속처리 전문위원회 개최 - - 인공지능 관제 및 도시 및 소규모주택 정비사업 분야 실증특례 5건 신속처리 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188121",
+   "score": 4,
+   "domains": [
+    "보안·규제"
+   ],
+   "method": "정책·규제"
+  },
+  {
+   "id": "ed35627093",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-18",
+   "title": "[관계부처 합동] 인공지능 시대에 맞춰 국가 사이버보안·개인정보 보호체계를 상시 예방, 능동 방어 중심으로 전환",
+   "summary": "- 관계부처 합동 「선제적·회복력 중심 사이버보안·개인정보보호 종합대책」 발표 -- AI 공격에 AI로 대응, 정기점검에서 상시 위험관리로 전환 -해킹에도 대규모 개인정보 유출과 피해 확산을 막는 능동방어 체계 구축 -유출정보 불법 거래 차단부터 국민 피해 회복까지 원스톱 지원 - 기관장·CEO와 소관부처의 책임 강화, 기업의 자발적 예방투자 촉진 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188118",
+   "score": 4,
+   "domains": [
+    "보안·규제"
+   ],
+   "method": "투자"
   },
   {
    "id": "e46f2e5d82",
@@ -1407,34 +1485,6 @@
    "method": "투자"
   },
   {
-   "id": "1422c37a01",
-   "src": "msit",
-   "source": "과학기술정보통신부",
-   "kind": "government",
-   "date": "2026-12-04",
-   "title": "과기정통부, 인공지능 대리인 사업자 및 이음터·통신사와 간담회 개최",
-   "summary": "- 서비스 혁신 촉진과 이용자 보호를 위한 ‘협력’ 필요성에 공감 - - 협의체 지속 운영하며, 국내외 사례 검토 및 실태점검 통해 협력방안 구체화 계획 -",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188049",
-   "score": 3,
-   "domains": [],
-   "method": "파트너십"
-  },
-  {
-   "id": "7b65940a0e",
-   "src": "databricks",
-   "source": "Databricks",
-   "kind": "company",
-   "date": "2026-12-04",
-   "title": "How partners use Lakebase Postgres branching on Azure Databricks",
-   "summary": "Lakebase branching gives partners a safe way to build and debug AI agents on real customer data...",
-   "link": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
-   "score": 3,
-   "domains": [
-    "AI 에이전트"
-   ],
-   "method": null
-  },
-  {
    "id": "0d209b3909",
    "src": "mckinsey",
    "source": "McKinsey",
@@ -1464,6 +1514,49 @@
    "method": "연구·보고서"
   },
   {
+   "id": "0a07b49d9c",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-18",
+   "title": "과기정통부, 「에이전틱 AI 커넥트 2026」 개최",
+   "summary": "- 올 한 해 에이전틱 AI 민·관 협력 성과 공유 및 에이전틱 AI 혁신 유공 부총리 표창 수여 - - 2027년 AI 에이전트 오픈랩 운영 및 AI 에이전트 커머스·결제 실증 본격 추진 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188117",
+   "score": 1,
+   "domains": [
+    "AI 에이전트"
+   ],
+   "method": "파트너십"
+  },
+  {
+   "id": "11e0122e28",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-18",
+   "title": "인공지능으로 국민의 일상을 편리하게, 「공공 인공지능 전환·인공지능 민생 10대 사업 성과공유회」 개최",
+   "summary": "- 과기정통부, 20개 부처가 함께 추진한 공공 인공지능 혁신 성과 공유 - - 부총리 표창 수여, 우수성과 발표 및 서비스 시연관 운영 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188120",
+   "score": 1,
+   "domains": [],
+   "method": "정책·규제"
+  },
+  {
+   "id": "9a3da77a40",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-18",
+   "title": "[관계부처 합동] 특허검색의 새로운 시대, 이제 인공지능에게 물어보세요",
+   "summary": "지식재산처, KIPRIS 최초 AI 서비스 「Easy 특허정보 Agent」 12월 18일 개통 - 공공 AX 프로젝트로 개발・일상적 언어로 검색하고, 대화형 설명으로 특허정보 문턱 낮춰",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188119",
+   "score": 1,
+   "domains": [
+    "AI 에이전트"
+   ],
+   "method": "정책·규제"
+  },
+  {
    "id": "55223bf56d",
    "src": "msit",
    "source": "과학기술정보통신부",
@@ -1477,6 +1570,19 @@
     "보안·규제",
     "AI 에이전트"
    ],
+   "method": "정책·규제"
+  },
+  {
+   "id": "e05cf750f0",
+   "src": "ukgov",
+   "source": "영국 정부",
+   "kind": "government",
+   "date": "2026-12-17",
+   "title": "New medicines could reach patients faster as Prime Minister puts AI to work on drug discovery",
+   "summary": "New package brings together the UK's world-class strengths in life sciences and AI to help speed up drug discovery",
+   "link": "https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery",
+   "score": 1,
+   "domains": [],
    "method": "정책·규제"
   },
   {
@@ -1734,32 +1840,6 @@
    "score": 1,
    "domains": [],
    "method": "정책·규제"
-  },
-  {
-   "id": "c3302751aa",
-   "src": "msit",
-   "source": "과학기술정보통신부",
-   "kind": "government",
-   "date": "2026-12-04",
-   "title": "류제명 제2차관, 폴란드 하원 인공지능 및 알고리즘 투명성 상설소위원회 의원단 면담",
-   "summary": "",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188048",
-   "score": 1,
-   "domains": [],
-   "method": "정책·규제"
-  },
-  {
-   "id": "c8ed4045cb",
-   "src": "msit",
-   "source": "과학기술정보통신부",
-   "kind": "government",
-   "date": "2026-12-04",
-   "title": "초·중등학교에서 대학까지, 과기정통부·교육부가 인공지능 인재양성을 뒷받침합니다",
-   "summary": "- 인공지능 인재양성 협력 전담팀 제2차 회의 개최 - -「학교현장 생성형 인공지능 활용 안내서」 마련 현황 점검, 대학 간 교육·연구 협력방안 논의,「국가 인공지능 인재양성 전략(안)」 방향 논의 -",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188050",
-   "score": 1,
-   "domains": [],
-   "method": "파트너십"
   }
  ]
 }

@@ -10837,6 +10837,79 @@
      }
     ]
    }
+  },
+  {
+   "date": "2026-12-18",
+   "key": "hftop:Alibaba-NLP/gte-multilingual-base:2026-12-18",
+   "subject": "hf:Alibaba-NLP/gte-multilingual-base",
+   "kind": "새로 진입",
+   "tier": "small",
+   "score": 18,
+   "topic": "ai",
+   "headline": "다운로드 상위 20에 새로: Alibaba‑NLP/​gte‑multilingual‑base",
+   "card": {
+    "id": "ch-hftop",
+    "k": "오픈 모델",
+    "big": "1개",
+    "bl": "다운로드 상위 20에 새로 든 모델",
+    "title": "다운로드 상위 20에 새로: Alibaba‑NLP/​gte‑multilingual‑base",
+    "easy": "많이 내려받는 오픈 AI 모델 상위 20위 안에 새 얼굴이 들어왔어요.",
+    "body": "Alibaba‑NLP/​gte‑multilingual‑base(1,487만).",
+    "src": "Hugging Face 다운로드 상위 · 2026-12-18",
+    "viz": []
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "key": "hftr:mistralai/NemoChonk-Nano-95B-A7B-Preview:2026-12-18",
+   "subject": "hf:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "kind": "새로 진입",
+   "tier": "small",
+   "score": 12,
+   "topic": "ai",
+   "headline": "트렌딩 상위 5에 새로: mistralai/​NemoChonk‑Nano‑95B‑A7B‑Preview",
+   "card": {
+    "id": "ch-hftr",
+    "k": "오픈 모델",
+    "big": "3위",
+    "bl": "Hugging Face 트렌딩",
+    "title": "트렌딩 상위 5에 새로: mistralai/​NemoChonk‑Nano‑95B‑A7B‑Preview",
+    "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
+    "body": "2026-12-16 공개.",
+    "src": "Hugging Face 트렌딩 · 2026-12-18",
+    "viz": [
+     {
+      "kind": "rank",
+      "items": [
+       {
+        "name": "DeepSeek-V4.1-Flash-1214",
+        "value": 3024,
+        "label": "6.7만"
+       },
+       {
+        "name": "Qwen4-35B-A3B",
+        "value": 1429,
+        "label": "38만"
+       },
+       {
+        "name": "NemoChonk-Nano-95B-A7B-Preview",
+        "value": 934,
+        "label": "0"
+       },
+       {
+        "name": "ACE-Music-V1-Flash",
+        "value": 816,
+        "label": "9,008"
+       },
+       {
+        "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "value": 704,
+        "label": "548만"
+       }
+      ]
+     }
+    ]
+   }
   }
  ]
 }
