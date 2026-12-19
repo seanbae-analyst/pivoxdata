@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18",
+ "built_at": "2026-12-19",
  "page": "https://data.pivoxquant.com/",
  "topics": [
   {
@@ -313,11 +313,11 @@
     {
      "id": "dom-all",
      "k": "IT 영역 · 한눈에",
-     "big": "113건",
+     "big": "110건",
      "bl": "최근 30일 회사·정부 공식 AX 발표 · 한 발표가 여러 영역에 들 수 있어요",
      "title": "발표가 가장 많은 IT 영역은 AI 에이전트",
      "easy": "",
-     "body": "AI 에이전트 64건 · 보안·규제 26건 · 클라우드·인프라 25건 · CRM·고객 11건 · 데이터·분석 11건 · 업무 도구 10건 · ERP·백오피스 6건",
+     "body": "AI 에이전트 62건 · 클라우드·인프라 25건 · 보안·규제 25건 · CRM·고객 11건 · 데이터·분석 11건 · 업무 도구 9건 · ERP·백오피스 6건",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -325,16 +325,16 @@
        "items": [
         {
          "name": "AI 에이전트",
-         "value": 64,
-         "label": "64건"
-        },
-        {
-         "name": "보안·규제",
-         "value": 26,
-         "label": "26건"
+         "value": 62,
+         "label": "62건"
         },
         {
          "name": "클라우드·인프라",
+         "value": 25,
+         "label": "25건"
+        },
+        {
+         "name": "보안·규제",
          "value": 25,
          "label": "25건"
         },
@@ -355,7 +355,7 @@
     {
      "id": "dom-agents",
      "k": "IT 영역 · AI 에이전트",
-     "big": "64건",
+     "big": "62건",
      "bl": "최근 30일 공식 발표 · 스스로 일하는 AI·업무 자동화 이야기",
      "title": "AI 에이전트, McKinsey 발표가 가장 많아요",
      "easy": "",
@@ -367,8 +367,8 @@
        "items": [
         {
          "name": "McKinsey",
-         "value": 14,
-         "label": "14건"
+         "value": 13,
+         "label": "13건"
         },
         {
          "name": "Salesforce",
@@ -382,55 +382,13 @@
         },
         {
          "name": "Snowflake",
-         "value": 6,
-         "label": "6건"
+         "value": 5,
+         "label": "5건"
         },
         {
          "name": "OpenAI",
          "value": 5,
          "label": "5건"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "dom-security",
-     "k": "IT 영역 · 보안·규제",
-     "big": "26건",
-     "bl": "최근 30일 공식 발표 · AI 보안·안전·법·규제 이야기",
-     "title": "보안·규제, 과학기술정보통신부 발표가 가장 많아요",
-     "easy": "",
-     "body": "최근: 과학기술정보통신부 12/18 — 인공지능 기본법 제도개선 방안 공청회 개최 · 과학기술정보통신부 12/18 — 인공지능 학습을 통해 지자체의 재난‧안전 역량을 높이고, 도시정비사업 등 주민총회에 온라인으로 참여한다. · 과학기술정보통신부 12/18 — [관계부처 합동] 인공지능 시대에 맞춰 국가 사이버보안·개인정보 보호체계를 상시 예방, 능동 방어 중심으로 전환",
-     "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
-     "viz": [
-      {
-       "kind": "rank",
-       "items": [
-        {
-         "name": "과학기술정보통신부",
-         "value": 8,
-         "label": "8건"
-        },
-        {
-         "name": "SK텔레콤",
-         "value": 2,
-         "label": "2건"
-        },
-        {
-         "name": "Salesforce",
-         "value": 2,
-         "label": "2건"
-        },
-        {
-         "name": "Microsoft",
-         "value": 2,
-         "label": "2건"
-        },
-        {
-         "name": "McKinsey",
-         "value": 2,
-         "label": "2건"
         }
        ]
       }
@@ -473,6 +431,48 @@
          "name": "Snowflake",
          "value": 1,
          "label": "1건"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dom-security",
+     "k": "IT 영역 · 보안·규제",
+     "big": "25건",
+     "bl": "최근 30일 공식 발표 · AI 보안·안전·법·규제 이야기",
+     "title": "보안·규제, 과학기술정보통신부 발표가 가장 많아요",
+     "easy": "",
+     "body": "최근: 과학기술정보통신부 12/18 — 인공지능 기본법 제도개선 방안 공청회 개최 · 과학기술정보통신부 12/18 — 인공지능 학습을 통해 지자체의 재난‧안전 역량을 높이고, 도시정비사업 등 주민총회에 온라인으로 참여한다. · 과학기술정보통신부 12/18 — [관계부처 합동] 인공지능 시대에 맞춰 국가 사이버보안·개인정보 보호체계를 상시 예방, 능동 방어 중심으로 전환",
+     "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
+     "viz": [
+      {
+       "kind": "rank",
+       "items": [
+        {
+         "name": "과학기술정보통신부",
+         "value": 8,
+         "label": "8건"
+        },
+        {
+         "name": "SK텔레콤",
+         "value": 2,
+         "label": "2건"
+        },
+        {
+         "name": "Salesforce",
+         "value": 2,
+         "label": "2건"
+        },
+        {
+         "name": "Microsoft",
+         "value": 2,
+         "label": "2건"
+        },
+        {
+         "name": "McKinsey",
+         "value": 2,
+         "label": "2건"
         }
        ]
       }
@@ -560,11 +560,11 @@
     {
      "id": "dom-work",
      "k": "IT 영역 · 업무 도구",
-     "big": "10건",
+     "big": "9건",
      "bl": "최근 30일 공식 발표 · 전 직원이 쓰는 AI 도구·협업 이야기",
      "title": "업무 도구, McKinsey 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: McKinsey 12/14 — State of Customer Care 2027: Leaders pull ahead in race to agentic value · McKinsey 12/11 — The more AI can do, the more purpose matters · OpenAI 12/4 — Sierra completes 3 months of work in 2 days with Codex",
+     "body": "최근: Capgemini 12/18 — How AI can help HR teams be more human · McKinsey 12/14 — State of Customer Care 2027: Leaders pull ahead in race to agentic value · McKinsey 12/11 — The more AI can do, the more purpose matters",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -572,13 +572,18 @@
        "items": [
         {
          "name": "McKinsey",
-         "value": 5,
-         "label": "5건"
+         "value": 4,
+         "label": "4건"
         },
         {
          "name": "OpenAI",
          "value": 2,
          "label": "2건"
+        },
+        {
+         "name": "Capgemini",
+         "value": 1,
+         "label": "1건"
         },
         {
          "name": "과학기술정보통신부",
@@ -587,11 +592,6 @@
         },
         {
          "name": "Amazon",
-         "value": 1,
-         "label": "1건"
-        },
-        {
-         "name": "Google Cloud",
          "value": 1,
          "label": "1건"
         }
@@ -987,70 +987,50 @@
    }
   },
   {
-   "key": "hftop:Alibaba-NLP/gte-multilingual-base:2026-12-18",
-   "subject": "hf:Alibaba-NLP/gte-multilingual-base",
-   "kind": "새로 진입",
-   "tier": "small",
-   "score": 18,
-   "topic": "ai",
-   "headline": "다운로드 상위 20에 새로: Alibaba‑NLP/​gte‑multilingual‑base",
-   "card": {
-    "id": "ch-hftop",
-    "k": "오픈 모델",
-    "big": "1개",
-    "bl": "다운로드 상위 20에 새로 든 모델",
-    "title": "다운로드 상위 20에 새로: Alibaba‑NLP/​gte‑multilingual‑base",
-    "easy": "많이 내려받는 오픈 AI 모델 상위 20위 안에 새 얼굴이 들어왔어요.",
-    "body": "Alibaba‑NLP/​gte‑multilingual‑base(1,487만).",
-    "src": "Hugging Face 다운로드 상위 · 2026-12-18",
-    "viz": []
-   }
-  },
-  {
-   "key": "hftr:mistralai/NemoChonk-Nano-95B-A7B-Preview:2026-12-18",
-   "subject": "hf:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "key": "hftr:AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF:2026-12-19",
+   "subject": "hf:AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "kind": "새로 진입",
    "tier": "small",
    "score": 12,
    "topic": "ai",
-   "headline": "트렌딩 상위 5에 새로: mistralai/​NemoChonk‑Nano‑95B‑A7B‑Preview",
+   "headline": "트렌딩 상위 5에 새로: AtomicChat/​Qwen4‑35B‑A3B‑Uncensored‑GGUF",
    "card": {
     "id": "ch-hftr",
     "k": "오픈 모델",
-    "big": "3위",
+    "big": "5위",
     "bl": "Hugging Face 트렌딩",
-    "title": "트렌딩 상위 5에 새로: mistralai/​NemoChonk‑Nano‑95B‑A7B‑Preview",
+    "title": "트렌딩 상위 5에 새로: AtomicChat/​Qwen4‑35B‑A3B‑Uncensored‑GGUF",
     "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
-    "body": "2026-12-16 공개.",
-    "src": "Hugging Face 트렌딩 · 2026-12-18",
+    "body": "image‑text‑to‑text · 2026-12-04 공개.",
+    "src": "Hugging Face 트렌딩 · 2026-12-19",
     "viz": [
      {
       "kind": "rank",
       "items": [
        {
         "name": "DeepSeek-V4.1-Flash-1214",
-        "value": 3024,
-        "label": "6.7만"
-       },
-       {
-        "name": "Qwen4-35B-A3B",
-        "value": 1429,
-        "label": "38만"
+        "value": 3177,
+        "label": "9.0만"
        },
        {
         "name": "NemoChonk-Nano-95B-A7B-Preview",
-        "value": 934,
-        "label": "0"
+        "value": 1394,
+        "label": "6,081"
+       },
+       {
+        "name": "Qwen4-35B-A3B",
+        "value": 1225,
+        "label": "40만"
        },
        {
         "name": "ACE-Music-V1-Flash",
-        "value": 816,
-        "label": "9,008"
+        "value": 661,
+        "label": "9,944"
        },
        {
-        "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "value": 704,
-        "label": "548만"
+        "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "value": 534.8,
+        "label": "1,454만"
        }
       ]
      }
@@ -1137,17 +1117,17 @@
   {
    "group": "domain",
    "id": "dom-agents",
-   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 64건 · 발표가 많은 곳: McKinsey 14건, Salesforce 10건, 과학기술정보통신부 6건"
-  },
-  {
-   "group": "domain",
-   "id": "dom-security",
-   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 26건 · 발표가 많은 곳: 과학기술정보통신부 8건, SK텔레콤 2건, Salesforce 2건"
+   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 62건 · 발표가 많은 곳: McKinsey 13건, Salesforce 10건, 과학기술정보통신부 6건"
   },
   {
    "group": "domain",
    "id": "dom-cloud",
    "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 25건 · 발표가 많은 곳: McKinsey 6건, 과학기술정보통신부 6건, Salesforce 3건"
+  },
+  {
+   "group": "domain",
+   "id": "dom-security",
+   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 25건 · 발표가 많은 곳: 과학기술정보통신부 8건, SK텔레콤 2건, Salesforce 2건"
   },
   {
    "group": "domain",
@@ -1162,7 +1142,7 @@
   {
    "group": "domain",
    "id": "dom-work",
-   "text": "IT 영역 업무 도구(전 직원이 쓰는 AI 도구·협업): 최근 30일 회사·정부 공식 AX 발표 10건 · 발표가 많은 곳: McKinsey 5건, OpenAI 2건, 과학기술정보통신부 1건"
+   "text": "IT 영역 업무 도구(전 직원이 쓰는 AI 도구·협업): 최근 30일 회사·정부 공식 AX 발표 9건 · 발표가 많은 곳: McKinsey 4건, OpenAI 2건, Capgemini 1건"
   },
   {
    "group": "domain",
