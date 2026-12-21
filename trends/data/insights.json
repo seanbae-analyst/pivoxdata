@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-20",
+ "built_at": "2026-12-21",
  "page": "https://data.pivoxquant.com/",
  "topics": [
   {
@@ -313,11 +313,11 @@
     {
      "id": "dom-all",
      "k": "IT 영역 · 한눈에",
-     "big": "105건",
+     "big": "108건",
      "bl": "최근 30일 회사·정부 공식 AX 발표 · 한 발표가 여러 영역에 들 수 있어요",
      "title": "발표가 가장 많은 IT 영역은 AI 에이전트",
      "easy": "",
-     "body": "AI 에이전트 62건 · 보안·규제 24건 · 클라우드·인프라 22건 · CRM·고객 11건 · 데이터·분석 11건 · 업무 도구 9건 · ERP·백오피스 4건",
+     "body": "AI 에이전트 63건 · 보안·규제 25건 · 클라우드·인프라 23건 · CRM·고객 12건 · 데이터·분석 11건 · 업무 도구 10건 · ERP·백오피스 4건",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -325,23 +325,23 @@
        "items": [
         {
          "name": "AI 에이전트",
-         "value": 62,
-         "label": "62건"
+         "value": 63,
+         "label": "63건"
         },
         {
          "name": "보안·규제",
-         "value": 24,
-         "label": "24건"
+         "value": 25,
+         "label": "25건"
         },
         {
          "name": "클라우드·인프라",
-         "value": 22,
-         "label": "22건"
+         "value": 23,
+         "label": "23건"
         },
         {
          "name": "CRM·고객",
-         "value": 11,
-         "label": "11건"
+         "value": 12,
+         "label": "12건"
         },
         {
          "name": "데이터·분석",
@@ -355,11 +355,11 @@
     {
      "id": "dom-agents",
      "k": "IT 영역 · AI 에이전트",
-     "big": "62건",
+     "big": "63건",
      "bl": "최근 30일 공식 발표 · 스스로 일하는 AI·업무 자동화 이야기",
      "title": "AI 에이전트, McKinsey 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: 과학기술정보통신부 12/18 — 과기정통부, 「에이전틱 AI 커넥트 2026」 개최 · 과학기술정보통신부 12/18 — [관계부처 합동] 특허검색의 새로운 시대, 이제 인공지능에게 물어보세요 · Snowflake 12/17 — Ericsson and Snowflake: Unlock the Value of Telecom Data",
+     "body": "최근: Capgemini 12/21 — What agentic AI could change about employee and customer support · 과학기술정보통신부 12/18 — 과기정통부, 「에이전틱 AI 커넥트 2026」 개최 · 과학기술정보통신부 12/18 — [관계부처 합동] 특허검색의 새로운 시대, 이제 인공지능에게 물어보세요",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -381,12 +381,12 @@
          "label": "6건"
         },
         {
-         "name": "Snowflake",
+         "name": "Capgemini",
          "value": 5,
          "label": "5건"
         },
         {
-         "name": "OpenAI",
+         "name": "Snowflake",
          "value": 5,
          "label": "5건"
         }
@@ -397,11 +397,11 @@
     {
      "id": "dom-security",
      "k": "IT 영역 · 보안·규제",
-     "big": "24건",
+     "big": "25건",
      "bl": "최근 30일 공식 발표 · AI 보안·안전·법·규제 이야기",
      "title": "보안·규제, 과학기술정보통신부 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: 과학기술정보통신부 12/18 — 인공지능 기본법 제도개선 방안 공청회 개최 · 과학기술정보통신부 12/18 — 인공지능 학습을 통해 지자체의 재난‧안전 역량을 높이고, 도시정비사업 등 주민총회에 온라인으로 참여한다. · 과학기술정보통신부 12/18 — [관계부처 합동] 인공지능 시대에 맞춰 국가 사이버보안·개인정보 보호체계를 상시 예방, 능동 방어 중심으로 전환",
+     "body": "최근: 과학기술정보통신부 12/18 — 인공지능 기본법 제도개선 방안 공청회 개최 · 과학기술정보통신부 12/18 — 인공지능 학습을 통해 지자체의 재난‧안전 역량을 높이고, 도시정비사업 등 주민총회에 온라인으로 참여한다. · 과학기술정보통신부 12/18 — 피지컬 AI 얼라이언스, 민관 협력의 결실을 넘어 산업 현장 혁신 본격화",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -409,8 +409,8 @@
        "items": [
         {
          "name": "과학기술정보통신부",
-         "value": 8,
-         "label": "8건"
+         "value": 9,
+         "label": "9건"
         },
         {
          "name": "SK텔레콤",
@@ -439,11 +439,11 @@
     {
      "id": "dom-cloud",
      "k": "IT 영역 · 클라우드·인프라",
-     "big": "22건",
+     "big": "23건",
      "bl": "최근 30일 공식 발표 · 클라우드·데이터센터·칩·주권 AI 이야기",
      "title": "클라우드·인프라, McKinsey 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: McKinsey 12/17 — Beyond backup: The new economics of battery storage at AI data centers · 과학기술정보통신부 12/17 — 국민의 안전, 국산 인공지능 반도체가 24시간 지킨다 「국산 신경망 처리 장치 기반 인공지능 폐쇄회로 텔레비전 전환 성과보고회」 개최 · Snowflake 12/16 — Snowflake and Core42 Explore Sovereign Data Solutions in the UAE",
+     "body": "최근: 영국 정부 12/20 — UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine · McKinsey 12/17 — Beyond backup: The new economics of battery storage at AI data centers · 과학기술정보통신부 12/17 — 국민의 안전, 국산 인공지능 반도체가 24시간 지킨다 「국산 신경망 처리 장치 기반 인공지능 폐쇄회로 텔레비전 전환 성과보고회」 개최",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -465,14 +465,14 @@
          "label": "3건"
         },
         {
-         "name": "Amazon",
+         "name": "영국 정부",
          "value": 2,
          "label": "2건"
         },
         {
-         "name": "Snowflake",
-         "value": 1,
-         "label": "1건"
+         "name": "Amazon",
+         "value": 2,
+         "label": "2건"
         }
        ]
       }
@@ -481,25 +481,25 @@
     {
      "id": "dom-crm",
      "k": "IT 영역 · CRM·고객",
-     "big": "11건",
+     "big": "12건",
      "bl": "최근 30일 공식 발표 · 영업·마케팅·고객 상담 이야기",
-     "title": "CRM·고객, Salesforce 발표가 가장 많아요",
+     "title": "CRM·고객, Capgemini 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: Salesforce 12/16 — Salesforce Expands Marketing Cloud to Help CMOs Win with Humans and AI · Salesforce 12/14 — Salesforce and SharkNinja Pilot Real-Time AI Video and Voice Guidance on Agentforce · Capgemini 12/11 — When every shopper has an advocate: The overlooked opportunity in agentic commerce",
+     "body": "최근: Capgemini 12/21 — What agentic AI could change about employee and customer support · Salesforce 12/16 — Salesforce Expands Marketing Cloud to Help CMOs Win with Humans and AI · Salesforce 12/14 — Salesforce and SharkNinja Pilot Real-Time AI Video and Voice Guidance on Agentforce",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
        "kind": "rank",
        "items": [
         {
-         "name": "Salesforce",
+         "name": "Capgemini",
          "value": 4,
          "label": "4건"
         },
         {
-         "name": "Capgemini",
-         "value": 3,
-         "label": "3건"
+         "name": "Salesforce",
+         "value": 4,
+         "label": "4건"
         },
         {
          "name": "McKinsey",
@@ -560,11 +560,11 @@
     {
      "id": "dom-work",
      "k": "IT 영역 · 업무 도구",
-     "big": "9건",
+     "big": "10건",
      "bl": "최근 30일 공식 발표 · 전 직원이 쓰는 AI 도구·협업 이야기",
      "title": "업무 도구, McKinsey 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: Capgemini 12/18 — How AI can help HR teams be more human · McKinsey 12/14 — State of Customer Care 2027: Leaders pull ahead in race to agentic value · McKinsey 12/11 — The more AI can do, the more purpose matters",
+     "body": "최근: Capgemini 12/21 — What agentic AI could change about employee and customer support · Capgemini 12/18 — How AI can help HR teams be more human · McKinsey 12/14 — State of Customer Care 2027: Leaders pull ahead in race to agentic value",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -576,14 +576,14 @@
          "label": "4건"
         },
         {
-         "name": "OpenAI",
+         "name": "Capgemini",
          "value": 2,
          "label": "2건"
         },
         {
-         "name": "Capgemini",
-         "value": 1,
-         "label": "1건"
+         "name": "OpenAI",
+         "value": 2,
+         "label": "2건"
         },
         {
          "name": "과학기술정보통신부",
@@ -636,400 +636,74 @@
  ],
  "events": [
   {
-   "key": "surge:npm:@qwen-code/qwen-code:2026-12-07",
-   "subject": "pkg:@qwen-code/qwen-code",
-   "kind": "급증",
-   "tier": "big",
-   "score": 119.7,
-   "topic": "ai",
-   "headline": "지난주 Qwen Code 다운로드가 평소의 2.8배",
-   "card": {
-    "id": "ev-surge-@qwen-code/qwen-code",
-    "k": "npm 다운로드",
-    "big": "2.8배",
-    "bl": "지난주 다운로드 · 평소와 비교",
-    "title": "지난주 Qwen Code 다운로드가 평소의 2.8배",
-    "easy": "평소 한 주보다 2.8배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
-    "body": "평일 하루 4.9만회, 직전 12주 평소는 1.7만회. 같은 주 대조군은 평소의 1.18배였습니다.",
-    "src": "npm 평일 다운로드 · 6월 15일 주–12월 7일 주",
-    "viz": [
-     {
-      "kind": "series",
-      "values": [
-       14995,
-       11401,
-       33208,
-       9086,
-       13636,
-       16277,
-       8175,
-       10852,
-       10376.5,
-       11684,
-       14666,
-       9190.5,
-       11799,
-       11646,
-       12729,
-       15036,
-       11213,
-       14490,
-       13418,
-       21839,
-       19275,
-       25103,
-       21138,
-       21742,
-       30189,
-       48629
-      ],
-      "formats": [
-       "columns",
-       "area",
-       "line"
-      ]
-     },
-     {
-      "kind": "versus",
-      "from": 17155.5,
-      "to": 48629,
-      "fromText": "1.7만",
-      "toText": "4.9만",
-      "fromLabel": "직전 12주 평소",
-      "toLabel": "지난주"
-     }
-    ]
-   }
-  },
-  {
-   "key": "surge:PyPI:fastmcp:2026-12-07",
-   "subject": "pkg:fastmcp",
-   "kind": "급증",
-   "tier": "big",
-   "score": 108.1,
-   "topic": "ai",
-   "headline": "지난주 FastMCP 다운로드가 평소의 2.4배",
-   "card": {
-    "id": "ev-surge-fastmcp",
-    "k": "PyPI 다운로드",
-    "big": "2.4배",
-    "bl": "지난주 다운로드 · 평소와 비교",
-    "title": "지난주 FastMCP 다운로드가 평소의 2.4배",
-    "easy": "평소 한 주보다 2.4배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
-    "body": "평일 하루 553만회, 직전 12주 평소는 227만회. 같은 주 대조군은 평소의 1.13배, AI 패키지 전반은 1.12배였습니다.",
-    "src": "PyPI 평일 다운로드 · 8월 24일 주–12월 7일 주",
-    "viz": [
-     {
-      "kind": "series",
-      "values": [
-       1577192,
-       1838757,
-       1957934,
-       1999130,
-       1912593,
-       2189290,
-       2193118,
-       2225541,
-       2306476,
-       2236825,
-       2345686,
-       2576616,
-       2941017,
-       4035588,
-       5158093,
-       5526086
-      ],
-      "formats": [
-       "columns",
-       "area",
-       "line"
-      ]
-     },
-     {
-      "kind": "versus",
-      "from": 2271650.5,
-      "to": 5526086,
-      "fromText": "227만",
-      "toText": "553만",
-      "fromLabel": "직전 12주 평소",
-      "toLabel": "지난주"
-     }
-    ]
-   }
-  },
-  {
-   "key": "surge:PyPI:sglang:2026-12-07",
-   "subject": "pkg:sglang",
-   "kind": "급증",
-   "tier": "big",
-   "score": 102.5,
-   "topic": "ai",
-   "headline": "지난주 SGLang 다운로드가 평소의 2.3배",
-   "card": {
-    "id": "ev-surge-sglang",
-    "k": "PyPI 다운로드",
-    "big": "2.3배",
-    "bl": "지난주 다운로드 · 평소와 비교",
-    "title": "지난주 SGLang 다운로드가 평소의 2.3배",
-    "easy": "평소 한 주보다 2.3배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
-    "body": "평일 하루 5.5만회, 직전 12주 평소는 2.4만회. 같은 주 대조군은 평소의 1.13배, AI 패키지 전반은 1.12배였습니다.",
-    "src": "PyPI 평일 다운로드 · 8월 24일 주–12월 7일 주",
-    "viz": [
-     {
-      "kind": "series",
-      "values": [
-       18954,
-       132276,
-       143758,
-       32725,
-       12872,
-       79605,
-       41576,
-       25066,
-       76646,
-       77878,
-       11728,
-       20882,
-       12265,
-       22745,
-       12523,
-       55134
-      ],
-      "formats": [
-       "columns",
-       "area",
-       "line"
-      ]
-     },
-     {
-      "kind": "versus",
-      "from": 23905.5,
-      "to": 55134,
-      "fromText": "2.4만",
-      "toText": "5.5만",
-      "fromLabel": "직전 12주 평소",
-      "toLabel": "지난주"
-     }
-    ]
-   }
-  },
-  {
-   "key": "surge:PyPI:unsloth:2026-12-07",
-   "subject": "pkg:unsloth",
-   "kind": "급증",
-   "tier": "big",
-   "score": 72.3,
-   "topic": "ai",
-   "headline": "지난주 Unsloth 다운로드가 평소의 1.6배",
-   "card": {
-    "id": "ev-surge-unsloth",
-    "k": "PyPI 다운로드",
-    "big": "1.6배",
-    "bl": "지난주 다운로드 · 평소와 비교",
-    "title": "지난주 Unsloth 다운로드가 평소의 1.6배",
-    "easy": "평소 한 주보다 1.6배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
-    "body": "평일 하루 4.3만회, 직전 12주 평소는 2.7만회. 같은 주 대조군은 평소의 1.13배였습니다.",
-    "src": "PyPI 평일 다운로드 · 8월 24일 주–12월 7일 주",
-    "viz": [
-     {
-      "kind": "series",
-      "values": [
-       35998,
-       31043,
-       35776,
-       33644,
-       33029,
-       28654,
-       26692,
-       28595,
-       26331,
-       25673,
-       25187,
-       24207,
-       26135,
-       34093,
-       25232,
-       43107
-      ],
-      "formats": [
-       "columns",
-       "area",
-       "line"
-      ]
-     },
-     {
-      "kind": "versus",
-      "from": 26511.5,
-      "to": 43107,
-      "fromText": "2.7만",
-      "toText": "4.3만",
-      "fromLabel": "직전 12주 평소",
-      "toLabel": "지난주"
-     }
-    ]
-   }
-  },
-  {
-   "key": "surge:PyPI:vllm:2026-12-07",
-   "subject": "pkg:vllm",
-   "kind": "증가",
+   "key": "rank1:npm:@ai-sdk/deepseek:2026-12-14",
+   "subject": "pkg:@ai-sdk/deepseek",
+   "kind": "순위",
    "tier": "small",
-   "score": 63,
+   "score": 35,
    "topic": "ai",
-   "headline": "지난주 vLLM 다운로드가 평소의 1.4배",
+   "headline": "npm에서 가장 빨리 크는 AI 패키지가 바뀌었습니다: AI SDK용 DeepSeek",
    "card": {
-    "id": "ev-surge-vllm",
-    "k": "PyPI 다운로드",
-    "big": "1.4배",
-    "bl": "지난주 다운로드 · 평소와 비교",
-    "title": "지난주 vLLM 다운로드가 평소의 1.4배",
-    "easy": "평소 한 주보다 1.4배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
-    "body": "평일 하루 11만회, 직전 12주 평소는 8.0만회. 같은 주 대조군은 평소의 1.13배, AI 패키지 전반은 1.12배였습니다.",
-    "src": "PyPI 평일 다운로드 · 8월 24일 주–12월 7일 주",
-    "viz": [
-     {
-      "kind": "series",
-      "values": [
-       73289,
-       87519,
-       67557,
-       57255,
-       64644,
-       76128,
-       65867,
-       62169,
-       75588,
-       106402,
-       104657,
-       84103,
-       100343,
-       112384,
-       101329,
-       113572
-      ],
-      "formats": [
-       "columns",
-       "area",
-       "line"
-      ]
-     },
-     {
-      "kind": "versus",
-      "from": 80115.5,
-      "to": 113572,
-      "fromText": "8.0만",
-      "toText": "11만",
-      "fromLabel": "직전 12주 평소",
-      "toLabel": "지난주"
-     }
-    ]
-   }
-  },
-  {
-   "key": "surge:PyPI:mcp:2026-12-07",
-   "subject": "pkg:mcp",
-   "kind": "증가",
-   "tier": "small",
-   "score": 60.5,
-   "topic": "ai",
-   "headline": "지난주 MCP SDK 다운로드가 평소의 1.4배",
-   "card": {
-    "id": "ev-surge-mcp",
-    "k": "PyPI 다운로드",
-    "big": "1.4배",
-    "bl": "지난주 다운로드 · 평소와 비교",
-    "title": "지난주 MCP SDK 다운로드가 평소의 1.4배",
-    "easy": "평소 한 주보다 1.4배 많이 내려받았어요. 다른 패키지들이 함께 오른 몫을 빼도 두드러져요.",
-    "body": "평일 하루 1,529만회, 직전 12주 평소는 1,123만회. 같은 주 대조군은 평소의 1.13배, AI 패키지 전반은 1.12배였습니다.",
-    "src": "PyPI 평일 다운로드 · 8월 24일 주–12월 7일 주",
-    "viz": [
-     {
-      "kind": "series",
-      "values": [
-       7617613,
-       7383417,
-       8403937,
-       8551797,
-       8615880,
-       9409012,
-       9595894,
-       10236590,
-       11075782,
-       11383942,
-       12905527,
-       12255068,
-       12672640,
-       12834065,
-       14959516,
-       15285269
-      ],
-      "formats": [
-       "columns",
-       "area",
-       "line"
-      ]
-     },
-     {
-      "kind": "versus",
-      "from": 11229862,
-      "to": 15285269,
-      "fromText": "1,123만",
-      "toText": "1,529만",
-      "fromLabel": "직전 12주 평소",
-      "toLabel": "지난주"
-     }
-    ]
-   }
-  },
-  {
-   "key": "hftr:meta-models/Muse-Glimmer-1.5-30B+mistralai/NemoChonk-Flash-422B-A24B-Preview:2026-12-20",
-   "subject": "hf:meta-models/Muse-Glimmer-1.5-30B",
-   "kind": "새로 진입",
-   "tier": "small",
-   "score": 14,
-   "topic": "ai",
-   "headline": "트렌딩 상위 5에 새로: meta‑models/​Muse‑Glimmer‑1.5‑30B",
-   "card": {
-    "id": "ch-hftr",
-    "k": "오픈 모델",
-    "big": "4위",
-    "bl": "Hugging Face 트렌딩",
-    "title": "트렌딩 상위 5에 새로: meta‑models/​Muse‑Glimmer‑1.5‑30B",
-    "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
-    "body": "image‑text‑to‑text · 2026-12-10 공개. 함께 들어온 모델: mistralai/​NemoChonk‑Flash‑422B‑A24B‑Preview.",
-    "src": "Hugging Face 트렌딩 · 2026-12-20",
+    "id": "ch-rank1-npm",
+    "k": "npm 순위",
+    "big": "+7.5%p",
+    "bl": "인기 패키지보다 더 늘어난 폭 · 4주",
+    "title": "npm에서 가장 빨리 크는 AI 패키지가 바뀌었습니다: AI SDK용 DeepSeek",
+    "easy": "npm에서 다른 패키지들보다 가장 빨리 크는 AI 도구가 바뀌었어요.",
+    "body": "지난번 1위는 AI SDK용 xAI.",
+    "src": "npm 평일 다운로드 · 12월 14일 주까지 4주",
     "viz": [
      {
       "kind": "rank",
       "items": [
        {
-        "name": "DeepSeek-V4.1-Flash-1214",
-        "value": 3317,
-        "label": "11만"
+        "name": "DeepSeek",
+        "value": 0.0747,
+        "label": "+7.5%p"
        },
        {
-        "name": "NemoChonk-Nano-95B-A7B-Preview",
-        "value": 1642,
-        "label": "1.6만"
+        "name": "Google GenAI",
+        "value": 0.0717,
+        "label": "+7.2%p"
        },
        {
-        "name": "Qwen4-35B-A3B",
-        "value": 1136,
-        "label": "42만"
+        "name": "Anthropic",
+        "value": 0.0566,
+        "label": "+5.7%p"
        },
        {
-        "name": "Muse-Glimmer-1.5-30B",
-        "value": 789,
-        "label": "4,645"
+        "name": "xAI",
+        "value": 0.0355,
+        "label": "+3.6%p"
        },
        {
-        "name": "NemoChonk-Flash-422B-A24B-Preview",
-        "value": 556,
-        "label": "4,434"
+        "name": "Anthropic",
+        "value": 0.0336,
+        "label": "+3.4%p"
        }
       ]
      }
     ]
+   }
+  },
+  {
+   "key": "hftop:AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF:2026-12-21",
+   "subject": "hf:AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "kind": "새로 진입",
+   "tier": "small",
+   "score": 18,
+   "topic": "ai",
+   "headline": "다운로드 상위 20에 새로: AtomicChat/​Qwen4‑35B‑A3B‑Uncensored‑GGUF",
+   "card": {
+    "id": "ch-hftop",
+    "k": "오픈 모델",
+    "big": "1개",
+    "bl": "다운로드 상위 20에 새로 든 모델",
+    "title": "다운로드 상위 20에 새로: AtomicChat/​Qwen4‑35B‑A3B‑Uncensored‑GGUF",
+    "easy": "많이 내려받는 오픈 AI 모델 상위 20위 안에 새 얼굴이 들어왔어요.",
+    "body": "AtomicChat/​Qwen4‑35B‑A3B‑Uncensored‑GGUF(1,590만).",
+    "src": "Hugging Face 다운로드 상위 · 2026-12-21",
+    "viz": []
    }
   }
  ],
@@ -1112,22 +786,22 @@
   {
    "group": "domain",
    "id": "dom-agents",
-   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 62건 · 발표가 많은 곳: McKinsey 13건, Salesforce 10건, 과학기술정보통신부 6건"
+   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 63건 · 발표가 많은 곳: McKinsey 13건, Salesforce 10건, 과학기술정보통신부 6건"
   },
   {
    "group": "domain",
    "id": "dom-security",
-   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 24건 · 발표가 많은 곳: 과학기술정보통신부 8건, SK텔레콤 2건, Salesforce 2건"
+   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 25건 · 발표가 많은 곳: 과학기술정보통신부 9건, SK텔레콤 2건, Salesforce 2건"
   },
   {
    "group": "domain",
    "id": "dom-cloud",
-   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 22건 · 발표가 많은 곳: McKinsey 6건, 과학기술정보통신부 3건, Salesforce 3건"
+   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 23건 · 발표가 많은 곳: McKinsey 6건, 과학기술정보통신부 3건, Salesforce 3건"
   },
   {
    "group": "domain",
    "id": "dom-crm",
-   "text": "IT 영역 CRM·고객(영업·마케팅·고객 상담): 최근 30일 회사·정부 공식 AX 발표 11건 · 발표가 많은 곳: Salesforce 4건, Capgemini 3건, McKinsey 3건"
+   "text": "IT 영역 CRM·고객(영업·마케팅·고객 상담): 최근 30일 회사·정부 공식 AX 발표 12건 · 발표가 많은 곳: Capgemini 4건, Salesforce 4건, McKinsey 3건"
   },
   {
    "group": "domain",
@@ -1137,7 +811,7 @@
   {
    "group": "domain",
    "id": "dom-work",
-   "text": "IT 영역 업무 도구(전 직원이 쓰는 AI 도구·협업): 최근 30일 회사·정부 공식 AX 발표 9건 · 발표가 많은 곳: McKinsey 4건, OpenAI 2건, Capgemini 1건"
+   "text": "IT 영역 업무 도구(전 직원이 쓰는 AI 도구·협업): 최근 30일 회사·정부 공식 AX 발표 10건 · 발표가 많은 곳: McKinsey 4건, Capgemini 2건, OpenAI 2건"
   },
   {
    "group": "domain",
@@ -1146,6 +820,21 @@
   }
  ],
  "news": [
+  {
+   "id": "da98e1565d",
+   "src": "ukgov",
+   "source": "영국 정부",
+   "kind": "government",
+   "date": "2026-12-20",
+   "title": "UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine",
+   "summary": "The Ministry of Defence is working with British company Valarian to build a secure system for storing and sharing sensitive military data.",
+   "link": "https://www.gov.uk/government/news/uk-invests-in-sovereign-ai-infrastructure-to-accelerate-military-innovation-with-ukraine",
+   "score": 7,
+   "domains": [
+    "클라우드·인프라"
+   ],
+   "method": "투자"
+  },
   {
    "id": "5fd9bcef38",
    "src": "snowflake",
@@ -1200,6 +889,21 @@
    "title": "인공지능 학습을 통해 지자체의 재난‧안전 역량을 높이고, 도시정비사업 등 주민총회에 온라인으로 참여한다.",
    "summary": "- 과기정통부, 제3차 정보통신기술 규제 유예제도 신속처리 전문위원회 개최 - - 인공지능 관제 및 도시 및 소규모주택 정비사업 분야 실증특례 5건 신속처리 -",
    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188121",
+   "score": 4,
+   "domains": [
+    "보안·규제"
+   ],
+   "method": "정책·규제"
+  },
+  {
+   "id": "b19594ebfa",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-18",
+   "title": "피지컬 AI 얼라이언스, 민관 협력의 결실을 넘어 산업 현장 혁신 본격화",
+   "summary": "- 출범 초기 120여 개에서 490개 기업·기관으로 민관 협력 생태계 확대 -- 데이터 가이드라인 초안 공개, 모두의 AI공장장 보급·확산, 국민성장펀드 지원대상 발굴 -- 2027년 지역·산업계 주도의 중점 프로젝트 발굴 및 성과 창출, 범부처 협력 본격 추진 - - 주요 앵커기업·관계부처와 피지컬 AI 현장 확산을 위한 간담회도 개최 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188123",
    "score": 4,
    "domains": [
     "보안·규제"
@@ -1789,32 +1493,6 @@
     "AI 에이전트"
    ],
    "method": "연구·보고서"
-  },
-  {
-   "id": "027cb7879d",
-   "src": "msit",
-   "source": "과학기술정보통신부",
-   "kind": "government",
-   "date": "2026-12-07",
-   "title": "인공지능을 현실로 만드는 6세대 이동통신, 한국 통신산업 다시 뛴다! 과기정통부, 「6G Vision Fest 2026」 개최",
-   "summary": "- 12월8일(화) ~ 11일(금), 인천 송도 컨벤시아에서 4일간 개최 -- 국내 6세대 이동통신 연구개발 중간성과와 국내외 주요기업의 6세대 이동통신·인공지능·저궤도 위성 등 차세대 네트워크 기술 및 미래 서비스 전시·시연 - - 국제 학술회의 통해 6세대 이동통신 국제 기술·표준 동향 공유 및 발전방향 논의 -",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188055",
-   "score": 1,
-   "domains": [],
-   "method": "연구·보고서"
-  },
-  {
-   "id": "bb3d22529a",
-   "src": "msit",
-   "source": "과학기술정보통신부",
-   "kind": "government",
-   "date": "2026-12-07",
-   "title": "구혁채 제1차관, 정상외교 성과 점검을 위한 과학기술·정보통신 해외주재관 간담회 개최",
-   "summary": "- 정상외교 성과 후속 조치 현황을 점검하고, 실질적 결실 방안 모색 - - 국제 인공지능・첨단기술 변화, 연구 안보 등 국제협력 정책 환경 공유 -",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188057",
-   "score": 1,
-   "domains": [],
-   "method": "정책·규제"
   }
  ]
 }

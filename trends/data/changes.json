@@ -11014,6 +11014,79 @@
      }
     ]
    }
+  },
+  {
+   "date": "2026-12-21",
+   "key": "rank1:npm:@ai-sdk/deepseek:2026-12-14",
+   "subject": "pkg:@ai-sdk/deepseek",
+   "kind": "순위",
+   "tier": "small",
+   "score": 35,
+   "topic": "ai",
+   "headline": "npm에서 가장 빨리 크는 AI 패키지가 바뀌었습니다: AI SDK용 DeepSeek",
+   "card": {
+    "id": "ch-rank1-npm",
+    "k": "npm 순위",
+    "big": "+7.5%p",
+    "bl": "인기 패키지보다 더 늘어난 폭 · 4주",
+    "title": "npm에서 가장 빨리 크는 AI 패키지가 바뀌었습니다: AI SDK용 DeepSeek",
+    "easy": "npm에서 다른 패키지들보다 가장 빨리 크는 AI 도구가 바뀌었어요.",
+    "body": "지난번 1위는 AI SDK용 xAI.",
+    "src": "npm 평일 다운로드 · 12월 14일 주까지 4주",
+    "viz": [
+     {
+      "kind": "rank",
+      "items": [
+       {
+        "name": "DeepSeek",
+        "value": 0.0747,
+        "label": "+7.5%p"
+       },
+       {
+        "name": "Google GenAI",
+        "value": 0.0717,
+        "label": "+7.2%p"
+       },
+       {
+        "name": "Anthropic",
+        "value": 0.0566,
+        "label": "+5.7%p"
+       },
+       {
+        "name": "xAI",
+        "value": 0.0355,
+        "label": "+3.6%p"
+       },
+       {
+        "name": "Anthropic",
+        "value": 0.0336,
+        "label": "+3.4%p"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "key": "hftop:AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF:2026-12-21",
+   "subject": "hf:AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "kind": "새로 진입",
+   "tier": "small",
+   "score": 18,
+   "topic": "ai",
+   "headline": "다운로드 상위 20에 새로: AtomicChat/​Qwen4‑35B‑A3B‑Uncensored‑GGUF",
+   "card": {
+    "id": "ch-hftop",
+    "k": "오픈 모델",
+    "big": "1개",
+    "bl": "다운로드 상위 20에 새로 든 모델",
+    "title": "다운로드 상위 20에 새로: AtomicChat/​Qwen4‑35B‑A3B‑Uncensored‑GGUF",
+    "easy": "많이 내려받는 오픈 AI 모델 상위 20위 안에 새 얼굴이 들어왔어요.",
+    "body": "AtomicChat/​Qwen4‑35B‑A3B‑Uncensored‑GGUF(1,590만).",
+    "src": "Hugging Face 다운로드 상위 · 2026-12-21",
+    "viz": []
+   }
   }
  ]
 }
