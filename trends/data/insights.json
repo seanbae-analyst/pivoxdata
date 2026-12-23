@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-22",
+ "built_at": "2026-12-23",
  "page": "https://data.pivoxquant.com/",
  "topics": [
   {
@@ -313,11 +313,11 @@
     {
      "id": "dom-all",
      "k": "IT 영역 · 한눈에",
-     "big": "110건",
+     "big": "109건",
      "bl": "최근 30일 회사·정부 공식 AX 발표 · 한 발표가 여러 영역에 들 수 있어요",
      "title": "발표가 가장 많은 IT 영역은 AI 에이전트",
      "easy": "",
-     "body": "AI 에이전트 65건 · 보안·규제 25건 · 클라우드·인프라 23건 · CRM·고객 13건 · 데이터·분석 11건 · 업무 도구 10건 · ERP·백오피스 4건",
+     "body": "AI 에이전트 63건 · 클라우드·인프라 24건 · 보안·규제 23건 · CRM·고객 13건 · 데이터·분석 11건 · 업무 도구 10건 · ERP·백오피스 4건",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -325,16 +325,16 @@
        "items": [
         {
          "name": "AI 에이전트",
-         "value": 65,
-         "label": "65건"
-        },
-        {
-         "name": "보안·규제",
-         "value": 25,
-         "label": "25건"
+         "value": 63,
+         "label": "63건"
         },
         {
          "name": "클라우드·인프라",
+         "value": 24,
+         "label": "24건"
+        },
+        {
+         "name": "보안·규제",
          "value": 23,
          "label": "23건"
         },
@@ -355,11 +355,11 @@
     {
      "id": "dom-agents",
      "k": "IT 영역 · AI 에이전트",
-     "big": "65건",
+     "big": "63건",
      "bl": "최근 30일 공식 발표 · 스스로 일하는 AI·업무 자동화 이야기",
      "title": "AI 에이전트, McKinsey 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: Amazon 12/21 — Amazon and Instinct partner to make agentic shopping easier · Capgemini 12/21 — What agentic AI could change about employee and customer support · SAP 12/21 — SAP Customer Experience 2026: The Year Autonomous CX Arrived",
+     "body": "최근: SK텔레콤 12/23 — SKT-싱텔, 6G 공동 백서 발간 미래 통신 기술 협력 강화 · Snowflake 12/22 — Snowflake AI Functions in 2026: AI at Enterprise Scale · Amazon 12/21 — Amazon and Instinct partner to make agentic shopping easier",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -395,13 +395,55 @@
      ]
     },
     {
+     "id": "dom-cloud",
+     "k": "IT 영역 · 클라우드·인프라",
+     "big": "24건",
+     "bl": "최근 30일 공식 발표 · 클라우드·데이터센터·칩·주권 AI 이야기",
+     "title": "클라우드·인프라, 과학기술정보통신부 발표가 가장 많아요",
+     "easy": "",
+     "body": "최근: 과학기술정보통신부 12/23 — 국산 AI 반도체와 피지컬 AI로 국민의 생명을 구한다 · 과학기술정보통신부 12/22 — 과기정통부, 금융권과 국산 인공지능 반도체 활용확산 논의...분야별 연속 간담회 첫발 · 과학기술정보통신부 12/22 — 과기정통부, 인공지능 기반 시설 전문기업 출범 위한 SK브로드밴드 분할 조건부 인가",
+     "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
+     "viz": [
+      {
+       "kind": "rank",
+       "items": [
+        {
+         "name": "과학기술정보통신부",
+         "value": 7,
+         "label": "7건"
+        },
+        {
+         "name": "McKinsey",
+         "value": 5,
+         "label": "5건"
+        },
+        {
+         "name": "Salesforce",
+         "value": 3,
+         "label": "3건"
+        },
+        {
+         "name": "영국 정부",
+         "value": 1,
+         "label": "1건"
+        },
+        {
+         "name": "Snowflake",
+         "value": 1,
+         "label": "1건"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "id": "dom-security",
      "k": "IT 영역 · 보안·규제",
-     "big": "25건",
+     "big": "23건",
      "bl": "최근 30일 공식 발표 · AI 보안·안전·법·규제 이야기",
      "title": "보안·규제, 과학기술정보통신부 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: 과학기술정보통신부 12/18 — 인공지능 기본법 제도개선 방안 공청회 개최 · 과학기술정보통신부 12/18 — 인공지능 학습을 통해 지자체의 재난‧안전 역량을 높이고, 도시정비사업 등 주민총회에 온라인으로 참여한다. · 과학기술정보통신부 12/18 — 피지컬 AI 얼라이언스, 민관 협력의 결실을 넘어 산업 현장 혁신 본격화",
+     "body": "최근: SK텔레콤 12/23 — SKT-싱텔, 6G 공동 백서 발간 미래 통신 기술 협력 강화 · 과학기술정보통신부 12/18 — 인공지능 기본법 제도개선 방안 공청회 개최 · 과학기술정보통신부 12/18 — 인공지능 학습을 통해 지자체의 재난‧안전 역량을 높이고, 도시정비사업 등 주민총회에 온라인으로 참여한다.",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -414,16 +456,11 @@
         },
         {
          "name": "SK텔레콤",
-         "value": 2,
-         "label": "2건"
+         "value": 3,
+         "label": "3건"
         },
         {
          "name": "Salesforce",
-         "value": 2,
-         "label": "2건"
-        },
-        {
-         "name": "McKinsey",
          "value": 2,
          "label": "2건"
         },
@@ -431,46 +468,9 @@
          "name": "Anthropic",
          "value": 2,
          "label": "2건"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "dom-cloud",
-     "k": "IT 영역 · 클라우드·인프라",
-     "big": "23건",
-     "bl": "최근 30일 공식 발표 · 클라우드·데이터센터·칩·주권 AI 이야기",
-     "title": "클라우드·인프라, McKinsey 발표가 가장 많아요",
-     "easy": "",
-     "body": "최근: 영국 정부 12/20 — UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine · McKinsey 12/17 — Beyond backup: The new economics of battery storage at AI data centers · 과학기술정보통신부 12/17 — 국민의 안전, 국산 인공지능 반도체가 24시간 지킨다 「국산 신경망 처리 장치 기반 인공지능 폐쇄회로 텔레비전 전환 성과보고회」 개최",
-     "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
-     "viz": [
-      {
-       "kind": "rank",
-       "items": [
-        {
-         "name": "McKinsey",
-         "value": 6,
-         "label": "6건"
         },
         {
-         "name": "과학기술정보통신부",
-         "value": 3,
-         "label": "3건"
-        },
-        {
-         "name": "Salesforce",
-         "value": 3,
-         "label": "3건"
-        },
-        {
-         "name": "영국 정부",
-         "value": 2,
-         "label": "2건"
-        },
-        {
-         "name": "Amazon",
+         "name": "NVIDIA",
          "value": 2,
          "label": "2건"
         }
@@ -527,7 +527,7 @@
      "bl": "최근 30일 공식 발표 · 데이터 플랫폼·분석·거버넌스 이야기",
      "title": "데이터·분석, Snowflake 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: Snowflake 12/17 — Ericsson and Snowflake: Unlock the Value of Telecom Data · McKinsey 12/16 — Agents need master data management, and it needs them · Snowflake 12/16 — Snowflake and Core42 Explore Sovereign Data Solutions in the UAE",
+     "body": "최근: Snowflake 12/22 — Snowflake AI Functions in 2026: AI at Enterprise Scale · Snowflake 12/17 — Ericsson and Snowflake: Unlock the Value of Telecom Data · McKinsey 12/16 — Agents need master data management, and it needs them",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -641,50 +641,50 @@
  ],
  "events": [
   {
-   "key": "hf:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "subject": "hf:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "kind": "새 1위",
-   "tier": "big",
-   "score": 45,
+   "key": "hftr:nvidia/Nemotron-Labs-Cascade-3-30B-A3B:2026-12-23",
+   "subject": "hf:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "kind": "새로 진입",
+   "tier": "small",
+   "score": 12,
    "topic": "ai",
-   "headline": "Hugging Face 트렌딩 1위가 바뀌었습니다: mistralai/​NemoChonk‑Nano‑95B‑A7B‑Preview",
+   "headline": "트렌딩 상위 5에 새로: nvidia/​Nemotron‑Labs‑Cascade‑3‑30B‑A3B",
    "card": {
-    "id": "ev-hf-trending",
-    "k": "빅 케이스 · 오픈 모델",
-    "big": "♥ 2,268",
-    "bl": "좋아요",
-    "title": "Hugging Face 트렌딩 1위가 바뀌었습니다: mistralai/​NemoChonk‑Nano‑95B‑A7B‑Preview",
-    "easy": "지금 가장 주목받는 오픈 AI 모델이 바뀌었어요.",
-    "body": "image‑text‑to‑text · 2026-12-16 공개. 직전 1위는 deepseek‑ai/​DeepSeek‑V4.1‑Flash‑1214.",
-    "src": "Hugging Face 트렌딩 · 2026-12-22",
+    "id": "ch-hftr",
+    "k": "오픈 모델",
+    "big": "5위",
+    "bl": "Hugging Face 트렌딩",
+    "title": "트렌딩 상위 5에 새로: nvidia/​Nemotron‑Labs‑Cascade‑3‑30B‑A3B",
+    "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
+    "body": "text‑generation · 2026-12-18 공개.",
+    "src": "Hugging Face 트렌딩 · 2026-12-23",
     "viz": [
      {
       "kind": "rank",
       "items": [
        {
         "name": "NemoChonk-Nano-95B-A7B-Preview",
-        "value": 1991,
-        "label": "2.5만"
-       },
-       {
-        "name": "DeepSeek-V4.1-Flash-1214",
-        "value": 1491,
-        "label": "13만"
+        "value": 2113,
+        "label": "3.0만"
        },
        {
         "name": "Muse-Glimmer-1.5-30B",
-        "value": 1188,
-        "label": "2.4만"
+        "value": 1319,
+        "label": "3.7만"
+       },
+       {
+        "name": "DeepSeek-V4.1-Flash-1214",
+        "value": 1148,
+        "label": "15만"
        },
        {
         "name": "Qwen4-35B-A3B",
-        "value": 902,
-        "label": "46만"
+        "value": 859,
+        "label": "48만"
        },
        {
-        "name": "NemoChonk-Flash-422B-A24B-Preview",
-        "value": 630,
-        "label": "6,537"
+        "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+        "value": 685,
+        "label": "1.1만"
        }
       ]
      }
@@ -771,17 +771,17 @@
   {
    "group": "domain",
    "id": "dom-agents",
-   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 65건 · 발표가 많은 곳: McKinsey 13건, Salesforce 10건, Amazon 6건"
-  },
-  {
-   "group": "domain",
-   "id": "dom-security",
-   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 25건 · 발표가 많은 곳: 과학기술정보통신부 9건, SK텔레콤 2건, Salesforce 2건"
+   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 63건 · 발표가 많은 곳: McKinsey 13건, Salesforce 10건, Amazon 6건"
   },
   {
    "group": "domain",
    "id": "dom-cloud",
-   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 23건 · 발표가 많은 곳: McKinsey 6건, 과학기술정보통신부 3건, Salesforce 3건"
+   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 24건 · 발표가 많은 곳: 과학기술정보통신부 7건, McKinsey 5건, Salesforce 3건"
+  },
+  {
+   "group": "domain",
+   "id": "dom-security",
+   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 23건 · 발표가 많은 곳: 과학기술정보통신부 9건, SK텔레콤 3건, Salesforce 2건"
   },
   {
    "group": "domain",
@@ -849,6 +849,62 @@
    "score": 5,
    "domains": [],
    "method": "인수"
+  },
+  {
+   "id": "dcd0fdf903",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-23",
+   "title": "AI 신약부터 뇌-컴퓨터 인터페이스까지, 미래 바이오 기술 선점에 8,736억 원 투자",
+   "summary": "",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188145",
+   "score": 4,
+   "domains": [],
+   "method": "투자"
+  },
+  {
+   "id": "3e7ebd02f0",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-22",
+   "title": "과기정통부, 금융권과 국산 인공지능 반도체 활용확산 논의...분야별 연속 간담회 첫발",
+   "summary": "- KB·BNK·신한·우리 등 금융권 주요 기업과 국산 인공지능 반도체 기업 간 도입 경험·활용 현황 공유 및 확산 방안 논의 - - 안정성·호환성 등 현장 애로 청취, 성능 검증부터 구매·전환·실증까지 모든 과정 지원 방안 모색하며 의료, 국방, 연구개발 등으로 확대 예정 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188140",
+   "score": 4,
+   "domains": [
+    "클라우드·인프라"
+   ],
+   "method": "연구·보고서"
+  },
+  {
+   "id": "f99a4134ee",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-22",
+   "title": "“K-AI Partnership 1년의 협력 성과, 풀스택 AI 해외 진출로 잇는다”",
+   "summary": "- 참여 기업·기관 올해 기술 검증·업무 협약·해외 진출 등 협력 성과 192건 - K-AI Partnership 성과공유회」와 연계한 「글로벌 AI 협력 라운드 테이블」에서 주한 외교단 대상 K-AI 풀스택 홍보 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188139",
+   "score": 4,
+   "domains": [],
+   "method": "파트너십"
+  },
+  {
+   "id": "fae7833772",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-22",
+   "title": "과기정통부, 인공지능 기반 시설 전문기업 출범 위한 SK브로드밴드 분할 조건부 인가",
+   "summary": "- 기존 통신망 투자 유지 및 이용자 보호 - - 해저케이블 안정성 확보 및 데이터센터의 개방적‧공정한 연결 환경 조성 - - 인공지능 기반 시설 투자 확대 및 국내 인공지능‧디지털 생태계 성장 촉진 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188138",
+   "score": 4,
+   "domains": [
+    "클라우드·인프라"
+   ],
+   "method": "인프라 확장"
   },
   {
    "id": "602265bf7d",
@@ -966,6 +1022,22 @@
    "method": "정책·규제"
   },
   {
+   "id": "03a74b258c",
+   "src": "skt",
+   "source": "SK텔레콤",
+   "kind": "company",
+   "date": "2026-12-23",
+   "title": "SKT-싱텔, 6G 공동 백서 발간 미래 통신 기술 협력 강화",
+   "summary": "– 양사, ’24년 첫 협약 후 협력 성과 담은 6G 백서 ‘Recalibrating the Path to 6G’ 발간 – AI 기반 자율화부터 센싱, 연결 범위 확대, 보안 및 친환경 설계까지 6G",
+   "link": "https://news.sktelecom.com/234130",
+   "score": 3,
+   "domains": [
+    "보안·규제",
+    "AI 에이전트"
+   ],
+   "method": "파트너십"
+  },
+  {
    "id": "72033e7f27",
    "src": "amazon",
    "source": "Amazon",
@@ -1065,64 +1137,6 @@
    "method": "투자"
   },
   {
-   "id": "51f914f7d0",
-   "src": "samsung",
-   "source": "삼성전자",
-   "kind": "company",
-   "date": "2026-12-09",
-   "title": "삼성전자, AI 네트워크 활용해 피지컬 AI 실증",
-   "summary": "삼성전자가 국내 이동통신사들과 협력해 산업 현장에서 피지컬 AI 서비스를 실증했다. 삼성전자는 SK텔레콤, KT와 협력해 AI RAN(Radio Access Network, 기지국) 솔루션을 적용한 5G SA(Standalone, 단독모드) 기반 네트워크를 산업 현장에 구축하고, 피지컬 AI를 성공적으로 실증했다고 9일 밝혔다. * AI RAN : 무선접속망에 AI를 접목해 네트워크 성능과 에너지 효율을 높이는 차세대 네트워크 기술 * 5G SA : 기존 […]",
-   "link": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ai-%eb%84%a4%ed%8a%b8%ec%9b%8c%ed%81%ac-%ed%99%9c%ec%9a%a9%ed%95%b4-%ed%94%bc%ec%a7%80%ec%bb%ac-ai-%ec%8b%a4%ec%a6%9d",
-   "score": 3,
-   "domains": [],
-   "method": "파트너십"
-  },
-  {
-   "id": "550e879ddd",
-   "src": "openai",
-   "source": "OpenAI",
-   "kind": "company",
-   "date": "2026-12-09",
-   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "score": 3,
-   "domains": [],
-   "method": "파트너십"
-  },
-  {
-   "id": "a56b27128a",
-   "src": "samsung",
-   "source": "삼성전자",
-   "kind": "company",
-   "date": "2026-12-09",
-   "title": "삼성전자, AI데이터센터 냉각 선도기업 美 모덱서스 인수… AI 시대 미래 신성장 동력 확보",
-   "summary": "삼성전자는 AI데이터센터 냉각 선도기업이자 상업용 냉난방 공조(HVAC) 전문기업인 미국 ‘모덱서스 솔루션스'(Modexus Solutions, 이하 모덱서스)를 인수하기로 했다. 삼성전자는 9일 임시 이사회를 열어 뉴욕증권거래소 상장사인 모덱서스의 지분 100%를 145억 달러에 인수하는 계약을 승인했다. 삼성전자 DX 부문은 기존 사업 영역을 고도화하고 로봇, 메드텍과 함께 공조를 신성장 사업분야로 정해 지속 성장 가능한 사업구조 구축에 나서고 있다. AI 시대를 맞아 […]",
-   "link": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ai%eb%8d%b0%ec%9d%b4%ed%84%b0%ec%84%bc%ed%84%b0-%eb%83%89%ea%b0%81-%ec%84%a0%eb%8f%84%ea%b8%b0%ec%97%85-%e7%be%8e-%eb%aa%a8%eb%8d%b1%ec%84%9c%ec%8a%a4-%ec%9d%b8",
-   "score": 3,
-   "domains": [
-    "클라우드·인프라"
-   ],
-   "method": "인수"
-  },
-  {
-   "id": "e7e4a3dc91",
-   "src": "salesforce",
-   "source": "Salesforce",
-   "kind": "company",
-   "date": "2026-12-09",
-   "title": "Google Cloud and Salesforce Launch Geminiforce so Sellers Can Prep, Pitch, and Follow Up Without Switching Apps",
-   "summary": "Expanded partnership enables sellers to work with Salesforce from the Gemini agent, improves bidirectional integrations between Slack and Gemini, and brings Tableau visualizations into Gemini, while preserving the security and governance settings of each platform",
-   "link": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
-   "score": 3,
-   "domains": [
-    "클라우드·인프라",
-    "보안·규제",
-    "AI 에이전트"
-   ],
-   "method": "파트너십"
-  },
-  {
    "id": "0d209b3909",
    "src": "mckinsey",
    "source": "McKinsey",
@@ -1150,6 +1164,101 @@
     "AI 에이전트"
    ],
    "method": "연구·보고서"
+  },
+  {
+   "id": "6e7d2feb95",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-23",
+   "title": "국산 AI 반도체와 피지컬 AI로 국민의 생명을 구한다",
+   "summary": "",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188144",
+   "score": 1,
+   "domains": [
+    "클라우드·인프라"
+   ],
+   "method": "정책·규제"
+  },
+  {
+   "id": "be08d212ca",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-23",
+   "title": "AI 기반으로 연구 전주기를 지원하는 과학 AI-Lab 첫 선 보인다",
+   "summary": "",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188147",
+   "score": 1,
+   "domains": [],
+   "method": "연구·보고서"
+  },
+  {
+   "id": "11360be0c7",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-22",
+   "title": "인공지능 대전환기, 생존의 길 정부와 학계가 함께 모색",
+   "summary": "- 과기정통부, 68개 주요 학회와 ｢2026년 과학기술 학회 종합간담회｣ 개최... 인공지능이 바꾼 연구현장의 변화와 당면과제 공유 -- 연구하는 방식부터 연구를 지원하고 평가하는 방식까지 과학기술 연구개발 혁신 방향 제시 및 학계의 정책 제언 청취 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188137",
+   "score": 1,
+   "domains": [],
+   "method": "정책·규제"
+  },
+  {
+   "id": "4cdfbe4072",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-22",
+   "title": "인공지능 시대, 디지털포용의 길을 함께 묻다",
+   "summary": "-과기정통부ㆍ한국지능정보사회진흥원, ｢2026 디지털포용 포럼 학술회의｣ 개최 - -｢디지털 포용법｣ 시행 첫해, 제도 정비ㆍ인공지능 디지털 배움터 확대ㆍ청소년 디지털 거리 두기 약 2만 명 참여 등 생활 속 디지털 포용 저변 확대 - -’27년 인공지능 기반 포용 기술 연구개발 신규 추진, 개정 ｢디지털 포용법｣ 시행에 맞춰 사이버범죄ㆍ침해사고로부터 디지털 취약계층 보호 강화 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188131",
+   "score": 1,
+   "domains": [],
+   "method": "연구·보고서"
+  },
+  {
+   "id": "6068897c89",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-22",
+   "title": "인공지능을 배우던 국민, 이제는 인공지능 서비스를 직접 만든다",
+   "summary": "- 과기정통부, 「모두의 인공지능 성장 사다리 사업」 성과보고회 개최 - - 출범 4개월 만에 온오프라인 누적 방문 71만 5천여 건, 인공지능 개발 과제 약 2만 5천 개 - - 국민이 직접 개발한 우수 인공지능 서비스 시상, 우수 과제 10개 팀에 창업·사업화 등 후속 지원 총 1억 원 - - 내년 ‘모두의 인공지능 라운지’ 5개소에서 20개소로 확대…인공지능 토큰을 지원하는 ‘모두의 인공지능 실험실’은 모바일에서도 이용할 수 있도록 개편 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188141",
+   "score": 1,
+   "domains": [],
+   "method": "정책·규제"
+  },
+  {
+   "id": "7df6424f35",
+   "src": "ukgov",
+   "source": "영국 정부",
+   "kind": "government",
+   "date": "2026-12-22",
+   "title": "PM chairs first Cabinet Committee on Artificial Intelligence at Downing Street: Monday 21 December",
+   "summary": "The Prime Minister chaired the first meeting of the Cabinet Committee on Artificial Intelligence yesterday.",
+   "link": "https://www.gov.uk/government/news/pm-chairs-first-cabinet-committee-on-artificial-intelligence-at-downing-street-monday-21-december",
+   "score": 1,
+   "domains": [],
+   "method": "정책·규제"
+  },
+  {
+   "id": "3d38ad7e7f",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-21",
+   "title": "국산 인공지능 반도체와 기기로 우리 산업과 일상을 혁신한다",
+   "summary": "- 과기정통부, ‘2026 인공지능 전환 실증사업 합동 성과공유회’ 개최(12.22.) - - AX디바이스·온디바이스AI·AX스프린트 등 39개 실증과제 성과 공유 - - 화재진압 사족보행 로봇·양계 관리 로봇 등 7대 대표 혁신 제품 전시·시연 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188127",
+   "score": 1,
+   "domains": [
+    "클라우드·인프라"
+   ],
+   "method": "시범 도입"
   },
   {
    "id": "0a07b49d9c",
@@ -1357,60 +1466,6 @@
    "score": 1,
    "domains": [],
    "method": "연구·보고서"
-  },
-  {
-   "id": "40cda2d3ab",
-   "src": "msit",
-   "source": "과학기술정보통신부",
-   "kind": "government",
-   "date": "2026-12-09",
-   "title": "한국, 경제협력개발기구와 함께 국제 인공지능 컴퓨트 정책 협력 이끈다",
-   "summary": "- 한국‧영국의 지원으로 경제협력개발기구 인공지능 컴퓨트 협력사업의 첫 정책 대화 개최 - 한국의 인공지능 정책 방향과 경험을 공유하고 회원국을 위한 인공지능 컴퓨트 정책 도구 개발에 주도적으로 참여 -",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188070",
-   "score": 1,
-   "domains": [],
-   "method": "정책·규제"
-  },
-  {
-   "id": "7ac7363a03",
-   "src": "nist",
-   "source": "미국 NIST",
-   "kind": "government",
-   "date": "2026-12-09",
-   "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
-   "summary": "NIST has released a draft of its SI Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0.",
-   "link": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
-   "score": 1,
-   "domains": [],
-   "method": "연구·보고서"
-  },
-  {
-   "id": "94b2cf7dfd",
-   "src": "msit",
-   "source": "과학기술정보통신부",
-   "kind": "government",
-   "date": "2026-12-09",
-   "title": "인공지능과 함께 일하는 시대, 노동의 권리와 책임을 묻다 제3회 ｢인공지능 쟁점 공론화 시민토론회｣ 개최",
-   "summary": "- 100명의 시민토론단이 참여하는 제3회 ｢인공지능 쟁점 공론화 시민토론회｣ 개최 -- ‘인공지능과 노동의 미래’를 주제로 채용 관련 인공지능 의사결정의 활용 범위와 노동자의 경험·지식을 인공지능이 학습하는 경우 권리 보호 필요성과 방식 논의 -- 인공지능 기술과 노동의 공존을 위한 정부·기업·노동자 등 각 주체의 역할과 사회적 과제 모색 -",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188071",
-   "score": 1,
-   "domains": [],
-   "method": "정책·규제"
-  },
-  {
-   "id": "ead3d648f7",
-   "src": "msit",
-   "source": "과학기술정보통신부",
-   "kind": "government",
-   "date": "2026-12-09",
-   "title": "‘정보보호산업이 만드는 모두가 안전한 인공지능 대전환 시대’ ‘2026 정보보호 산업인의 밤’ 기념행사 개최",
-   "summary": "- “정보보호산업이 만드는 모두가 안전한 인공지능 대전환 시대” 주제로 산학연 관계자 200명 참여 - - 정보보호 산업발전 유공자에 표창·상장 수여 등 민관학 협력 의지 다져 -",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188066",
-   "score": 1,
-   "domains": [
-    "보안·규제"
-   ],
-   "method": "파트너십"
   }
  ]
 }
