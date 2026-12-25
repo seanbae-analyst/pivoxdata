@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-24",
+ "built_at": "2026-12-25",
  "page": "https://data.pivoxquant.com/",
  "topics": [
   {
@@ -313,11 +313,11 @@
     {
      "id": "dom-all",
      "k": "IT 영역 · 한눈에",
-     "big": "105건",
+     "big": "106건",
      "bl": "최근 30일 회사·정부 공식 AX 발표 · 한 발표가 여러 영역에 들 수 있어요",
      "title": "발표가 가장 많은 IT 영역은 AI 에이전트",
      "easy": "",
-     "body": "AI 에이전트 60건 · 클라우드·인프라 24건 · 보안·규제 23건 · CRM·고객 13건 · 데이터·분석 10건 · 업무 도구 9건 · ERP·백오피스 4건",
+     "body": "AI 에이전트 61건 · 클라우드·인프라 25건 · 보안·규제 24건 · CRM·고객 13건 · 데이터·분석 10건 · 업무 도구 9건 · ERP·백오피스 4건",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -325,18 +325,18 @@
        "items": [
         {
          "name": "AI 에이전트",
-         "value": 60,
-         "label": "60건"
+         "value": 61,
+         "label": "61건"
         },
         {
          "name": "클라우드·인프라",
-         "value": 24,
-         "label": "24건"
+         "value": 25,
+         "label": "25건"
         },
         {
          "name": "보안·규제",
-         "value": 23,
-         "label": "23건"
+         "value": 24,
+         "label": "24건"
         },
         {
          "name": "CRM·고객",
@@ -355,11 +355,11 @@
     {
      "id": "dom-agents",
      "k": "IT 영역 · AI 에이전트",
-     "big": "60건",
-     "bl": "최근 30일 공식 발표(그 전 30일 69건) · 스스로 일하는 AI·업무 자동화 이야기",
+     "big": "61건",
+     "bl": "최근 30일 공식 발표(그 전 30일 64건) · 스스로 일하는 AI·업무 자동화 이야기",
      "title": "AI 에이전트, McKinsey 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: SK텔레콤 12/23 — SKT-싱텔, 6G 공동 백서 발간 미래 통신 기술 협력 강화 · Snowflake 12/22 — Snowflake AI Functions in 2026: AI at Enterprise Scale · Amazon 12/21 — Amazon and Instinct partner to make agentic shopping easier",
+     "body": "최근: Capgemini 12/24 — Digital sovereignty by design: Building the autonomous enterprise · SK텔레콤 12/23 — SKT-싱텔, 6G 공동 백서 발간 미래 통신 기술 협력 강화 · Snowflake 12/22 — Snowflake AI Functions in 2026: AI at Enterprise Scale",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -376,14 +376,14 @@
          "label": "10건"
         },
         {
-         "name": "Amazon",
+         "name": "Capgemini",
          "value": 6,
          "label": "6건"
         },
         {
-         "name": "Capgemini",
-         "value": 5,
-         "label": "5건"
+         "name": "Amazon",
+         "value": 6,
+         "label": "6건"
         },
         {
          "name": "과학기술정보통신부",
@@ -397,11 +397,11 @@
     {
      "id": "dom-cloud",
      "k": "IT 영역 · 클라우드·인프라",
-     "big": "24건",
+     "big": "25건",
      "bl": "최근 30일 공식 발표(그 전 30일 36건) · 클라우드·데이터센터·칩·주권 AI 이야기",
      "title": "클라우드·인프라, 과학기술정보통신부 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: 과학기술정보통신부 12/23 — 국산 AI 반도체와 피지컬 AI로 국민의 생명을 구한다 · 과학기술정보통신부 12/22 — 과기정통부, 금융권과 국산 인공지능 반도체 활용확산 논의...분야별 연속 간담회 첫발 · 과학기술정보통신부 12/22 — 과기정통부, 인공지능 기반 시설 전문기업 출범 위한 SK브로드밴드 분할 조건부 인가",
+     "body": "최근: Capgemini 12/24 — Digital sovereignty by design: Building the autonomous enterprise · 과학기술정보통신부 12/23 — 국산 AI 반도체와 피지컬 AI로 국민의 생명을 구한다 · 과학기술정보통신부 12/22 — 과기정통부, 금융권과 국산 인공지능 반도체 활용확산 논의...분야별 연속 간담회 첫발",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -423,12 +423,12 @@
          "label": "3건"
         },
         {
-         "name": "영국 정부",
-         "value": 1,
-         "label": "1건"
+         "name": "Capgemini",
+         "value": 2,
+         "label": "2건"
         },
         {
-         "name": "Snowflake",
+         "name": "영국 정부",
          "value": 1,
          "label": "1건"
         }
@@ -439,11 +439,11 @@
     {
      "id": "dom-security",
      "k": "IT 영역 · 보안·규제",
-     "big": "23건",
-     "bl": "최근 30일 공식 발표(그 전 30일 27건) · AI 보안·안전·법·규제 이야기",
+     "big": "24건",
+     "bl": "최근 30일 공식 발표(그 전 30일 23건) · AI 보안·안전·법·규제 이야기",
      "title": "보안·규제, 과학기술정보통신부 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: SK텔레콤 12/23 — SKT-싱텔, 6G 공동 백서 발간 미래 통신 기술 협력 강화 · 과학기술정보통신부 12/18 — 인공지능 기본법 제도개선 방안 공청회 개최 · 과학기술정보통신부 12/18 — 인공지능 학습을 통해 지자체의 재난‧안전 역량을 높이고, 도시정비사업 등 주민총회에 온라인으로 참여한다.",
+     "body": "최근: Capgemini 12/24 — Digital sovereignty by design: Building the autonomous enterprise · SK텔레콤 12/23 — SKT-싱텔, 6G 공동 백서 발간 미래 통신 기술 협력 강화 · 과학기술정보통신부 12/18 — 인공지능 기본법 제도개선 방안 공청회 개최",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -566,7 +566,7 @@
      "id": "dom-work",
      "k": "IT 영역 · 업무 도구",
      "big": "9건",
-     "bl": "최근 30일 공식 발표(그 전 30일 24건) · 전 직원이 쓰는 AI 도구·협업 이야기",
+     "bl": "최근 30일 공식 발표(그 전 30일 23건) · 전 직원이 쓰는 AI 도구·협업 이야기",
      "title": "업무 도구, McKinsey 발표가 가장 많아요",
      "easy": "",
      "body": "최근: Capgemini 12/21 — What agentic AI could change about employee and customer support · Capgemini 12/18 — How AI can help HR teams be more human · McKinsey 12/14 — State of Customer Care 2027: Leaders pull ahead in race to agentic value",
@@ -641,23 +641,54 @@
  ],
  "events": [
   {
-   "key": "hftop:deepseek-ai/DeepSeek-V3.2:2026-12-24",
-   "subject": "hf:deepseek-ai/DeepSeek-V3.2",
-   "kind": "새로 진입",
-   "tier": "small",
-   "score": 18,
+   "key": "hf:meta-models/Muse-Glimmer-1.5-30B",
+   "subject": "hf:meta-models/Muse-Glimmer-1.5-30B",
+   "kind": "새 1위",
+   "tier": "big",
+   "score": 45,
    "topic": "ai",
-   "headline": "다운로드 상위 20에 새로: deepseek‑ai/​DeepSeek‑V3.2",
+   "headline": "Hugging Face 트렌딩 1위가 바뀌었습니다: meta‑models/​Muse‑Glimmer‑1.5‑30B",
    "card": {
-    "id": "ch-hftop",
-    "k": "오픈 모델",
-    "big": "1개",
-    "bl": "다운로드 상위 20에 새로 든 모델",
-    "title": "다운로드 상위 20에 새로: deepseek‑ai/​DeepSeek‑V3.2",
-    "easy": "많이 내려받는 오픈 AI 모델 상위 20위 안에 새 얼굴이 들어왔어요.",
-    "body": "deepseek‑ai/​DeepSeek‑V3.2(1,407만).",
-    "src": "Hugging Face 다운로드 상위 · 2026-12-24",
-    "viz": []
+    "id": "ev-hf-trending",
+    "k": "빅 케이스 · 오픈 모델",
+    "big": "5.4만",
+    "bl": "30일 다운로드",
+    "title": "Hugging Face 트렌딩 1위가 바뀌었습니다: meta‑models/​Muse‑Glimmer‑1.5‑30B",
+    "easy": "지금 가장 주목받는 오픈 AI 모델이 바뀌었어요.",
+    "body": "image‑text‑to‑text · 2026-12-10 공개. 직전 1위는 mistralai/​NemoChonk‑Nano‑95B‑A7B‑Preview.",
+    "src": "Hugging Face 트렌딩 · 2026-12-25",
+    "viz": [
+     {
+      "kind": "rank",
+      "items": [
+       {
+        "name": "Muse-Glimmer-1.5-30B",
+        "value": 1516,
+        "label": "5.4만"
+       },
+       {
+        "name": "NemoChonk-Nano-95B-A7B-Preview",
+        "value": 1336,
+        "label": "3.9만"
+       },
+       {
+        "name": "DeepSeek-V4.1-Flash-1214",
+        "value": 826,
+        "label": "20만"
+       },
+       {
+        "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+        "value": 765,
+        "label": "1.6만"
+       },
+       {
+        "name": "Qwen4-35B-A3B",
+        "value": 736,
+        "label": "52만"
+       }
+      ]
+     }
+    ]
    }
   }
  ],
@@ -740,17 +771,17 @@
   {
    "group": "domain",
    "id": "dom-agents",
-   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 60건, 그 전 30일 69건 · 발표가 많은 곳: McKinsey 12건, Salesforce 10건, Amazon 6건"
+   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 61건, 그 전 30일 64건 · 발표가 많은 곳: McKinsey 12건, Salesforce 10건, Capgemini 6건"
   },
   {
    "group": "domain",
    "id": "dom-cloud",
-   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 24건, 그 전 30일 36건 · 발표가 많은 곳: 과학기술정보통신부 7건, McKinsey 5건, Salesforce 3건"
+   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 25건, 그 전 30일 36건 · 발표가 많은 곳: 과학기술정보통신부 7건, McKinsey 5건, Salesforce 3건"
   },
   {
    "group": "domain",
    "id": "dom-security",
-   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 23건, 그 전 30일 27건 · 발표가 많은 곳: 과학기술정보통신부 9건, SK텔레콤 3건, Salesforce 2건"
+   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 24건, 그 전 30일 23건 · 발표가 많은 곳: 과학기술정보통신부 9건, SK텔레콤 3건, Salesforce 2건"
   },
   {
    "group": "domain",
@@ -765,7 +796,7 @@
   {
    "group": "domain",
    "id": "dom-work",
-   "text": "IT 영역 업무 도구(전 직원이 쓰는 AI 도구·협업): 최근 30일 회사·정부 공식 AX 발표 9건, 그 전 30일 24건 · 발표가 많은 곳: McKinsey 3건, Capgemini 2건, OpenAI 2건"
+   "text": "IT 영역 업무 도구(전 직원이 쓰는 AI 도구·협업): 최근 30일 회사·정부 공식 AX 발표 9건, 그 전 30일 23건 · 발표가 많은 곳: McKinsey 3건, Capgemini 2건, OpenAI 2건"
   },
   {
    "group": "domain",
@@ -978,17 +1009,21 @@
    "method": "파트너십"
   },
   {
-   "id": "ad0ca74453",
-   "src": "ukgov",
-   "source": "영국 정부",
-   "kind": "government",
-   "date": "2026-12-11",
-   "title": "MHRA seeks views on software and AI medical devices improvements",
-   "summary": "Draft guidance on Predetermined Change Control Plans marks first commitment delivered following Government’s response to National Commission's recommendations.",
-   "link": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
-   "score": 4,
-   "domains": [],
-   "method": "정책·규제"
+   "id": "b6adc88a72",
+   "src": "capgemini",
+   "source": "Capgemini",
+   "kind": "company",
+   "date": "2026-12-24",
+   "title": "Digital sovereignty by design: Building the autonomous enterprise",
+   "summary": "AI enables greater autonomy, allowing organizations to manage tasks and day-to-day operations with little or no human input. But as organizations embrace this autonomy they must also consider how can AI operate effectively, securely, and at scale. Without addressing these three areas can prevent many AI pilots from moving into production. The post Digital sovereignty by design: Building the autonomous enterprise appeared first on Capgemini .",
+   "link": "https://www.capgemini.com/insights/expert-perspectives/digital-sovereignty-by-design-building-the-autonomous-enterprise/",
+   "score": 3,
+   "domains": [
+    "클라우드·인프라",
+    "보안·규제",
+    "AI 에이전트"
+   ],
+   "method": "시범 도입"
   },
   {
    "id": "03a74b258c",
@@ -1060,21 +1095,6 @@
    "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
    "score": 3,
    "domains": [],
-   "method": "연구·보고서"
-  },
-  {
-   "id": "2742f96807",
-   "src": "mckinsey",
-   "source": "McKinsey",
-   "kind": "research",
-   "date": "2026-12-11",
-   "title": "Scaling agentic AI across the healthcare revenue cycle",
-   "summary": "Most health systems now use AI in the revenue cycle, but few have seen tangible results. Success stems from partnering across functions and building agentic systems for orchestration, intelligence, and quality control.",
-   "link": "https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle",
-   "score": 3,
-   "domains": [
-    "AI 에이전트"
-   ],
    "method": "연구·보고서"
   },
   {
@@ -1366,21 +1386,6 @@
    "score": 1,
    "domains": [],
    "method": "정책·규제"
-  },
-  {
-   "id": "3a49355bfc",
-   "src": "msit",
-   "source": "과학기술정보통신부",
-   "kind": "government",
-   "date": "2026-12-11",
-   "title": "감염병 위험 관리, 인공지능으로 더 똑똑하게 가상 모형으로 더 안전하게!",
-   "summary": "- 류제명 제2차관, 인공지능·가상 모형 기반 감염병 관리시스템 실증 현장 방문 -- 인공지능으로 공기 중 바이러스와 환자 위험도를 분석하고 가상 모형으로 병실 공조를 최적 설계 - - 실험실의 기술을 현장에 적용 … 국민 체감 인공지능 전환 가속화 -",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188087",
-   "score": 1,
-   "domains": [
-    "보안·규제"
-   ],
-   "method": "시범 도입"
   }
  ]
 }
