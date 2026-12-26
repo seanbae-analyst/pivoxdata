@@ -2,58 +2,6 @@
  "note": "every change build.mjs found, 60 days; social/plan.mjs drafts from it",
  "log": [
   {
-   "date": "2026-10-27",
-   "key": "hftr:Nanbeige/Nanbeige4.3-33B:2026-10-27",
-   "subject": "hf:Nanbeige/Nanbeige4.3-33B",
-   "kind": "새로 진입",
-   "tier": "small",
-   "score": 12,
-   "topic": "ai",
-   "headline": "트렌딩 상위 5에 새로: Nanbeige/​Nanbeige4.3‑33B",
-   "card": {
-    "id": "ch-hftr",
-    "k": "오픈 모델",
-    "big": "3위",
-    "bl": "Hugging Face 트렌딩",
-    "title": "트렌딩 상위 5에 새로: Nanbeige/​Nanbeige4.3‑33B",
-    "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
-    "body": "text‑generation · 2026-10-24 공개.",
-    "src": "Hugging Face 트렌딩 · 2026-10-27",
-    "viz": [
-     {
-      "kind": "rank",
-      "items": [
-       {
-        "name": "DeepSeek-V4.1-Flash-1017",
-        "value": 1021,
-        "label": "9.6만"
-       },
-       {
-        "name": "flint",
-        "value": 897,
-        "label": "8,470"
-       },
-       {
-        "name": "Nanbeige4.3-33B",
-        "value": 616,
-        "label": "2,787"
-       },
-       {
-        "name": "Spark-X2.6-4B",
-        "value": 597,
-        "label": "4,726"
-       },
-       {
-        "name": "flux-3-image-klein-comfy",
-        "value": 426,
-        "label": "70만"
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
    "date": "2026-10-28",
    "key": "hf:RecursiveSI/flint",
    "subject": "hf:RecursiveSI/flint",
@@ -8117,6 +8065,79 @@
         "name": "Qwen4-35B-A3B",
         "value": 736,
         "label": "52만"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "key": "hftop:hexgrad/Kokoro-82M:2026-12-26",
+   "subject": "hf:hexgrad/Kokoro-82M",
+   "kind": "새로 진입",
+   "tier": "small",
+   "score": 18,
+   "topic": "ai",
+   "headline": "다운로드 상위 20에 새로: hexgrad/​Kokoro‑82M",
+   "card": {
+    "id": "ch-hftop",
+    "k": "오픈 모델",
+    "big": "1개",
+    "bl": "다운로드 상위 20에 새로 든 모델",
+    "title": "다운로드 상위 20에 새로: hexgrad/​Kokoro‑82M",
+    "easy": "많이 내려받는 오픈 AI 모델 상위 20위 안에 새 얼굴이 들어왔어요.",
+    "body": "hexgrad/​Kokoro‑82M(1,383만).",
+    "src": "Hugging Face 다운로드 상위 · 2026-12-26",
+    "viz": []
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "key": "hftr:zai-org/GLM-5.4:2026-12-26",
+   "subject": "hf:zai-org/GLM-5.4",
+   "kind": "새로 진입",
+   "tier": "small",
+   "score": 12,
+   "topic": "ai",
+   "headline": "트렌딩 상위 5에 새로: zai‑org/​GLM‑5.4",
+   "card": {
+    "id": "ch-hftr",
+    "k": "오픈 모델",
+    "big": "3위",
+    "bl": "Hugging Face 트렌딩",
+    "title": "트렌딩 상위 5에 새로: zai‑org/​GLM‑5.4",
+    "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
+    "body": "text‑generation · 2026-12-01 공개.",
+    "src": "Hugging Face 트렌딩 · 2026-12-26",
+    "viz": [
+     {
+      "kind": "rank",
+      "items": [
+       {
+        "name": "Muse-Glimmer-1.5-30B",
+        "value": 1220,
+        "label": "6.5만"
+       },
+       {
+        "name": "NemoChonk-Nano-95B-A7B-Preview",
+        "value": 964,
+        "label": "4.7만"
+       },
+       {
+        "name": "GLM-5.4",
+        "value": 765,
+        "label": "9,103"
+       },
+       {
+        "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+        "value": 710,
+        "label": "1.9만"
+       },
+       {
+        "name": "DeepSeek-V4.1-Flash-1214",
+        "value": 708,
+        "label": "21만"
        }
       ]
      }
