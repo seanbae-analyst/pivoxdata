@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-28",
+ "built_at": "2026-12-29",
  "page": "https://data.pivoxquant.com/",
  "topics": [
   {
@@ -313,11 +313,11 @@
     {
      "id": "dom-all",
      "k": "IT 영역 · 한눈에",
-     "big": "103건",
+     "big": "106건",
      "bl": "최근 30일 회사·정부 공식 AX 발표 · 한 발표가 여러 영역에 들 수 있어요",
      "title": "발표가 가장 많은 IT 영역은 AI 에이전트",
      "easy": "",
-     "body": "AI 에이전트 60건 · 클라우드·인프라 24건 · 보안·규제 23건 · CRM·고객 13건 · 데이터·분석 10건 · 업무 도구 9건 · ERP·백오피스 4건",
+     "body": "AI 에이전트 61건 · 클라우드·인프라 26건 · 보안·규제 24건 · CRM·고객 13건 · 데이터·분석 10건 · 업무 도구 9건 · ERP·백오피스 4건",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -325,18 +325,18 @@
        "items": [
         {
          "name": "AI 에이전트",
-         "value": 60,
-         "label": "60건"
+         "value": 61,
+         "label": "61건"
         },
         {
          "name": "클라우드·인프라",
-         "value": 24,
-         "label": "24건"
+         "value": 26,
+         "label": "26건"
         },
         {
          "name": "보안·규제",
-         "value": 23,
-         "label": "23건"
+         "value": 24,
+         "label": "24건"
         },
         {
          "name": "CRM·고객",
@@ -355,11 +355,11 @@
     {
      "id": "dom-agents",
      "k": "IT 영역 · AI 에이전트",
-     "big": "60건",
-     "bl": "최근 30일 공식 발표(그 전 30일 52건) · 스스로 일하는 AI·업무 자동화 이야기",
+     "big": "61건",
+     "bl": "최근 30일 공식 발표(그 전 30일 51건) · 스스로 일하는 AI·업무 자동화 이야기",
      "title": "AI 에이전트, McKinsey 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: Capgemini 12/24 — Digital sovereignty by design: Building the autonomous enterprise · SK텔레콤 12/23 — SKT-싱텔, 6G 공동 백서 발간 미래 통신 기술 협력 강화 · Snowflake 12/22 — Snowflake AI Functions in 2026: AI at Enterprise Scale",
+     "body": "최근: McKinsey 12/28 — Five ecommerce trends in 2027: How agentic AI will reshape the way we shop · Capgemini 12/24 — Digital sovereignty by design: Building the autonomous enterprise · SK텔레콤 12/23 — SKT-싱텔, 6G 공동 백서 발간 미래 통신 기술 협력 강화",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -367,8 +367,8 @@
        "items": [
         {
          "name": "McKinsey",
-         "value": 12,
-         "label": "12건"
+         "value": 13,
+         "label": "13건"
         },
         {
          "name": "Salesforce",
@@ -397,11 +397,11 @@
     {
      "id": "dom-cloud",
      "k": "IT 영역 · 클라우드·인프라",
-     "big": "24건",
+     "big": "26건",
      "bl": "최근 30일 공식 발표(그 전 30일 31건) · 클라우드·데이터센터·칩·주권 AI 이야기",
      "title": "클라우드·인프라, 과학기술정보통신부 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: Capgemini 12/24 — Digital sovereignty by design: Building the autonomous enterprise · 과학기술정보통신부 12/23 — 국산 AI 반도체와 피지컬 AI로 국민의 생명을 구한다 · 과학기술정보통신부 12/22 — 과기정통부, 금융권과 국산 인공지능 반도체 활용확산 논의...분야별 연속 간담회 첫발",
+     "body": "최근: SK텔레콤 12/29 — 사진으로 보는 2026년 SKT의 발자취 · SK텔레콤 12/29 — [영상] 사진으로 보는 2026년 SKT의 발자취 · Capgemini 12/24 — Digital sovereignty by design: Building the autonomous enterprise",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -418,6 +418,11 @@
          "label": "5건"
         },
         {
+         "name": "SK텔레콤",
+         "value": 3,
+         "label": "3건"
+        },
+        {
          "name": "Salesforce",
          "value": 3,
          "label": "3건"
@@ -426,11 +431,6 @@
          "name": "Capgemini",
          "value": 2,
          "label": "2건"
-        },
-        {
-         "name": "영국 정부",
-         "value": 1,
-         "label": "1건"
         }
        ]
       }
@@ -439,11 +439,11 @@
     {
      "id": "dom-security",
      "k": "IT 영역 · 보안·규제",
-     "big": "23건",
+     "big": "24건",
      "bl": "최근 30일 공식 발표(그 전 30일 19건) · AI 보안·안전·법·규제 이야기",
      "title": "보안·규제, 과학기술정보통신부 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: Capgemini 12/24 — Digital sovereignty by design: Building the autonomous enterprise · SK텔레콤 12/23 — SKT-싱텔, 6G 공동 백서 발간 미래 통신 기술 협력 강화 · 과학기술정보통신부 12/18 — 인공지능 기본법 제도개선 방안 공청회 개최",
+     "body": "최근: SK텔레콤 12/29 — [영상] 사진으로 보는 2026년 SKT의 발자취 · Capgemini 12/24 — Digital sovereignty by design: Building the autonomous enterprise · SK텔레콤 12/23 — SKT-싱텔, 6G 공동 백서 발간 미래 통신 기술 협력 강화",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -456,8 +456,8 @@
         },
         {
          "name": "SK텔레콤",
-         "value": 3,
-         "label": "3건"
+         "value": 4,
+         "label": "4건"
         },
         {
          "name": "Salesforce",
@@ -641,50 +641,50 @@
  ],
  "events": [
   {
-   "key": "hf:zai-org/GLM-5.4",
-   "subject": "hf:zai-org/GLM-5.4",
+   "key": "hf:TelegramMessenger/TinyASR",
+   "subject": "hf:TelegramMessenger/TinyASR",
    "kind": "새 1위",
    "tier": "big",
    "score": 45,
    "topic": "ai",
-   "headline": "Hugging Face 트렌딩 1위가 바뀌었습니다: zai‑org/​GLM‑5.4",
+   "headline": "Hugging Face 트렌딩 1위가 바뀌었습니다: TelegramMessenger/​TinyASR",
    "card": {
     "id": "ev-hf-trending",
     "k": "빅 케이스 · 오픈 모델",
-    "big": "♥ 1,107",
+    "big": "♥ 1,279",
     "bl": "좋아요",
-    "title": "Hugging Face 트렌딩 1위가 바뀌었습니다: zai‑org/​GLM‑5.4",
+    "title": "Hugging Face 트렌딩 1위가 바뀌었습니다: TelegramMessenger/​TinyASR",
     "easy": "지금 가장 주목받는 오픈 AI 모델이 바뀌었어요.",
-    "body": "text‑generation · 2026-12-01 공개. 직전 1위는 meta‑models/​Muse‑Glimmer‑1.5‑30B.",
-    "src": "Hugging Face 트렌딩 · 2026-12-28",
+    "body": "automatic‑speech‑recognition · 2026-12-17 공개. 직전 1위는 zai‑org/​GLM‑5.4.",
+    "src": "Hugging Face 트렌딩 · 2026-12-29",
     "viz": [
      {
       "kind": "rank",
       "items": [
        {
+        "name": "TinyASR",
+        "value": 1004,
+        "label": "0"
+       },
+       {
         "name": "GLM-5.4",
-        "value": 898,
-        "label": "1.4만"
+        "value": 976,
+        "label": "1.6만"
        },
        {
         "name": "Muse-Glimmer-1.5-30B",
-        "value": 752,
-        "label": "8.4만"
+        "value": 655,
+        "label": "9.1만"
        },
        {
-        "name": "NemoChonk-Nano-95B-A7B-Preview",
-        "value": 674,
-        "label": "5.2만"
+        "name": "Neutrino-2",
+        "value": 598,
+        "label": "1.5만"
        },
        {
         "name": "Qwen4-35B-A3B",
-        "value": 614,
-        "label": "57만"
-       },
-       {
-        "name": "TinyASR",
-        "value": 579,
-        "label": "0"
+        "value": 591,
+        "label": "58만"
        }
       ]
      }
@@ -692,152 +692,50 @@
    }
   },
   {
-   "key": "rank1:npm:@anthropic-ai/sdk:2026-12-21",
-   "subject": "pkg:@anthropic-ai/sdk",
-   "kind": "순위",
-   "tier": "small",
-   "score": 35,
-   "topic": "ai",
-   "headline": "npm에서 가장 빨리 크는 AI 패키지가 바뀌었습니다: Anthropic",
-   "card": {
-    "id": "ch-rank1-npm",
-    "k": "npm 순위",
-    "big": "+5.0%p",
-    "bl": "인기 패키지보다 더 늘어난 폭 · 4주",
-    "title": "npm에서 가장 빨리 크는 AI 패키지가 바뀌었습니다: Anthropic",
-    "easy": "npm에서 다른 패키지들보다 가장 빨리 크는 AI 도구가 바뀌었어요.",
-    "body": "지난번 1위는 AI SDK용 DeepSeek.",
-    "src": "npm 평일 다운로드 · 12월 21일 주까지 4주",
-    "viz": [
-     {
-      "kind": "rank",
-      "items": [
-       {
-        "name": "Anthropic",
-        "value": 0.0496,
-        "label": "+5.0%p"
-       },
-       {
-        "name": "Google GenAI",
-        "value": 0.049,
-        "label": "+4.9%p"
-       },
-       {
-        "name": "DeepSeek",
-        "value": 0.0403,
-        "label": "+4.0%p"
-       },
-       {
-        "name": "OpenAI",
-        "value": 0.0207,
-        "label": "+2.1%p"
-       },
-       {
-        "name": "MCP SDK",
-        "value": 0.0175,
-        "label": "+1.7%p"
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "key": "top3:pypi:sglang+mcp:2026-12-21",
-   "subject": "pkg:sglang",
-   "kind": "순위",
-   "tier": "small",
-   "score": 25,
-   "topic": "ai",
-   "headline": "SGLang, PyPI 성장 상위 3에 새로",
-   "card": {
-    "id": "ch-top3-pypi",
-    "k": "PyPI 순위",
-    "big": "+76.1%p",
-    "bl": "인기 패키지보다 더 늘어난 폭 · 4주",
-    "title": "SGLang, PyPI 성장 상위 3에 새로",
-    "easy": "빨리 크는 AI 도구 상위 3위 안에 새로 들어왔어요.",
-    "body": "상위 3: FastMCP(+79.0%p), SGLang(+76.1%p), MCP SDK(+17.8%p).",
-    "src": "PyPI 평일 다운로드 · 12월 21일 주까지 4주",
-    "viz": [
-     {
-      "kind": "rank",
-      "items": [
-       {
-        "name": "FastMCP",
-        "value": 0.7898,
-        "label": "+79.0%p"
-       },
-       {
-        "name": "SGLang",
-        "value": 0.7609,
-        "label": "+76.1%p"
-       },
-       {
-        "name": "MCP SDK",
-        "value": 0.1776,
-        "label": "+17.8%p"
-       },
-       {
-        "name": "LiteLLM",
-        "value": 0.163,
-        "label": "+16.3%p"
-       },
-       {
-        "name": "LangChain",
-        "value": 0.0856,
-        "label": "+8.6%p"
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "key": "hftr:TelegramMessenger/TinyASR:2026-12-28",
-   "subject": "hf:TelegramMessenger/TinyASR",
+   "key": "hftr:FermionResearch/Neutrino-2:2026-12-29",
+   "subject": "hf:FermionResearch/Neutrino-2",
    "kind": "새로 진입",
    "tier": "small",
    "score": 12,
    "topic": "ai",
-   "headline": "트렌딩 상위 5에 새로: TelegramMessenger/​TinyASR",
+   "headline": "트렌딩 상위 5에 새로: FermionResearch/​Neutrino‑2",
    "card": {
     "id": "ch-hftr",
     "k": "오픈 모델",
-    "big": "5위",
+    "big": "4위",
     "bl": "Hugging Face 트렌딩",
-    "title": "트렌딩 상위 5에 새로: TelegramMessenger/​TinyASR",
+    "title": "트렌딩 상위 5에 새로: FermionResearch/​Neutrino‑2",
     "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
-    "body": "automatic‑speech‑recognition · 2026-12-17 공개.",
-    "src": "Hugging Face 트렌딩 · 2026-12-28",
+    "body": "text‑generation · 2026-12-23 공개.",
+    "src": "Hugging Face 트렌딩 · 2026-12-29",
     "viz": [
      {
       "kind": "rank",
       "items": [
        {
+        "name": "TinyASR",
+        "value": 1004,
+        "label": "0"
+       },
+       {
         "name": "GLM-5.4",
-        "value": 898,
-        "label": "1.4만"
+        "value": 976,
+        "label": "1.6만"
        },
        {
         "name": "Muse-Glimmer-1.5-30B",
-        "value": 752,
-        "label": "8.4만"
+        "value": 655,
+        "label": "9.1만"
        },
        {
-        "name": "NemoChonk-Nano-95B-A7B-Preview",
-        "value": 674,
-        "label": "5.2만"
+        "name": "Neutrino-2",
+        "value": 598,
+        "label": "1.5만"
        },
        {
         "name": "Qwen4-35B-A3B",
-        "value": 614,
-        "label": "57만"
-       },
-       {
-        "name": "TinyASR",
-        "value": 579,
-        "label": "0"
+        "value": 591,
+        "label": "58만"
        }
       ]
      }
@@ -924,17 +822,17 @@
   {
    "group": "domain",
    "id": "dom-agents",
-   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 60건, 그 전 30일 52건 · 발표가 많은 곳: McKinsey 12건, Salesforce 10건, Capgemini 6건"
+   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 61건, 그 전 30일 51건 · 발표가 많은 곳: McKinsey 13건, Salesforce 10건, Capgemini 6건"
   },
   {
    "group": "domain",
    "id": "dom-cloud",
-   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 24건, 그 전 30일 31건 · 발표가 많은 곳: 과학기술정보통신부 6건, McKinsey 5건, Salesforce 3건"
+   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 26건, 그 전 30일 31건 · 발표가 많은 곳: 과학기술정보통신부 6건, McKinsey 5건, SK텔레콤 3건"
   },
   {
    "group": "domain",
    "id": "dom-security",
-   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 23건, 그 전 30일 19건 · 발표가 많은 곳: 과학기술정보통신부 8건, SK텔레콤 3건, Salesforce 2건"
+   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 24건, 그 전 30일 19건 · 발표가 많은 곳: 과학기술정보통신부 8건, SK텔레콤 4건, Salesforce 2건"
   },
   {
    "group": "domain",
@@ -1136,32 +1034,6 @@
    "method": "전사 배포"
   },
   {
-   "id": "0baae4aaf0",
-   "src": "eu",
-   "source": "EU 집행위원회",
-   "kind": "government",
-   "date": "2026-12-15",
-   "title": "Remarks by Executive Vice-President Mînzatu on the Quality Jobs Act",
-   "summary": "European Commission Speech Strasbourg, 15 Dec 2026 The world of work has changed. Our rules must keep pace. Twenty years ago, we did not have AI or today's always-on culture. Today, the European Commission is pr...",
-   "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2839",
-   "score": 4,
-   "domains": [],
-   "method": "정책·규제"
-  },
-  {
-   "id": "bebdeb683b",
-   "src": "msit",
-   "source": "과학기술정보통신부",
-   "kind": "government",
-   "date": "2026-12-15",
-   "title": "대한민국 첨단바이오 대도약, ‘바이오 데이터와 인공지능’으로 연다",
-   "summary": "- 과기정통부, 「제1회 바이오 융합 혁신 포럼」 개최… 미·일·유럽 바이오 데이터 분야 선도자들과 국제 바이오 데이터 전략 논의 -- 국가생명연구자원정보센터(KOBIC), 국제 염기서열 데이터베이스 협력체 (INSDC) 세계 4번째 가입 -- 2030년 인공지능 바이오 기반 시설 구축, 2035년 인체 모사 기반 모델 등 국가 미래상 실현 박차 -",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188105",
-   "score": 4,
-   "domains": [],
-   "method": "파트너십"
-  },
-  {
    "id": "b6adc88a72",
    "src": "capgemini",
    "source": "Capgemini",
@@ -1208,32 +1080,6 @@
     "AI 에이전트"
    ],
    "method": "파트너십"
-  },
-  {
-   "id": "497001d711",
-   "src": "anthropic",
-   "source": "Anthropic",
-   "kind": "company",
-   "date": "2026-12-15",
-   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-   "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
-   "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-   "score": 3,
-   "domains": [],
-   "method": "정책·규제"
-  },
-  {
-   "id": "0d209b3909",
-   "src": "mckinsey",
-   "source": "McKinsey",
-   "kind": "research",
-   "date": "2026-12-15",
-   "title": "The trust imperative: Getting AI-era financial metrics right",
-   "summary": "Our study revealed flaws in how popular LLMs retrieve figures and calculate metrics. Here’s what investors, analysts, and CFOs need to know.",
-   "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-trust-imperative-getting-ai-era-financial-metrics-right",
-   "score": 2,
-   "domains": [],
-   "method": "연구·보고서"
   },
   {
    "id": "95e2985689",
