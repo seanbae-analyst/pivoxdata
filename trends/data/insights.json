@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-30",
+ "built_at": "2026-12-31",
  "page": "https://data.pivoxquant.com/",
  "topics": [
   {
@@ -313,11 +313,11 @@
     {
      "id": "dom-all",
      "k": "IT 영역 · 한눈에",
-     "big": "98건",
+     "big": "93건",
      "bl": "최근 30일 회사·정부 공식 AX 발표 · 한 발표가 여러 영역에 들 수 있어요",
      "title": "발표가 가장 많은 IT 영역은 AI 에이전트",
      "easy": "",
-     "body": "AI 에이전트 54건 · 클라우드·인프라 24건 · 보안·규제 24건 · CRM·고객 13건 · 데이터·분석 9건 · 업무 도구 7건 · ERP·백오피스 4건",
+     "body": "AI 에이전트 51건 · 클라우드·인프라 24건 · 보안·규제 22건 · CRM·고객 13건 · 데이터·분석 8건 · 업무 도구 7건 · ERP·백오피스 3건",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -325,8 +325,8 @@
        "items": [
         {
          "name": "AI 에이전트",
-         "value": 54,
-         "label": "54건"
+         "value": 51,
+         "label": "51건"
         },
         {
          "name": "클라우드·인프라",
@@ -335,8 +335,8 @@
         },
         {
          "name": "보안·규제",
-         "value": 24,
-         "label": "24건"
+         "value": 22,
+         "label": "22건"
         },
         {
          "name": "CRM·고객",
@@ -345,8 +345,8 @@
         },
         {
          "name": "데이터·분석",
-         "value": 9,
-         "label": "9건"
+         "value": 8,
+         "label": "8건"
         }
        ]
       }
@@ -355,11 +355,11 @@
     {
      "id": "dom-agents",
      "k": "IT 영역 · AI 에이전트",
-     "big": "54건",
-     "bl": "최근 30일 공식 발표(그 전 30일 58건) · 스스로 일하는 AI·업무 자동화 이야기",
+     "big": "51건",
+     "bl": "최근 30일 공식 발표(그 전 30일 63건) · 스스로 일하는 AI·업무 자동화 이야기",
      "title": "AI 에이전트, McKinsey 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: McKinsey 12/28 — Five ecommerce trends in 2027: How agentic AI will reshape the way we shop · Capgemini 12/24 — Digital sovereignty by design: Building the autonomous enterprise · SK텔레콤 12/23 — SKT-싱텔, 6G 공동 백서 발간 미래 통신 기술 협력 강화",
+     "body": "최근: 과학기술정보통신부 12/30 — 과기정통부, 기업의 자율적인 인공지능 신뢰성 확보를 위한 「고영향 인공지능 신뢰성 검·인증 활용안내서」 발간 · 과학기술정보통신부 12/30 — 공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련 · McKinsey 12/28 — Five ecommerce trends in 2027: How agentic AI will reshape the way we shop",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -367,8 +367,8 @@
        "items": [
         {
          "name": "McKinsey",
-         "value": 11,
-         "label": "11건"
+         "value": 10,
+         "label": "10건"
         },
         {
          "name": "Salesforce",
@@ -376,19 +376,19 @@
          "label": "8건"
         },
         {
+         "name": "과학기술정보통신부",
+         "value": 7,
+         "label": "7건"
+        },
+        {
          "name": "Capgemini",
          "value": 6,
          "label": "6건"
         },
         {
-         "name": "Amazon",
-         "value": 5,
-         "label": "5건"
-        },
-        {
-         "name": "과학기술정보통신부",
-         "value": 5,
-         "label": "5건"
+         "name": "Snowflake",
+         "value": 4,
+         "label": "4건"
         }
        ]
       }
@@ -398,10 +398,10 @@
      "id": "dom-cloud",
      "k": "IT 영역 · 클라우드·인프라",
      "big": "24건",
-     "bl": "최근 30일 공식 발표(그 전 30일 33건) · 클라우드·데이터센터·칩·주권 AI 이야기",
+     "bl": "최근 30일 공식 발표(그 전 30일 34건) · 클라우드·데이터센터·칩·주권 AI 이야기",
      "title": "클라우드·인프라, 과학기술정보통신부 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: SK텔레콤 12/29 — 사진으로 보는 2026년 SKT의 발자취 · SK텔레콤 12/29 — [영상] 사진으로 보는 2026년 SKT의 발자취 · Capgemini 12/24 — Digital sovereignty by design: Building the autonomous enterprise",
+     "body": "최근: 과학기술정보통신부 12/30 — (보도참고) 27년 정부가 확보한 GPU 3.3만장, 산학연, 정부AI사업에 지원개시 · SK텔레콤 12/29 — 사진으로 보는 2026년 SKT의 발자취 · SK텔레콤 12/29 — [영상] 사진으로 보는 2026년 SKT의 발자취",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -409,16 +409,16 @@
        "items": [
         {
          "name": "과학기술정보통신부",
-         "value": 6,
-         "label": "6건"
-        },
-        {
-         "name": "McKinsey",
-         "value": 4,
-         "label": "4건"
+         "value": 8,
+         "label": "8건"
         },
         {
          "name": "SK텔레콤",
+         "value": 3,
+         "label": "3건"
+        },
+        {
+         "name": "McKinsey",
          "value": 3,
          "label": "3건"
         },
@@ -439,11 +439,11 @@
     {
      "id": "dom-security",
      "k": "IT 영역 · 보안·규제",
-     "big": "24건",
-     "bl": "최근 30일 공식 발표(그 전 30일 19건) · AI 보안·안전·법·규제 이야기",
+     "big": "22건",
+     "bl": "최근 30일 공식 발표(그 전 30일 23건) · AI 보안·안전·법·규제 이야기",
      "title": "보안·규제, 과학기술정보통신부 발표가 가장 많아요",
      "easy": "",
-     "body": "최근: SK텔레콤 12/29 — [영상] 사진으로 보는 2026년 SKT의 발자취 · Capgemini 12/24 — Digital sovereignty by design: Building the autonomous enterprise · SK텔레콤 12/23 — SKT-싱텔, 6G 공동 백서 발간 미래 통신 기술 협력 강화",
+     "body": "최근: 과학기술정보통신부 12/30 — 공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련 · SK텔레콤 12/29 — [영상] 사진으로 보는 2026년 SKT의 발자취 · 과학기술정보통신부 12/29 — 과기정통부, 교육부, 학교에서 안전한 생성형 인공지능 활용을 위한 안내서 배포",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -451,8 +451,8 @@
        "items": [
         {
          "name": "과학기술정보통신부",
-         "value": 8,
-         "label": "8건"
+         "value": 10,
+         "label": "10건"
         },
         {
          "name": "SK텔레콤",
@@ -470,9 +470,9 @@
          "label": "2건"
         },
         {
-         "name": "NVIDIA",
-         "value": 2,
-         "label": "2건"
+         "name": "Capgemini",
+         "value": 1,
+         "label": "1건"
         }
        ]
       }
@@ -523,8 +523,8 @@
     {
      "id": "dom-data",
      "k": "IT 영역 · 데이터·분석",
-     "big": "9건",
-     "bl": "최근 30일 공식 발표(그 전 30일 11건) · 데이터 플랫폼·분석·거버넌스 이야기",
+     "big": "8건",
+     "bl": "최근 30일 공식 발표(그 전 30일 12건) · 데이터 플랫폼·분석·거버넌스 이야기",
      "title": "데이터·분석, Snowflake 발표가 가장 많아요",
      "easy": "",
      "body": "최근: Snowflake 12/22 — Snowflake AI Functions in 2026: AI at Enterprise Scale · Snowflake 12/17 — Ericsson and Snowflake: Unlock the Value of Telecom Data · McKinsey 12/16 — Agents need master data management, and it needs them",
@@ -539,17 +539,17 @@
          "label": "5건"
         },
         {
-         "name": "Databricks",
-         "value": 2,
-         "label": "2건"
-        },
-        {
          "name": "McKinsey",
          "value": 1,
          "label": "1건"
         },
         {
          "name": "과학기술정보통신부",
+         "value": 1,
+         "label": "1건"
+        },
+        {
+         "name": "Databricks",
          "value": 1,
          "label": "1건"
         }
@@ -597,20 +597,20 @@
     {
      "id": "dom-erp",
      "k": "IT 영역 · ERP·백오피스",
-     "big": "4건",
-     "bl": "최근 30일 공식 발표(그 전 30일 6건) · 재무·회계·구매·공급망·인사 이야기",
-     "title": "ERP·백오피스, SAP 발표가 가장 많아요",
+     "big": "3건",
+     "bl": "최근 30일 공식 발표(그 전 30일 8건) · 재무·회계·구매·공급망·인사 이야기",
+     "title": "ERP·백오피스 공식 발표 3건",
      "easy": "",
-     "body": "최근: Capgemini 12/10 — Operational excellence in the era of AI · SAP 12/9 — Promocean Puts AI to Work on Procurement with SAP Business AI · SAP 12/1 — How AI Is Reshaping the SAP S/4HANA Journey",
+     "body": "최근: 과학기술정보통신부 12/28 — 2026년, 국민성장펀드는 총 34.7조원의 자금을 첨단전략산업에 공급하였습니다. · Capgemini 12/10 — Operational excellence in the era of AI · SAP 12/9 — Promocean Puts AI to Work on Procurement with SAP Business AI",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
        "kind": "rank",
        "items": [
         {
-         "name": "SAP",
-         "value": 2,
-         "label": "2건"
+         "name": "과학기술정보통신부",
+         "value": 1,
+         "label": "1건"
         },
         {
          "name": "Capgemini",
@@ -618,7 +618,7 @@
          "label": "1건"
         },
         {
-         "name": "McKinsey",
+         "name": "SAP",
          "value": 1,
          "label": "1건"
         }
@@ -631,23 +631,54 @@
  ],
  "events": [
   {
-   "key": "hftop:ego-ai/Gemma-4-31B-Persona-Voice-GGUF:2026-12-30",
-   "subject": "hf:ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+   "key": "hftr:openbmb/MiniCPM-o-5_5:2026-12-31",
+   "subject": "hf:openbmb/MiniCPM-o-5_5",
    "kind": "새로 진입",
    "tier": "small",
-   "score": 18,
+   "score": 12,
    "topic": "ai",
-   "headline": "다운로드 상위 20에 새로: ego‑ai/​Gemma‑4‑31B‑Persona‑Voice‑GGUF",
+   "headline": "트렌딩 상위 5에 새로: openbmb/​MiniCPM‑o‑5_5",
    "card": {
-    "id": "ch-hftop",
+    "id": "ch-hftr",
     "k": "오픈 모델",
-    "big": "1개",
-    "bl": "다운로드 상위 20에 새로 든 모델",
-    "title": "다운로드 상위 20에 새로: ego‑ai/​Gemma‑4‑31B‑Persona‑Voice‑GGUF",
-    "easy": "많이 내려받는 오픈 AI 모델 상위 20위 안에 새 얼굴이 들어왔어요.",
-    "body": "ego‑ai/​Gemma‑4‑31B‑Persona‑Voice‑GGUF(2,238만).",
-    "src": "Hugging Face 다운로드 상위 · 2026-12-30",
-    "viz": []
+    "big": "2위",
+    "bl": "Hugging Face 트렌딩",
+    "title": "트렌딩 상위 5에 새로: openbmb/​MiniCPM‑o‑5_5",
+    "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
+    "body": "any‑to‑any · 2026-12-28 공개.",
+    "src": "Hugging Face 트렌딩 · 2026-12-31",
+    "viz": [
+     {
+      "kind": "rank",
+      "items": [
+       {
+        "name": "TinyASR",
+        "value": 2717,
+        "label": "0"
+       },
+       {
+        "name": "MiniCPM-o-5_5",
+        "value": 696,
+        "label": "702"
+       },
+       {
+        "name": "Neutrino-2",
+        "value": 690,
+        "label": "1.9만"
+       },
+       {
+        "name": "Qwen4-35B-A3B",
+        "value": 580,
+        "label": "62만"
+       },
+       {
+        "name": "Muse-Glimmer-1.5-30B",
+        "value": 544,
+        "label": "11만"
+       }
+      ]
+     }
+    ]
    }
   }
  ],
@@ -730,17 +761,17 @@
   {
    "group": "domain",
    "id": "dom-agents",
-   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 54건, 그 전 30일 58건 · 발표가 많은 곳: McKinsey 11건, Salesforce 8건, Capgemini 6건"
+   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 51건, 그 전 30일 63건 · 발표가 많은 곳: McKinsey 10건, Salesforce 8건, 과학기술정보통신부 7건"
   },
   {
    "group": "domain",
    "id": "dom-cloud",
-   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 24건, 그 전 30일 33건 · 발표가 많은 곳: 과학기술정보통신부 6건, McKinsey 4건, SK텔레콤 3건"
+   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 24건, 그 전 30일 34건 · 발표가 많은 곳: 과학기술정보통신부 8건, SK텔레콤 3건, McKinsey 3건"
   },
   {
    "group": "domain",
    "id": "dom-security",
-   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 24건, 그 전 30일 19건 · 발표가 많은 곳: 과학기술정보통신부 8건, SK텔레콤 4건, Salesforce 2건"
+   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 22건, 그 전 30일 23건 · 발표가 많은 곳: 과학기술정보통신부 10건, SK텔레콤 4건, Salesforce 2건"
   },
   {
    "group": "domain",
@@ -750,7 +781,7 @@
   {
    "group": "domain",
    "id": "dom-data",
-   "text": "IT 영역 데이터·분석(데이터 플랫폼·분석·거버넌스): 최근 30일 회사·정부 공식 AX 발표 9건, 그 전 30일 11건 · 발표가 많은 곳: Snowflake 5건, Databricks 2건, McKinsey 1건"
+   "text": "IT 영역 데이터·분석(데이터 플랫폼·분석·거버넌스): 최근 30일 회사·정부 공식 AX 발표 8건, 그 전 30일 12건 · 발표가 많은 곳: Snowflake 5건, McKinsey 1건, 과학기술정보통신부 1건"
   },
   {
    "group": "domain",
@@ -760,7 +791,7 @@
   {
    "group": "domain",
    "id": "dom-erp",
-   "text": "IT 영역 ERP·백오피스(재무·회계·구매·공급망·인사): 최근 30일 회사·정부 공식 AX 발표 4건, 그 전 30일 6건 · 발표가 많은 곳: SAP 2건, Capgemini 1건, McKinsey 1건"
+   "text": "IT 영역 ERP·백오피스(재무·회계·구매·공급망·인사): 최근 30일 회사·정부 공식 AX 발표 3건, 그 전 30일 8건 · 발표가 많은 곳: 과학기술정보통신부 1건, Capgemini 1건, SAP 1건"
   }
  ],
  "news": [
@@ -780,17 +811,49 @@
    "method": "투자"
   },
   {
-   "id": "f196f33c44",
-   "src": "mckinsey",
-   "source": "McKinsey",
-   "kind": "research",
-   "date": "2026-12-17",
-   "title": "From muscle to momentum: The velocity premium in synergy realization",
-   "summary": "Ambition sets the ceiling on synergy value, but speed determines how much of it is reached. Our latest research shows what the fastest acquirers do differently, and where AI can help.",
-   "link": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/from-muscle-to-momentum-the-velocity-premium-in-synergy-realization",
-   "score": 5,
+   "id": "e36cfabc84",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-30",
+   "title": "공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련",
+   "summary": "",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188168",
+   "score": 4,
+   "domains": [
+    "보안·규제",
+    "AI 에이전트"
+   ],
+   "method": "정책·규제"
+  },
+  {
+   "id": "75eeb15976",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-29",
+   "title": "성공적인 인공지능 전환을 위한 「인공지능 데이터 구축·활용 안내서」 발간",
+   "summary": "- 학습용·검색증강용(RAG)·에이전틱 데이터의 유형별 구축·방법론 제시 - - 데이터 기획·구축부터 품질관리, 활용·개방까지 전주기 안내 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188164",
+   "score": 4,
    "domains": [],
-   "method": "인수"
+   "method": "정책·규제"
+  },
+  {
+   "id": "5b4f92a6e3",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-28",
+   "title": "2026년, 국민성장펀드는 총 34.7조원의 자금을 첨단전략산업에 공급하였습니다.",
+   "summary": "◆ 국민성장펀드는 금년 중 개별사업 47건(24.7조원) 승인과 간접투자펀드 10조 원 결성으로 총 34.7조 원 지원을 결정 → 연간목표(30조원) 초과달성 - 전체 승인사업 중 절반이 넘는(57.4%) 27건이 중소·중견기업 대상으로서 첨단산업 생태계 내 대기업, 중소·중견기업간 상호 보완적 성장을 지원 - 초장기기술투자펀드는 금년 중 4개 펀드가 결성(5,554억원)되어 연초부터 투자개시 예정 ☞ 내년 3월까지 추가 자금모집을 통해 규모를 확대할 계획 ◆ 12월 국민성장펀드 기금운용심의회는, 해외창업기업 첫 지원 포함 약 1.25조 원 규모 3건 사업을 승인 ① 해외창업기업에 대한 첫 투자로, 네트워크 반도체(DPU) 및 이를 기반으로 하는 풀시스템 AI인프라 기업 지원망고부스트 ② K-휴머노이드 핵심부품 공급망 확충을 위한 감속기 부품 생산라인 구축네오오토 ③ 지방 AI 인프라 활성화 및 국산 설비 확대를 위한 천안 AI 데이터센터 구축시리우스금성PFV",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188158",
+   "score": 4,
+   "domains": [
+    "ERP·백오피스",
+    "클라우드·인프라"
+   ],
+   "method": "인프라 확장"
   },
   {
    "id": "dcd0fdf903",
@@ -909,28 +972,12 @@
    "method": "투자"
   },
   {
-   "id": "e46f2e5d82",
-   "src": "msit",
-   "source": "과학기술정보통신부",
-   "kind": "government",
-   "date": "2026-12-17",
-   "title": "국민의 안전, 국산 인공지능 반도체가 24시간 지킨다 「국산 신경망 처리 장치 기반 인공지능 폐쇄회로 텔레비전 전환 성과보고회」 개최",
-   "summary": "- 경상남도·울산광역시·한국도로공사, 1만 7,600여 대 규모의 폐쇄회로 텔레비전 관제 체계 인공지능 전환 - - 자연 재난·안전사고 대응 등 주요성과 공유, 공공부문 신경망 처리 장치 활용 확산 방안 논의 -",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188113",
-   "score": 4,
-   "domains": [
-    "클라우드·인프라",
-    "보안·규제"
-   ],
-   "method": "전사 배포"
-  },
-  {
    "id": "f931f38d5c",
    "src": "samsung",
    "source": "삼성전자",
    "kind": "company",
    "date": "2026-12-30",
-   "title": "AI로 해법을 찾는 실무형 개발자로의 성장… SSAFY 15기 수료생들을 만나다",
+   "title": "[영상] AI로 해법을 찾는 실무형 개발자로의 성장… SSAFY 15기 수료생들을 만나다",
    "summary": "12월 29일, 삼성전자의 소프트웨어 인재 양성 프로그램 ‘삼성청년SW∙AI아카데미(Samsung Software AI academy For Youth, 이하 SSAFY)’ 15기 수료식이 서울캠퍼스에서 열렸다. 1년간의 교육 과정을 마친 수료생들은 온∙오프라인으로 참여해 수료의 기쁨을 나눴다. 이번 15기 수료생들은 전체 교육 시간의 약 60%에 해당하는 1,025시간 동안 AI 관련 교육을 받으며 실전 개발 역량을 키웠다. 특히 새롭게 도입된 ‘AI 로봇 팔’과 고성능 […]",
    "link": "https://news.samsung.com/kr/ai%eb%a1%9c-%ed%95%b4%eb%b2%95%ec%9d%84-%ec%b0%be%eb%8a%94-%ec%8b%a4%eb%ac%b4%ed%98%95-%ea%b0%9c%eb%b0%9c%ec%9e%90%eb%a1%9c%ec%9d%98-%ec%84%b1%ec%9e%a5-ssafy-15%ea%b8%b0-%ec%88%98%eb%a3%8c",
    "score": 3,
@@ -984,6 +1031,90 @@
     "AI 에이전트"
    ],
    "method": "파트너십"
+  },
+  {
+   "id": "24e0d72247",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-30",
+   "title": "글로벌 최상위 AI 개발부터 R&D 성과 창출까지, ‘대체불가 대한민국’ 실현에 속도",
+   "summary": "",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188171",
+   "score": 1,
+   "domains": [],
+   "method": "정책·규제"
+  },
+  {
+   "id": "5f7789cd56",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-30",
+   "title": "과기정통부, 기업의 자율적인 인공지능 신뢰성 확보를 위한 「고영향 인공지능 신뢰성 검·인증 활용안내서」 발간",
+   "summary": "",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188167",
+   "score": 1,
+   "domains": [
+    "AI 에이전트"
+   ],
+   "method": "정책·규제"
+  },
+  {
+   "id": "7d38d1b39f",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-30",
+   "title": "(보도참고) 대한민국 프론티어AI 기술 선도 도전 본격화",
+   "summary": "",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188175",
+   "score": 1,
+   "domains": [],
+   "method": "정책·규제"
+  },
+  {
+   "id": "adce649ab9",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-30",
+   "title": "[동정] 과기정통부, 어르신 대상 ‘모두의 AI’ 교육 현장 참관",
+   "summary": "",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188179",
+   "score": 1,
+   "domains": [],
+   "method": "정책·규제"
+  },
+  {
+   "id": "f546cdb954",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-30",
+   "title": "(보도참고) 27년 정부가 확보한 GPU 3.3만장, 산학연, 정부AI사업에 지원개시",
+   "summary": "",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188174",
+   "score": 1,
+   "domains": [
+    "클라우드·인프라"
+   ],
+   "method": "인프라 확장"
+  },
+  {
+   "id": "d4f772d9c2",
+   "src": "msit",
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-29",
+   "title": "과기정통부, 교육부, 학교에서 안전한 생성형 인공지능 활용을 위한 안내서 배포",
+   "summary": "발달단계와 역할에 따라 초등학생, 중‧고등학생, 교사 총 3종의 ‘생성형 인공지능 활용 안내서’ 개발‧배포 - 교실에서의 인간 주도적 생성형 인공지능 활용과 개인정보 유출‧오남용 및 인공지능 과의존 방지, 문제발생 시 대응방법 등에 대해 사례 중심으로 구성 -",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188162",
+   "score": 1,
+   "domains": [
+    "보안·규제"
+   ],
+   "method": "정책·규제"
   },
   {
    "id": "95e2985689",
@@ -1134,35 +1265,6 @@
    "domains": [
     "AI 에이전트"
    ],
-   "method": "정책·규제"
-  },
-  {
-   "id": "55223bf56d",
-   "src": "msit",
-   "source": "과학기술정보통신부",
-   "kind": "government",
-   "date": "2026-12-17",
-   "title": "‘26년 디지털플랫폼 정책 포럼 및 자율기구 최종보고회 개최",
-   "summary": "- ’26년 한 해 활동·성과 공유 및 인공지능 대전환 시대 플랫폼 혁신·성장 방안 모색 - - 디지털플랫폼 생태계 내 ‘인공지능 비서의 안전한 이용 활성화’ 위한 정책 논의 본격화 -",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188114",
-   "score": 1,
-   "domains": [
-    "보안·규제",
-    "AI 에이전트"
-   ],
-   "method": "정책·규제"
-  },
-  {
-   "id": "e05cf750f0",
-   "src": "ukgov",
-   "source": "영국 정부",
-   "kind": "government",
-   "date": "2026-12-17",
-   "title": "New medicines could reach patients faster as Prime Minister puts AI to work on drug discovery",
-   "summary": "New package brings together the UK's world-class strengths in life sciences and AI to help speed up drug discovery",
-   "link": "https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery",
-   "score": 1,
-   "domains": [],
    "method": "정책·규제"
   }
  ]
