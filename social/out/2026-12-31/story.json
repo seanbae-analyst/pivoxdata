@@ -1,0 +1,465 @@
+{
+ "date": "2026-12-31",
+ "mode": "news",
+ "topic": null,
+ "format": "newsweek",
+ "format_name": "이번 주 AX 사건",
+ "industry": null,
+ "source": "claude",
+ "via": "Claude Code",
+ "proofread": true,
+ "note": null,
+ "originals": 2,
+ "original_numbers": [],
+ "slides": [
+  {
+   "kind": "cover",
+   "refs": [],
+   "kicker": "이번 주 AX 사건",
+   "title": "AI 도입, 모델보다\n먼저 갖출 것은?",
+   "body": "이번 주 발표 3건은\n인프라와 통제, 사람을\n다뤘어요."
+  },
+  {
+   "kind": "text",
+   "refs": [
+    1,
+    3,
+    2
+   ],
+   "kicker": "배경",
+   "title": "정부·컨설팅·제조사\n발표가 한 주에",
+   "body": "과학기술정보통신부와 Capgemini,\n삼성전자가 각각 발표를 냈어요.\n셋 다 AI를 돌릴 바탕을\n다뤄서 함께 읽어요.",
+   "src": "출처 · 과학기술정보통신부 · Capgemini · 삼성전자 발표 3건"
+  },
+  {
+   "kind": "case",
+   "refs": [
+    1
+   ],
+   "kicker": "클라우드·인프라 · 투자",
+   "title": "국민성장펀드,\nAI 인프라를 지원",
+   "body": "과학기술정보통신부는\n국민성장펀드가 올해 34.7조 원\n지원을 결정했다고 밝혔어요.\n12월엔 천안 AI 데이터센터\n구축 사업도 승인했어요.",
+   "src": "출처 · 과학기술정보통신부 보도자료 · 12/28",
+   "case": {
+    "who": "국민성장펀드 (과학기술정보통신부 발표)",
+    "what": "정책 자금·AI 인프라 지원",
+    "where": "첨단전략산업·AI 데이터센터",
+    "how": "개별사업 승인·간접투자펀드 결성",
+    "domain": "클라우드·인프라",
+    "method": "투자",
+    "check": "국내 AI 데이터센터를 우리 인프라의 선택지로 검토했나?",
+    "ref": 1
+   }
+  },
+  {
+   "kind": "meaning",
+   "refs": [
+    1
+   ],
+   "kicker": "클라우드·인프라 · 무슨 뜻인가",
+   "title": "국내 AI 인프라에\n정책 자금이 들어가요",
+   "body": "데이터센터와 AI 인프라 기업에\n정책 자금이 들어간다는 뜻이에요.\n클라우드 도입 때 국내 설비도\n비교해 볼 이유로 읽혀요.",
+   "src": "출처 · 과학기술정보통신부 보도자료 · 12/28",
+   "case": {
+    "who": "국민성장펀드 (과학기술정보통신부 발표)",
+    "what": "정책 자금·AI 인프라 지원",
+    "where": "첨단전략산업·AI 데이터센터",
+    "how": "개별사업 승인·간접투자펀드 결성",
+    "domain": "클라우드·인프라",
+    "method": "투자",
+    "check": "국내 AI 데이터센터를 우리 인프라의 선택지로 검토했나?",
+    "ref": 1
+   }
+  },
+  {
+   "kind": "case",
+   "refs": [
+    3
+   ],
+   "kicker": "보안·규제 · 연구·보고서",
+   "title": "Capgemini·SAP\nCEO, 디지털 주권 강조",
+   "body": "Capgemini는 자사와 SAP의\nCEO가 디지털 주권을 AI 확장의\n핵심으로 봤다고 밝혔어요.\n업계와 지역을 넘는\n공통 기준이 필요하다고 했어요.",
+   "src": "출처 · Capgemini 공식 발표 · 12/24",
+   "case": {
+    "who": "Capgemini·SAP (Capgemini 발표)",
+    "what": "디지털 주권 프레임워크",
+    "where": "AI 시범 사업의 운영 전환",
+    "how": "두 CEO 대담·공통 기준 제안",
+    "domain": "보안·규제",
+    "method": "연구·보고서",
+    "check": "AI 시범 사업이 운영으로 못 넘어가는 이유를 통제 측면에서 점검했나?",
+    "ref": 3
+   }
+  },
+  {
+   "kind": "meaning",
+   "refs": [
+    3
+   ],
+   "kicker": "보안·규제 · 무슨 뜻인가",
+   "title": "시범에서 운영으로,\n통제가 관문이에요",
+   "body": "디지털 주권은 인프라와 데이터를\n스스로 통제하는 능력이에요.\n이 통제가 없으면 AI 시범 사업이\n운영 단계로 못 넘어갈 수 있어요.",
+   "src": "출처 · Capgemini 공식 발표 · 12/24",
+   "case": {
+    "who": "Capgemini·SAP (Capgemini 발표)",
+    "what": "디지털 주권 프레임워크",
+    "where": "AI 시범 사업의 운영 전환",
+    "how": "두 CEO 대담·공통 기준 제안",
+    "domain": "보안·규제",
+    "method": "연구·보고서",
+    "check": "AI 시범 사업이 운영으로 못 넘어가는 이유를 통제 측면에서 점검했나?",
+    "ref": 3
+   }
+  },
+  {
+   "kind": "case",
+   "refs": [
+    2
+   ],
+   "kicker": "업무 도구 · 자체 구축",
+   "title": "삼성전자 SSAFY,\n교육 60%가 AI",
+   "body": "삼성전자는 청년 SW 인재 과정\nSSAFY 15기 수료를 알렸어요.\n전체 교육의 약 60%인\n1,025시간이 AI 교육이었어요.",
+   "src": "출처 · 삼성전자 공식 발표 · 12/30",
+   "case": {
+    "who": "삼성전자 SSAFY 15기",
+    "what": "AI 교육 과정·AI 로봇 팔",
+    "where": "청년 소프트웨어 인재 양성",
+    "how": "1년 과정 중 1,025시간 AI 교육",
+    "domain": "업무 도구",
+    "method": "자체 구축",
+    "check": "AI를 쓸 실무 인력을 어떻게 키울지 계획에 넣었나?",
+    "ref": 2
+   }
+  },
+  {
+   "kind": "meaning",
+   "refs": [
+    2
+   ],
+   "kicker": "업무 도구 · 무슨 뜻인가",
+   "title": "AI 도입엔\n쓸 사람이 필요해요",
+   "body": "개발자 교육 과정 안에서도\nAI가 큰 몫을 차지한다는 뜻이에요.\n도입 프로젝트에서도 시스템과 함께\n사람을 키울 계획이 필요해 보여요.",
+   "src": "출처 · 삼성전자 공식 발표 · 12/30",
+   "case": {
+    "who": "삼성전자 SSAFY 15기",
+    "what": "AI 교육 과정·AI 로봇 팔",
+    "where": "청년 소프트웨어 인재 양성",
+    "how": "1년 과정 중 1,025시간 AI 교육",
+    "domain": "업무 도구",
+    "method": "자체 구축",
+    "check": "AI를 쓸 실무 인력을 어떻게 키울지 계획에 넣었나?",
+    "ref": 2
+   }
+  },
+  {
+   "kind": "text",
+   "refs": [
+    1,
+    3,
+    2
+   ],
+   "kicker": "공통 흐름",
+   "title": "세 발표 모두\nAI의 바탕을 다뤄요",
+   "body": "인프라에 돈을 대고,\n통제 기준을 세우고,\n쓸 사람을 키우는 일이에요.\n도구 구매만으로는 운영까지\n가기 어렵다는 신호로 읽혀요.",
+   "src": "출처 · 과학기술정보통신부 · Capgemini · 삼성전자 발표 3건"
+  },
+  {
+   "kind": "list",
+   "refs": [],
+   "kicker": "실무 체크",
+   "title": "도입 프로젝트에서\n확인할 점",
+   "items": [
+    "AI 인프라를 어디에 둘지 정했나요?",
+    "데이터·운영 통제 기준이 있나요?",
+    "시범 사업의 운영 전환 조건은?",
+    "외부 의존과 중단 대비책은?",
+    "AI를 쓸 인력 교육 계획은?"
+   ]
+  },
+  {
+   "kind": "end",
+   "refs": [],
+   "kicker": "정리",
+   "title": "AI 도입은\n바탕부터 점검해요",
+   "body": "인프라, 통제, 사람.\n이번 주 발표 3건이 짚은\n세 가지예요.",
+   "items": [
+    "인프라: 어디서 돌릴까",
+    "통제: 누가 다룰까",
+    "사람: 누가 쓸까"
+   ]
+  }
+ ],
+ "caption": "이번 주 발표 3건은 AI를 돌릴 바탕, 곧 인프라와 통제, 사람을 다뤘어요.\n과학기술정보통신부는 국민성장펀드가 올해 34.7조 원 지원을 결정했고 천안 AI 데이터센터 사업도 승인했다고 밝혔어요.\n국내 AI 인프라에 정책 자금이 들어간다는 뜻이에요.\nCapgemini는 자사와 SAP의 CEO가 디지털 주권을 AI 확장의 핵심으로 봤다고 밝혔어요.\n데이터와 인프라를 통제하지 못하면 AI 시범 사업이 운영으로 넘어가기 어려울 수 있어요.\n삼성전자는 SSAFY 15기 교육의 약 60%인 1,025시간이 AI 교육이었다고 알렸어요.\n도입 프로젝트에도 사람을 키울 계획이 필요해 보여요.\n세 발표 모두 도구 구매 너머의 준비를 다뤘어요.\n우리 회사의 AI 시범 사업, 운영으로 넘어갈 통제 기준은 갖췄나요?",
+ "cases": [
+  {
+   "who": "국민성장펀드 (과학기술정보통신부 발표)",
+   "what": "정책 자금·AI 인프라 지원",
+   "where": "첨단전략산업·AI 데이터센터",
+   "how": "개별사업 승인·간접투자펀드 결성",
+   "domain": "클라우드·인프라",
+   "method": "투자",
+   "check": "국내 AI 데이터센터를 우리 인프라의 선택지로 검토했나?",
+   "ref": 1,
+   "source": "과학기술정보통신부",
+   "date": "2026-12-28",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188158"
+  },
+  {
+   "who": "Capgemini·SAP (Capgemini 발표)",
+   "what": "디지털 주권 프레임워크",
+   "where": "AI 시범 사업의 운영 전환",
+   "how": "두 CEO 대담·공통 기준 제안",
+   "domain": "보안·규제",
+   "method": "연구·보고서",
+   "check": "AI 시범 사업이 운영으로 못 넘어가는 이유를 통제 측면에서 점검했나?",
+   "ref": 3,
+   "source": "Capgemini",
+   "date": "2026-12-24",
+   "link": "https://www.capgemini.com/insights/expert-perspectives/digital-sovereignty-by-design-building-the-autonomous-enterprise/"
+  },
+  {
+   "who": "삼성전자 SSAFY 15기",
+   "what": "AI 교육 과정·AI 로봇 팔",
+   "where": "청년 소프트웨어 인재 양성",
+   "how": "1년 과정 중 1,025시간 AI 교육",
+   "domain": "업무 도구",
+   "method": "자체 구축",
+   "check": "AI를 쓸 실무 인력을 어떻게 키울지 계획에 넣었나?",
+   "ref": 2,
+   "source": "삼성전자",
+   "date": "2026-12-30",
+   "link": "https://news.samsung.com/kr/ai%eb%a1%9c-%ed%95%b4%eb%b2%95%ec%9d%84-%ec%b0%be%eb%8a%94-%ec%8b%a4%eb%ac%b4%ed%98%95-%ea%b0%9c%eb%b0%9c%ec%9e%90%eb%a1%9c%ec%9d%98-%ec%84%b1%ec%9e%a5-ssafy-15%ea%b8%b0-%ec%88%98%eb%a3%8c"
+  }
+ ],
+ "sources": [
+  {
+   "source": "과학기술정보통신부",
+   "kind": "government",
+   "date": "2026-12-28",
+   "title": "2026년, 국민성장펀드는 총 34.7조원의 자금을 첨단전략산업에 공급하였습니다.",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188158",
+   "id": "5b4f92a6e3",
+   "original": true
+  },
+  {
+   "source": "삼성전자",
+   "kind": "company",
+   "date": "2026-12-30",
+   "title": "[영상] AI로 해법을 찾는 실무형 개발자로의 성장… SSAFY 15기 수료생들을 만나다",
+   "link": "https://news.samsung.com/kr/ai%eb%a1%9c-%ed%95%b4%eb%b2%95%ec%9d%84-%ec%b0%be%eb%8a%94-%ec%8b%a4%eb%ac%b4%ed%98%95-%ea%b0%9c%eb%b0%9c%ec%9e%90%eb%a1%9c%ec%9d%98-%ec%84%b1%ec%9e%a5-ssafy-15%ea%b8%b0-%ec%88%98%eb%a3%8c",
+   "id": "f931f38d5c",
+   "original": false
+  },
+  {
+   "source": "Capgemini",
+   "kind": "company",
+   "date": "2026-12-24",
+   "title": "Digital sovereignty by design: Building the autonomous enterprise",
+   "link": "https://www.capgemini.com/insights/expert-perspectives/digital-sovereignty-by-design-building-the-autonomous-enterprise/",
+   "id": "b6adc88a72",
+   "original": true
+  }
+ ],
+ "article": {
+  "title": "AI 도입, 모델보다 먼저 갖출 것은? 인프라·통제·사람을 다룬 이번 주 발표 3건",
+  "lede": "이번 주 과학기술정보통신부와 Capgemini, 삼성전자가 각각 낸 발표는 AI 모델이 아니라 AI를 돌리는 바탕을 다뤘어요. 정부는 AI 데이터센터를 포함한 첨단산업에 정책 자금을 댔고, Capgemini는 SAP와 함께 디지털 주권을 AI 확장의 조건으로 꼽았어요. 삼성전자는 교육 시간의 약 60%를 AI에 쓴 개발자 과정의 수료 소식을 알렸어요.",
+  "sections": [
+   {
+    "heading": "정부·컨설팅·제조사 발표를 함께 읽는 이유",
+    "body": "이번 주 공식 발표 가운데 세 건을 골랐어요. 과학기술정보통신부는 12월 28일 국민성장펀드의 올해 지원 결과를 내놓았고, Capgemini는 12월 24일 디지털 주권을 다룬 글을 실었어요. 삼성전자는 12월 30일 소프트웨어 인재 과정 SSAFY 15기 수료 소식을 알렸어요.\n\n세 발표는 주체도 형식도 달라요. 하나는 정부 보도자료, 하나는 두 CEO의 대담 정리, 하나는 교육 과정 소식이에요. 그래도 셋 다 AI를 어디서 돌리고, 누가 통제하고, 누가 쓰는지를 다룬다는 점에서 한 이야기로 묶어 읽어요.",
+    "refs": [
+     1,
+     3,
+     2
+    ],
+    "sources": [
+     {
+      "source": "과학기술정보통신부",
+      "kind": "government",
+      "date": "2026-12-28",
+      "title": "2026년, 국민성장펀드는 총 34.7조원의 자금을 첨단전략산업에 공급하였습니다.",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188158"
+     },
+     {
+      "source": "Capgemini",
+      "kind": "company",
+      "date": "2026-12-24",
+      "title": "Digital sovereignty by design: Building the autonomous enterprise",
+      "link": "https://www.capgemini.com/insights/expert-perspectives/digital-sovereignty-by-design-building-the-autonomous-enterprise/"
+     },
+     {
+      "source": "삼성전자",
+      "kind": "company",
+      "date": "2026-12-30",
+      "title": "[영상] AI로 해법을 찾는 실무형 개발자로의 성장… SSAFY 15기 수료생들을 만나다",
+      "link": "https://news.samsung.com/kr/ai%eb%a1%9c-%ed%95%b4%eb%b2%95%ec%9d%84-%ec%b0%be%eb%8a%94-%ec%8b%a4%eb%ac%b4%ed%98%95-%ea%b0%9c%eb%b0%9c%ec%9e%90%eb%a1%9c%ec%9d%98-%ec%84%b1%ec%9e%a5-ssafy-15%ea%b8%b0-%ec%88%98%eb%a3%8c"
+     }
+    ]
+   },
+   {
+    "heading": "국민성장펀드, 올해 34.7조 원 지원 결정",
+    "body": "과학기술정보통신부는 국민성장펀드가 올해 개별사업 47건(24.7조원)을 승인하고 간접투자펀드 10조 원을 결성해 모두 34.7조 원 지원을 결정했다고 밝혔어요. 연간 목표였던 30조원을 넘겼다는 설명이에요. 승인 사업 가운데 27건(57.4%)이 중소·중견기업 대상이었다고 했어요. 초장기기술투자펀드는 올해 4개 펀드(5,554억원)가 결성됐고, 내년 3월까지 자금을 더 모아 규모를 키울 계획이라고 밝혔어요.\n\n12월 기금운용심의회는 약 1.25조 원 규모의 사업 3건을 승인했어요. 해외 창업기업에 대한 첫 투자로 네트워크 반도체(DPU)와 이를 바탕으로 한 AI 인프라 기업 망고부스트를 지원하고, 네오오토의 휴머노이드용 감속기 부품 생산라인도 승인했어요. 시리우스금성PFV의 천안 AI 데이터센터 구축은 지방 AI 인프라를 살리고 국산 설비를 늘리려는 사업이라고 설명했어요.\n\n클라우드·인프라 도입 관점에서 보면, 정책 자금이 데이터센터와 AI 인프라 기업으로 들어간다는 뜻이에요. 다만 발표에는 데이터센터의 완공 시점이나 기업 이용 조건이 없어서, 당장 쓸 수 있는 설비가 늘었다고 단정할 수는 없어요. 인프라 선택지를 비교할 때 국내 설비와 국산 장비를 따져 볼 근거가 하나 더 생긴 것으로 읽혀요.\n\n우리 프로젝트에서 확인할 점은 AI 워크로드를 어디에 둘지예요. 해외 퍼블릭 클라우드, 국내 데이터센터, 자체 설비 가운데 어느 쪽이 데이터 위치 요건과 비용에 맞는지 견줘 봤나요? 정책 사업은 일정과 조건이 사업마다 다르니, 실제 검토 단계에서는 해당 공고를 따로 확인해야 해요.",
+    "refs": [
+     1
+    ],
+    "case": {
+     "who": "국민성장펀드 (과학기술정보통신부 발표)",
+     "what": "정책 자금·AI 인프라 지원",
+     "where": "첨단전략산업·AI 데이터센터",
+     "how": "개별사업 승인·간접투자펀드 결성",
+     "domain": "클라우드·인프라",
+     "method": "투자",
+     "check": "국내 AI 데이터센터를 우리 인프라의 선택지로 검토했나?",
+     "ref": 1
+    },
+    "sources": [
+     {
+      "source": "과학기술정보통신부",
+      "kind": "government",
+      "date": "2026-12-28",
+      "title": "2026년, 국민성장펀드는 총 34.7조원의 자금을 첨단전략산업에 공급하였습니다.",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188158"
+     }
+    ]
+   },
+   {
+    "heading": "Capgemini·SAP CEO, 디지털 주권을 AI 확장의 조건으로",
+    "body": "Capgemini는 자사 CEO Aiman Ezzat와 SAP CEO Christian Klein이 나눈 대화를 정리해, 디지털 주권이 AI를 효과적이고 안전하게, 큰 규모로 돌리는 열쇠라고 밝혔어요. 글은 AI 덕분에 사람 손을 거의 거치지 않고 일상 업무를 처리할 수 있지만, 효과·보안·규모 세 가지를 풀지 못하면 많은 시범 사업이 운영 단계로 넘어가지 못한다고 짚었어요.\n\n글에서 디지털 주권은 조직이 인프라, 데이터, 소프트웨어, 하드웨어를 지나친 외부 의존 없이 스스로 통제하는 능력이에요. Ezzat는 국가나 지역이 핵심 기술과 그 법을 스스로 다루는 능력으로, Klein은 세계 최고 기술과 연결된 채 데이터·운영·기술·법 층위에서 선택과 통제, 거버넌스를 행사하는 능력으로 설명했어요. 두 CEO는 업계와 지역을 넘어 쓸 수 있는 문서화된 주권 프레임워크가 필요하다는 데 뜻을 모았다고 했어요. 특정 기업이나 시스템에 들인 사례와 범위는 발표에 없어요.\n\n글은 디지털 주권이 다루는 위험으로 업무 연속성을 먼저 들었어요. 시스템 의존이 커질수록 중단의 타격도 커지는데, 주권을 갖추면 운영상 의존 관계와 법적 관할, 기술 복원력을 파악해 더 빨리 복구할 수 있다는 설명이에요. 보안·규제 영역에서 통제 체계가 시범과 운영을 가르는 관문이라는 뜻으로 읽혀요.\n\n우리 AI 시범 사업이 운영으로 넘어가지 못하고 있다면, 모델 성능보다 통제 측면을 먼저 점검하는 편이 좋아요. 데이터가 어느 나라 법을 따르는지, 공급사 서비스가 멈추면 어떻게 복구하는지, 누가 AI의 동작을 승인하는지 문서로 정해 두었나요? 이 글은 두 CEO의 의견을 정리한 것이라, 구체적인 기준은 각사 자료로 따로 확인해야 해요.",
+    "refs": [
+     3
+    ],
+    "case": {
+     "who": "Capgemini·SAP (Capgemini 발표)",
+     "what": "디지털 주권 프레임워크",
+     "where": "AI 시범 사업의 운영 전환",
+     "how": "두 CEO 대담·공통 기준 제안",
+     "domain": "보안·규제",
+     "method": "연구·보고서",
+     "check": "AI 시범 사업이 운영으로 못 넘어가는 이유를 통제 측면에서 점검했나?",
+     "ref": 3
+    },
+    "sources": [
+     {
+      "source": "Capgemini",
+      "kind": "company",
+      "date": "2026-12-24",
+      "title": "Digital sovereignty by design: Building the autonomous enterprise",
+      "link": "https://www.capgemini.com/insights/expert-perspectives/digital-sovereignty-by-design-building-the-autonomous-enterprise/"
+     }
+    ]
+   },
+   {
+    "heading": "삼성전자 SSAFY 15기, 교육 시간의 약 60%가 AI",
+    "body": "삼성전자는 청년 소프트웨어 인재를 키우는 SSAFY(삼성청년SW∙AI아카데미)의 15기 수료식을 12월 29일 서울캠퍼스에서 열었다고 알렸어요. 수료생들은 1년 과정을 마쳤고, 수료식에는 온·오프라인으로 함께했어요. 이 발표는 원문을 읽지 못해 제목과 요약에 적힌 내용만 옮겨요.\n\n삼성전자에 따르면 이번 기수가 1년 동안 들은 AI 수업은 1,025시간이었고, 이는 전체 과정의 약 60%였어요. 요약에는 새로 도입된 'AI 로봇 팔'도 언급돼 있어요. 발표 제목은 AI로 해법을 찾는 실무형 개발자를 키운다는 방향을 내세웠어요. 수료생이 어느 기업의 어떤 시스템에 투입되는지는 발표에 없어요.\n\n업무 도구 영역에서 보면, 개발자 교육 과정 안에서도 AI가 절반이 넘는 몫을 차지한다는 뜻이에요. 기업의 AI 도입에서도 도구를 들이는 일과 그 도구를 다룰 사람을 키우는 일이 함께 가야 한다는 점을 보여 주는 사례로 읽혀요.\n\n우리 프로젝트에서 확인할 점은 교육 계획이에요. 도입 예산에 라이선스와 구축비만 있고 교육 시간은 빠져 있지 않나요? 현업 담당자와 개발 인력이 AI를 어디까지 다뤄야 하는지 역할별로 정해 두면, 변화 관리의 범위를 잡기 쉬워요.",
+    "refs": [
+     2
+    ],
+    "case": {
+     "who": "삼성전자 SSAFY 15기",
+     "what": "AI 교육 과정·AI 로봇 팔",
+     "where": "청년 소프트웨어 인재 양성",
+     "how": "1년 과정 중 1,025시간 AI 교육",
+     "domain": "업무 도구",
+     "method": "자체 구축",
+     "check": "AI를 쓸 실무 인력을 어떻게 키울지 계획에 넣었나?",
+     "ref": 2
+    },
+    "sources": [
+     {
+      "source": "삼성전자",
+      "kind": "company",
+      "date": "2026-12-30",
+      "title": "[영상] AI로 해법을 찾는 실무형 개발자로의 성장… SSAFY 15기 수료생들을 만나다",
+      "link": "https://news.samsung.com/kr/ai%eb%a1%9c-%ed%95%b4%eb%b2%95%ec%9d%84-%ec%b0%be%eb%8a%94-%ec%8b%a4%eb%ac%b4%ed%98%95-%ea%b0%9c%eb%b0%9c%ec%9e%90%eb%a1%9c%ec%9d%98-%ec%84%b1%ec%9e%a5-ssafy-15%ea%b8%b0-%ec%88%98%eb%a3%8c"
+     }
+    ]
+   },
+   {
+    "heading": "공통 흐름: AI를 돌리는 바탕",
+    "body": "세 발표를 나란히 놓으면 인프라에 돈을 대고, 통제 기준을 세우고, 쓸 사람을 키우는 일이 보여요. 어느 발표도 새 모델이나 새 기능을 내세우지 않았어요.\n\nRamp AI Index(미국 기업 7만여 곳의 법인카드·송금 기록으로 AI 도구에 돈을 낸 회사 비율을 재는 지표, 유료 결제 기준)를 보면 2026년 11월 AI 도구에 돈을 내는 미국 기업은 57.8%였어요. 1년 전 44.3%에서 +13.5%p 늘었어요. 도구를 사는 기업이 늘어난 만큼, 사들인 도구를 운영까지 끌고 갈 바탕이 다음 과제로 남는다는 뜻으로 읽혀요.",
+    "refs": [
+     1,
+     3,
+     2
+    ],
+    "sources": [
+     {
+      "source": "과학기술정보통신부",
+      "kind": "government",
+      "date": "2026-12-28",
+      "title": "2026년, 국민성장펀드는 총 34.7조원의 자금을 첨단전략산업에 공급하였습니다.",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188158"
+     },
+     {
+      "source": "Capgemini",
+      "kind": "company",
+      "date": "2026-12-24",
+      "title": "Digital sovereignty by design: Building the autonomous enterprise",
+      "link": "https://www.capgemini.com/insights/expert-perspectives/digital-sovereignty-by-design-building-the-autonomous-enterprise/"
+     },
+     {
+      "source": "삼성전자",
+      "kind": "company",
+      "date": "2026-12-30",
+      "title": "[영상] AI로 해법을 찾는 실무형 개발자로의 성장… SSAFY 15기 수료생들을 만나다",
+      "link": "https://news.samsung.com/kr/ai%eb%a1%9c-%ed%95%b4%eb%b2%95%ec%9d%84-%ec%b0%be%eb%8a%94-%ec%8b%a4%eb%ac%b4%ed%98%95-%ea%b0%9c%eb%b0%9c%ec%9e%90%eb%a1%9c%ec%9d%98-%ec%84%b1%ec%9e%a5-ssafy-15%ea%b8%b0-%ec%88%98%eb%a3%8c"
+     }
+    ]
+   },
+   {
+    "heading": "IT 컨설팅 관점",
+    "body": "클라우드·인프라 프로젝트에서는 AI 워크로드를 둘 위치를 비용과 데이터 위치 요건으로 다시 따져 볼 때이고, ERP·CRM처럼 핵심 데이터를 다루는 시스템에 AI를 붙일 때는 데이터와 운영의 통제 기준이 운영 전환의 조건이 돼요. 여기에 그 시스템을 쓸 사람의 교육이 빠지면, 도구는 들였어도 시범 단계에 머물 수 있어요.\n\n· AI 워크로드를 해외 클라우드, 국내 데이터센터, 자체 설비 중 어디에 둘지 비용과 데이터 위치 기준으로 비교했나요?\n· 데이터·운영·법 층위에서 누가 무엇을 통제하는지 문서로 정해 두었나요?\n· 시범 사업이 운영으로 넘어가기 위한 보안·거버넌스 조건을 미리 합의했나요?\n· 외부 공급사가 멈췄을 때의 의존 관계와 복구 절차를 파악했나요?\n· 도입 예산과 일정에 현업·개발 인력의 AI 교육이 들어 있나요?",
+    "refs": [],
+    "sources": []
+   }
+  ],
+  "takeaways": [
+   "과학기술정보통신부는 국민성장펀드가 올해 34.7조 원 지원을 결정했고, 12월엔 천안 AI 데이터센터 구축 사업도 승인했다고 밝혔어요.",
+   "Capgemini는 SAP와 함께 디지털 주권을 AI 시범 사업이 운영으로 넘어가는 조건으로 꼽았어요.",
+   "삼성전자 SSAFY 15기는 1년 과정 가운데 1,025시간, 약 60%를 AI 수업에 썼어요.",
+   "세 발표는 인프라, 통제, 사람이라는 AI의 바탕을 다뤘어요.",
+   "도입 프로젝트에서는 인프라 위치, 통제 기준, 교육 계획을 함께 점검해야 해요."
+  ],
+  "terms": [
+   {
+    "term": "디지털 주권",
+    "def": "조직이나 국가가 자기 인프라, 데이터, 소프트웨어를 외부에 지나치게 기대지 않고 스스로 통제하고 결정할 수 있는 능력을 말해요."
+   },
+   {
+    "term": "DPU",
+    "def": "데이터 처리 장치라는 뜻으로, 네트워크로 오가는 데이터를 처리하는 일을 CPU 대신 맡는 반도체예요."
+   },
+   {
+    "term": "간접투자펀드",
+    "def": "정부나 기관이 기업에 직접 돈을 넣지 않고, 운용사가 만든 펀드에 출자해 그 펀드가 기업에 투자하도록 하는 방식이에요."
+   }
+  ],
+  "source": "claude",
+  "tags": {
+   "themes": [
+    "infra",
+    "policy",
+    "security"
+   ],
+   "industries": [
+    "public",
+    "tech"
+   ],
+   "companies": [
+    {
+     "id": "msit",
+     "name": "과학기술정보통신부"
+    },
+    {
+     "id": "samsung",
+     "name": "삼성전자"
+    },
+    {
+     "id": "capgemini",
+     "name": "Capgemini"
+    }
+   ]
+  }
+ },
+ "series": "news"
+}

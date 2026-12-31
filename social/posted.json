@@ -286,5 +286,16 @@
   "mode": "event",
   "key": "ax:month:2026-11",
   "subject": "ax:month:2026-11"
+ },
+ {
+  "date": "2026-12-31",
+  "mode": "news",
+  "key": "news:2026-12-31",
+  "subject": "news",
+  "news": [
+   "5b4f92a6e3",
+   "f931f38d5c",
+   "b6adc88a72"
+  ]
  }
 ]
