@@ -1,5 +1,5 @@
 {
- "built_at": "2027-01-01",
+ "built_at": "2027-01-02",
  "page": "https://data.pivoxquant.com/",
  "topics": [
   {
@@ -313,11 +313,11 @@
     {
      "id": "dom-all",
      "k": "IT 영역 · 한눈에",
-     "big": "85건",
+     "big": "78건",
      "bl": "최근 30일 회사·정부 공식 AX 발표 · 한 발표가 여러 영역에 들 수 있어요",
      "title": "발표가 가장 많은 IT 영역은 AI 에이전트",
      "easy": "",
-     "body": "AI 에이전트 46건 · 클라우드·인프라 23건 · 보안·규제 21건 · CRM·고객 11건 · 데이터·분석 8건 · 업무 도구 6건 · ERP·백오피스 3건",
+     "body": "AI 에이전트 41건 · 클라우드·인프라 21건 · 보안·규제 21건 · CRM·고객 10건 · 데이터·분석 8건 · 업무 도구 6건 · ERP·백오피스 3건",
      "src": "회사·정부 공식 발표(뉴스룸·보도자료) · 최근 30일",
      "viz": [
       {
@@ -325,13 +325,13 @@
        "items": [
         {
          "name": "AI 에이전트",
-         "value": 46,
-         "label": "46건"
+         "value": 41,
+         "label": "41건"
         },
         {
          "name": "클라우드·인프라",
-         "value": 23,
-         "label": "23건"
+         "value": 21,
+         "label": "21건"
         },
         {
          "name": "보안·규제",
@@ -340,8 +340,8 @@
         },
         {
          "name": "CRM·고객",
-         "value": 11,
-         "label": "11건"
+         "value": 10,
+         "label": "10건"
         },
         {
          "name": "데이터·분석",
@@ -355,8 +355,8 @@
     {
      "id": "dom-agents",
      "k": "IT 영역 · AI 에이전트",
-     "big": "46건",
-     "bl": "최근 30일 공식 발표(그 전 30일 67건) · 스스로 일하는 AI·업무 자동화 이야기",
+     "big": "41건",
+     "bl": "최근 30일 공식 발표(그 전 30일 64건) · 스스로 일하는 AI·업무 자동화 이야기",
      "title": "AI 에이전트, McKinsey 발표가 가장 많아요",
      "easy": "",
      "body": "최근: 과학기술정보통신부 12/30 — 과기정통부, 기업의 자율적인 인공지능 신뢰성 확보를 위한 「고영향 인공지능 신뢰성 검·인증 활용안내서」 발간 · 과학기술정보통신부 12/30 — 공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련 · McKinsey 12/28 — Five ecommerce trends in 2027: How agentic AI will reshape the way we shop",
@@ -367,13 +367,13 @@
        "items": [
         {
          "name": "McKinsey",
-         "value": 10,
-         "label": "10건"
+         "value": 9,
+         "label": "9건"
         },
         {
          "name": "과학기술정보통신부",
-         "value": 7,
-         "label": "7건"
+         "value": 6,
+         "label": "6건"
         },
         {
          "name": "Capgemini",
@@ -382,8 +382,8 @@
         },
         {
          "name": "Salesforce",
-         "value": 5,
-         "label": "5건"
+         "value": 4,
+         "label": "4건"
         },
         {
          "name": "SK텔레콤",
@@ -397,8 +397,8 @@
     {
      "id": "dom-cloud",
      "k": "IT 영역 · 클라우드·인프라",
-     "big": "23건",
-     "bl": "최근 30일 공식 발표(그 전 30일 35건) · 클라우드·데이터센터·칩·주권 AI 이야기",
+     "big": "21건",
+     "bl": "최근 30일 공식 발표(그 전 30일 31건) · 클라우드·데이터센터·칩·주권 AI 이야기",
      "title": "클라우드·인프라, 과학기술정보통신부 발표가 가장 많아요",
      "easy": "",
      "body": "최근: 과학기술정보통신부 12/30 — (보도참고) 27년 정부가 확보한 GPU 3.3만장, 산학연, 정부AI사업에 지원개시 · SK텔레콤 12/29 — 사진으로 보는 2026년 SKT의 발자취 · SK텔레콤 12/29 — [영상] 사진으로 보는 2026년 SKT의 발자취",
@@ -423,12 +423,12 @@
          "label": "3건"
         },
         {
-         "name": "Salesforce",
-         "value": 3,
-         "label": "3건"
+         "name": "Capgemini",
+         "value": 2,
+         "label": "2건"
         },
         {
-         "name": "Capgemini",
+         "name": "Salesforce",
          "value": 2,
          "label": "2건"
         }
@@ -440,7 +440,7 @@
      "id": "dom-security",
      "k": "IT 영역 · 보안·규제",
      "big": "21건",
-     "bl": "최근 30일 공식 발표(그 전 30일 23건) · AI 보안·안전·법·규제 이야기",
+     "bl": "최근 30일 공식 발표(그 전 30일 20건) · AI 보안·안전·법·규제 이야기",
      "title": "보안·규제, 과학기술정보통신부 발표가 가장 많아요",
      "easy": "",
      "body": "최근: 과학기술정보통신부 12/30 — 공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련 · SK텔레콤 12/29 — [영상] 사진으로 보는 2026년 SKT의 발자취 · 과학기술정보통신부 12/29 — 과기정통부, 교육부, 학교에서 안전한 생성형 인공지능 활용을 위한 안내서 배포",
@@ -481,7 +481,7 @@
     {
      "id": "dom-crm",
      "k": "IT 영역 · CRM·고객",
-     "big": "11건",
+     "big": "10건",
      "bl": "최근 30일 공식 발표(그 전 30일 13건) · 영업·마케팅·고객 상담 이야기",
      "title": "CRM·고객, Capgemini 발표가 가장 많아요",
      "easy": "",
@@ -503,8 +503,8 @@
         },
         {
          "name": "McKinsey",
-         "value": 3,
-         "label": "3건"
+         "value": 2,
+         "label": "2건"
         },
         {
          "name": "SAP",
@@ -519,7 +519,7 @@
      "id": "dom-data",
      "k": "IT 영역 · 데이터·분석",
      "big": "8건",
-     "bl": "최근 30일 공식 발표(그 전 30일 12건) · 데이터 플랫폼·분석·거버넌스 이야기",
+     "bl": "최근 30일 공식 발표(그 전 30일 10건) · 데이터 플랫폼·분석·거버넌스 이야기",
      "title": "데이터·분석, Snowflake 발표가 가장 많아요",
      "easy": "",
      "body": "최근: Snowflake 12/22 — Snowflake AI Functions in 2026: AI at Enterprise Scale · Snowflake 12/17 — Ericsson and Snowflake: Unlock the Value of Telecom Data · McKinsey 12/16 — Agents need master data management, and it needs them",
@@ -556,7 +556,7 @@
      "id": "dom-work",
      "k": "IT 영역 · 업무 도구",
      "big": "6건",
-     "bl": "최근 30일 공식 발표(그 전 30일 25건) · 전 직원이 쓰는 AI 도구·협업 이야기",
+     "bl": "최근 30일 공식 발표(그 전 30일 24건) · 전 직원이 쓰는 AI 도구·협업 이야기",
      "title": "업무 도구, Capgemini 발표가 가장 많아요",
      "easy": "",
      "body": "최근: Capgemini 12/21 — What agentic AI could change about employee and customer support · Capgemini 12/18 — How AI can help HR teams be more human · McKinsey 12/14 — State of Customer Care 2027: Leaders pull ahead in race to agentic value",
@@ -621,101 +621,50 @@
  ],
  "events": [
   {
-   "key": "month:202612",
-   "subject": "month:202612",
-   "kind": "집계",
-   "tier": "small",
-   "score": 20,
-   "topic": "ai",
-   "headline": "2026년 12월 논문 집계가 끝났습니다",
-   "card": {
-    "id": "ch-month",
-    "k": "연구",
-    "big": "11,955편",
-    "bl": "2026년 12월 AI 논문",
-    "title": "2026년 12월 논문 집계가 끝났습니다",
-    "easy": "지난달 나온 논문 수 집계가 끝났어요. 분야마다 1년 전 같은 달과 비교했어요.",
-    "body": "AI 11,955편(1년 전 대비 +98%).",
-    "src": "arXiv · 2026년 12월",
-    "viz": [
-     {
-      "kind": "rank",
-      "items": [
-       {
-        "name": "AI",
-        "value": 11955,
-        "label": "11,955편"
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "key": "hftop:SC117/Qwen4-35B-A3B-abliterated-UD-GGUF:2027-01-01",
-   "subject": "hf:SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-   "kind": "새로 진입",
-   "tier": "small",
-   "score": 18,
-   "topic": "ai",
-   "headline": "다운로드 상위 20에 새로: SC117/​Qwen4‑35B‑A3B‑abliterated‑UD‑GGUF",
-   "card": {
-    "id": "ch-hftop",
-    "k": "오픈 모델",
-    "big": "1개",
-    "bl": "다운로드 상위 20에 새로 든 모델",
-    "title": "다운로드 상위 20에 새로: SC117/​Qwen4‑35B‑A3B‑abliterated‑UD‑GGUF",
-    "easy": "많이 내려받는 오픈 AI 모델 상위 20위 안에 새 얼굴이 들어왔어요.",
-    "body": "SC117/​Qwen4‑35B‑A3B‑abliterated‑UD‑GGUF(1,378만).",
-    "src": "Hugging Face 다운로드 상위 · 2027-01-01",
-    "viz": []
-   }
-  },
-  {
-   "key": "hftr:sand-ai/MAGI-2:2027-01-01",
-   "subject": "hf:sand-ai/MAGI-2",
+   "key": "hftr:neuphonic/neutts-mini-1:2027-01-02",
+   "subject": "hf:neuphonic/neutts-mini-1",
    "kind": "새로 진입",
    "tier": "small",
    "score": 12,
    "topic": "ai",
-   "headline": "트렌딩 상위 5에 새로: sand‑ai/​MAGI‑2",
+   "headline": "트렌딩 상위 5에 새로: neuphonic/​neutts‑mini‑1",
    "card": {
     "id": "ch-hftr",
     "k": "오픈 모델",
-    "big": "4위",
+    "big": "5위",
     "bl": "Hugging Face 트렌딩",
-    "title": "트렌딩 상위 5에 새로: sand‑ai/​MAGI‑2",
+    "title": "트렌딩 상위 5에 새로: neuphonic/​neutts‑mini‑1",
     "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
-    "body": "text‑to‑video · 2026-12-20 공개.",
-    "src": "Hugging Face 트렌딩 · 2027-01-01",
+    "body": "text‑to‑speech · 2026-12-15 공개.",
+    "src": "Hugging Face 트렌딩 · 2027-01-02",
     "viz": [
      {
       "kind": "rank",
       "items": [
        {
         "name": "TinyASR",
-        "value": 3207,
-        "label": "0"
+        "value": 3521,
+        "label": "28만"
        },
        {
         "name": "MiniCPM-o-5_5",
-        "value": 835,
-        "label": "3,182"
+        "value": 919,
+        "label": "6,204"
        },
        {
         "name": "Qwen4-35B-A3B",
-        "value": 604,
-        "label": "64만"
+        "value": 632,
+        "label": "66만"
        },
        {
         "name": "MAGI-2",
-        "value": 556,
-        "label": "1,919"
+        "value": 594,
+        "label": "3,198"
        },
        {
-        "name": "Neutrino-2",
-        "value": 525,
-        "label": "2.1만"
+        "name": "neutts-mini-1",
+        "value": 499,
+        "label": "2.5만"
        }
       ]
      }
@@ -802,32 +751,32 @@
   {
    "group": "domain",
    "id": "dom-agents",
-   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 46건, 그 전 30일 67건 · 발표가 많은 곳: McKinsey 10건, 과학기술정보통신부 7건, Capgemini 6건"
+   "text": "IT 영역 AI 에이전트(스스로 일하는 AI·업무 자동화): 최근 30일 회사·정부 공식 AX 발표 41건, 그 전 30일 64건 · 발표가 많은 곳: McKinsey 9건, 과학기술정보통신부 6건, Capgemini 6건"
   },
   {
    "group": "domain",
    "id": "dom-cloud",
-   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 23건, 그 전 30일 35건 · 발표가 많은 곳: 과학기술정보통신부 8건, SK텔레콤 3건, McKinsey 3건"
+   "text": "IT 영역 클라우드·인프라(클라우드·데이터센터·칩·주권 AI): 최근 30일 회사·정부 공식 AX 발표 21건, 그 전 30일 31건 · 발표가 많은 곳: 과학기술정보통신부 8건, SK텔레콤 3건, McKinsey 3건"
   },
   {
    "group": "domain",
    "id": "dom-security",
-   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 21건, 그 전 30일 23건 · 발표가 많은 곳: 과학기술정보통신부 10건, SK텔레콤 4건, Salesforce 2건"
+   "text": "IT 영역 보안·규제(AI 보안·안전·법·규제): 최근 30일 회사·정부 공식 AX 발표 21건, 그 전 30일 20건 · 발표가 많은 곳: 과학기술정보통신부 10건, SK텔레콤 4건, Salesforce 2건"
   },
   {
    "group": "domain",
    "id": "dom-crm",
-   "text": "IT 영역 CRM·고객(영업·마케팅·고객 상담): 최근 30일 회사·정부 공식 AX 발표 11건, 그 전 30일 13건 · 발표가 많은 곳: Capgemini 4건, Salesforce 3건, McKinsey 3건"
+   "text": "IT 영역 CRM·고객(영업·마케팅·고객 상담): 최근 30일 회사·정부 공식 AX 발표 10건, 그 전 30일 13건 · 발표가 많은 곳: Capgemini 4건, Salesforce 3건, McKinsey 2건"
   },
   {
    "group": "domain",
    "id": "dom-data",
-   "text": "IT 영역 데이터·분석(데이터 플랫폼·분석·거버넌스): 최근 30일 회사·정부 공식 AX 발표 8건, 그 전 30일 12건 · 발표가 많은 곳: Snowflake 5건, McKinsey 1건, 과학기술정보통신부 1건"
+   "text": "IT 영역 데이터·분석(데이터 플랫폼·분석·거버넌스): 최근 30일 회사·정부 공식 AX 발표 8건, 그 전 30일 10건 · 발표가 많은 곳: Snowflake 5건, McKinsey 1건, 과학기술정보통신부 1건"
   },
   {
    "group": "domain",
    "id": "dom-work",
-   "text": "IT 영역 업무 도구(전 직원이 쓰는 AI 도구·협업): 최근 30일 회사·정부 공식 AX 발표 6건, 그 전 30일 25건 · 발표가 많은 곳: Capgemini 2건, McKinsey 2건, OpenAI 2건"
+   "text": "IT 영역 업무 도구(전 직원이 쓰는 AI 도구·협업): 최근 30일 회사·정부 공식 AX 발표 6건, 그 전 30일 24건 · 발표가 많은 곳: Capgemini 2건, McKinsey 2건, OpenAI 2건"
   },
   {
    "group": "domain",

@@ -2,110 +2,6 @@
  "note": "every change build.mjs found, 60 days; social/plan.mjs drafts from it",
  "log": [
   {
-   "date": "2026-11-03",
-   "key": "hf:LiquidAI/LFM3-1.7B",
-   "subject": "hf:LiquidAI/LFM3-1.7B",
-   "kind": "새 1위",
-   "tier": "big",
-   "score": 45,
-   "topic": "ai",
-   "headline": "Hugging Face 트렌딩 1위가 바뀌었습니다: LiquidAI/​LFM3‑1.7B",
-   "card": {
-    "id": "ev-hf-trending",
-    "k": "빅 케이스 · 오픈 모델",
-    "big": "♥ 1,250",
-    "bl": "좋아요",
-    "title": "Hugging Face 트렌딩 1위가 바뀌었습니다: LiquidAI/​LFM3‑1.7B",
-    "easy": "지금 가장 주목받는 오픈 AI 모델이 바뀌었어요.",
-    "body": "text‑generation · 2026-10-23 공개. 직전 1위는 deepseek‑ai/​DeepSeek‑V4.1‑Flash‑1017.",
-    "src": "Hugging Face 트렌딩 · 2026-11-03",
-    "viz": [
-     {
-      "kind": "rank",
-      "items": [
-       {
-        "name": "LFM3-1.7B",
-        "value": 797,
-        "label": "4.2만"
-       },
-       {
-        "name": "DeepSeek-V4.1-Flash-1017",
-        "value": 659,
-        "label": "18만"
-       },
-       {
-        "name": "NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
-        "value": 621,
-        "label": "3.2만"
-       },
-       {
-        "name": "Mistral-Large-4-1T-A52B",
-        "value": 514,
-        "label": "5,500"
-       },
-       {
-        "name": "idol",
-        "value": 421,
-        "label": "7,787"
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "date": "2026-11-03",
-   "key": "hftr:speridlabs/idol:2026-11-03",
-   "subject": "hf:speridlabs/idol",
-   "kind": "새로 진입",
-   "tier": "small",
-   "score": 12,
-   "topic": "ai",
-   "headline": "트렌딩 상위 5에 새로: speridlabs/​idol",
-   "card": {
-    "id": "ch-hftr",
-    "k": "오픈 모델",
-    "big": "5위",
-    "bl": "Hugging Face 트렌딩",
-    "title": "트렌딩 상위 5에 새로: speridlabs/​idol",
-    "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
-    "body": "image‑to‑3d · 2026-10-28 공개.",
-    "src": "Hugging Face 트렌딩 · 2026-11-03",
-    "viz": [
-     {
-      "kind": "rank",
-      "items": [
-       {
-        "name": "LFM3-1.7B",
-        "value": 797,
-        "label": "4.2만"
-       },
-       {
-        "name": "DeepSeek-V4.1-Flash-1017",
-        "value": 659,
-        "label": "18만"
-       },
-       {
-        "name": "NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
-        "value": 621,
-        "label": "3.2만"
-       },
-       {
-        "name": "Mistral-Large-4-1T-A52B",
-        "value": 514,
-        "label": "5,500"
-       },
-       {
-        "name": "idol",
-        "value": 421,
-        "label": "7,787"
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
    "date": "2026-11-06",
    "key": "hf:moonshotai/Kimi-K3.1-Pro",
    "subject": "hf:moonshotai/Kimi-K3.1-Pro",
@@ -7193,6 +7089,58 @@
         "name": "Neutrino-2",
         "value": 525,
         "label": "2.1만"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "key": "hftr:neuphonic/neutts-mini-1:2027-01-02",
+   "subject": "hf:neuphonic/neutts-mini-1",
+   "kind": "새로 진입",
+   "tier": "small",
+   "score": 12,
+   "topic": "ai",
+   "headline": "트렌딩 상위 5에 새로: neuphonic/​neutts‑mini‑1",
+   "card": {
+    "id": "ch-hftr",
+    "k": "오픈 모델",
+    "big": "5위",
+    "bl": "Hugging Face 트렌딩",
+    "title": "트렌딩 상위 5에 새로: neuphonic/​neutts‑mini‑1",
+    "easy": "요즘 빠르게 주목받는 오픈 AI 모델 상위 5위 안에 새로 들어왔어요.",
+    "body": "text‑to‑speech · 2026-12-15 공개.",
+    "src": "Hugging Face 트렌딩 · 2027-01-02",
+    "viz": [
+     {
+      "kind": "rank",
+      "items": [
+       {
+        "name": "TinyASR",
+        "value": 3521,
+        "label": "28만"
+       },
+       {
+        "name": "MiniCPM-o-5_5",
+        "value": 919,
+        "label": "6,204"
+       },
+       {
+        "name": "Qwen4-35B-A3B",
+        "value": 632,
+        "label": "66만"
+       },
+       {
+        "name": "MAGI-2",
+        "value": 594,
+        "label": "3,198"
+       },
+       {
+        "name": "neutts-mini-1",
+        "value": 499,
+        "label": "2.5만"
        }
       ]
      }
